@@ -140,12 +140,17 @@ Organised like a club's data-science group. MLB Statcast and public NPB stats, f
 
 ### 1. Strategy & In-Game Decisions
 
+<details>
+<summary>4 projects — Win Probability · Team Simulation · Next-Pitch · Pitch × Swing</summary>
+
 | Project | What it answers | Links |
 |---|---|---|
 | **[MLB Win Probability Engine](https://github.com/yasumorishima/mlb-win-probability)** | Win probability from 915K plate appearances + a Claude bench coach | [Live](https://mlb-wp-engine.streamlit.app/) · [Result](https://github.com/yasumorishima/mlb-win-probability/blob/master/research/steal_claude/RESULTS.md) |
 | **[NPB Team Simulation](https://github.com/yasumorishima/npb-prediction)** | Monte Carlo season simulation | [Live](https://npb-prediction.streamlit.app/) · [Result](https://github.com/yasumorishima/npb-prediction/blob/main/data/backtest/2026_team_result.md) |
 | **[Next-Pitch Forecast](https://github.com/yasumorishima/mlb-pitch-forecast)** | Which pitch type comes next? Beats usage tables for 97.5% of pitchers | [Results](https://github.com/yasumorishima/mlb-pitch-forecast/blob/main/RESULTS.md) |
 | **[Pitch Shape × Swing Shape](https://github.com/yasumorishima/kaggle-datasets/tree/matchup-diag/pitch-swing-matchup)** *(in progress)* | Does pitch shape vs swing shape change the outcome? | [Plan & results](https://github.com/yasumorishima/kaggle-datasets/tree/matchup-diag/pitch-swing-matchup) |
+
+</details>
 
 **Tracking-data player evaluation** — <!-- MLB_STATS_START -->11 analyses<!-- MLB_STATS_END --> of Japanese MLB pitchers and Ohtani.
 
@@ -167,6 +172,9 @@ Organised like a club's data-science group. MLB Statcast and public NPB stats, f
 
 ### 2. Scouting & Player Development
 
+<details>
+<summary>6 projects — NPB Prediction · Foreign Players · Aging Curve · KPI Carry-over · Condition · Jev</summary>
+
 | Project | What it answers | Links |
 |---|---|---|
 | **[NPB Season Prediction](https://github.com/yasumorishima/npb-prediction)** | Player projections: Bayesian ensemble (Marcel + Stan/Ridge + ML) | [Live](https://npb-prediction.streamlit.app/) · Article [JP](https://zenn.dev/shogaku/articles/npb-bayes-integration-production) / [EN](https://dev.to/yasumorishima/adding-bayesian-ensemble-monte-carlo-to-an-npb-prediction-app-58po) |
@@ -175,6 +183,8 @@ Organised like a club's data-science group. MLB Statcast and public NPB stats, f
 | **[Which KPIs Carry Over](https://github.com/yasumorishima/mlb-data-pipeline)** | Which numbers repeat next season? Skill does, luck does not | Article [JP](https://qiita.com/ussu_ussu_ussu/items/81b75c0020bf2e1d84f3) / [EN](https://dev.to/yasumorishima/does-a-pitchs-performance-carry-over-to-next-season-whiff-rate-vs-run-value-on-8022-mlb-pairs-bj) |
 | **[Player Condition Monitoring](https://github.com/yasumorishima/kaggle-datasets#4-mlb-statcast--bat-tracking-2024-2026)** | Can an injury be seen early? Arm IL signal found (AUC 0.61) | [Ohtani](https://www.kaggle.com/code/yasunorim/ohtani-2026-could-the-slump-be-seen-early) / [All hitters](https://www.kaggle.com/code/yasunorim/ohtani-2026-pattern-across-every-mlb-hitter) / [Anomaly](https://www.kaggle.com/code/yasunorim/do-hitters-drift-from-normal-before-the-il) |
 | **[Jev as a Baseball Prior](https://github.com/yasumorishima/jev-baseball)** | Can a decision-only AI forecast next-season wOBA zero-shot? | Article [JP](https://qiita.com/ussu_ussu_ussu/items/cc28f711396515c1fb31) / [EN](https://dev.to/yasumorishima/asking-a-decision-only-ai-typesafe-jev-to-forecast-next-seasons-hitting-worth-about-20-to-50-360k) |
+
+</details>
 
 <details>
 <summary>Prediction accuracy & details</summary>
@@ -191,6 +201,9 @@ Organised like a club's data-science group. MLB Statcast and public NPB stats, f
 
 ### 3. Delivery to Staff: Dashboards & Apps
 
+<details>
+<summary>4 tools — Scouting Dashboards · WBC 2026 · Bat Tracking · Amateur Stats</summary>
+
 | Tool | For whom / what | Links |
 |---|---|---|
 | **Scouting dashboards** | Leaderboards and pitch reliability on the dbt marts | [Looker](https://lookerstudio.google.com/reporting/9c1d9fa2-c796-45a0-85de-633a888c4fd9) · [Tableau](https://public.tableau.com/app/profile/y.m7878/viz/MLBScoutingDashboard/1) |
@@ -198,7 +211,12 @@ Organised like a club's data-science group. MLB Statcast and public NPB stats, f
 | **[MLB Bat Tracking Dashboard](https://github.com/yasumorishima/mlb-bat-tracking-dashboard)** | Leaderboard, comparison, lineup builder | [Live](https://yasumorishima-mlb-bat-tracking.streamlit.app/) |
 | **Amateur team stats** | Real team stats read from paper scorebooks | [Site](https://yokohama-funnies.vercel.app/) · [How-to (JP)](https://github.com/yasumorishima/baseball-scorebook-ocr-docs/blob/main/stats-from-scorebook.md) · [Runbook](https://github.com/yasumorishima/yokohama-funnies/blob/main/docs/scorebook-to-stats.md) 🔒 |
 
+</details>
+
 ### 4. MLOps & Data Platform
+
+<details>
+<summary>5 projects — Data Pipeline · Pitch API · Baseball MLOps · savant-extras · Kaggle Datasets</summary>
 
 | Project | What it does | Links |
 |---|---|---|
@@ -207,6 +225,8 @@ Organised like a club's data-science group. MLB Statcast and public NPB stats, f
 | **[Baseball MLOps Pipeline](https://github.com/yasumorishima/baseball-mlops)** | 5-model ensemble from the W&B registry | [Live](https://baseball-mlops.streamlit.app/) |
 | **[savant-extras](https://github.com/yasumorishima/savant-extras)** | PyPI package for Baseball Savant leaderboards | [PyPI](https://pypi.org/project/savant-extras/) |
 | **Gated Kaggle datasets** | Statcast + bat tracking (2.14M pitches), published only when checks pass | [Statcast](https://www.kaggle.com/datasets/yasunorim/mlb-statcast-bat-tracking-2024-2025) |
+
+</details>
 
 ### 5. Unstructured Data: Vision & Language
 
