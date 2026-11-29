@@ -493,10 +493,15 @@ PR review: CodeRabbit, with one central config in [coderabbit](https://github.co
 
 ## 📱 Mobile & Web Apps
 
+<details>
+<summary>2 apps — Daily Diary (Google Play) · Fire Tablet Google Play Helper</summary>
+
 | App | Description | Link |
 |---|---|---|
 | **[Daily Diary](https://github.com/yasumorishima/diary-app-flutter)** | Flutter, 10 languages, offline-first, screen-reader checked in CI, Play Age Signals for age-appropriate ads, released to Google Play from CI on a version bump | [Google Play](https://play.google.com/store/apps/details?id=com.diary.daily) |
 | **[Fire Tablet Google Play Helper](https://github.com/yasumorishima/yasumorishima.github.io/tree/main/fire-gapps)** | Step-by-step APK install guide for Fire OS | [Live](https://yasumorishima.github.io/fire-gapps/) |
+
+</details>
 
 ### [icrc167-android](https://github.com/yasumorishima/icrc167-android) — Internet Identity login for native Android (Active)
 
@@ -543,12 +548,17 @@ Demo passed on a real phone (2026-09-14) · passkey issue [dfinity/internet-iden
 
 ## 🔬 Learning Projects
 
+<details>
+<summary>4 projects — Sansuu, Shogi & Sora · OpenClaw Bot · alexa-rpi5 · Slide Decks</summary>
+
 | Project | Description |
 |---|---|
 | **[Sansuu, Shogi & Sora](https://github.com/yasumorishima/icp-counter-learning)** | Arithmetic, shogi, planetarium, toddler games · usable without sight · [Live](https://iqjbc-7aaaa-aaaaj-qnnsa-cai.icp0.io/) |
 | **[OpenClaw Twitter Bot](https://github.com/yasumorishima/raspi-baseball-bot)** | Pi 5 + Gemini auto-tweet bot (stopped) · [Article (JP)](https://zenn.dev/shogaku/articles/raspi-baseball-bot-openclaw-gemini) |
 | **[alexa-rpi5](https://github.com/yasumorishima/alexa-rpi5)** 🔒 | Pi 5 → Fire TV Cube control hub |
 | **[Slide Decks with Claude Code](https://github.com/yasumorishima/slide-deck-with-claude-code)** 🔒 | Notes on HTML / PDF slides with Claude Code |
+
+</details>
 
 <details>
 <summary>Past Projects</summary>
@@ -565,6 +575,10 @@ Demo passed on a real phone (2026-09-14) · passkey issue [dfinity/internet-iden
 ---
 
 ## 🛠️ Tech Stack
+
+<details>
+<summary>Python · ML · DuckDB · BigQuery · Streamlit · Next.js · Flutter · GitHub Actions</summary>
+
 | Category | Technologies |
 | --- | --- |
 | **Data Analysis & ML** | Python, pandas, scikit-learn, LightGBM, XGBoost, CatBoost, PyTorch, DuckDB, W&B |
@@ -575,6 +589,8 @@ Demo passed on a real phone (2026-09-14) · passkey issue [dfinity/internet-iden
 | **Automation & DevOps** | GitHub Actions, Google Apps Script, VBA, Power Query |
 | **Tools** | Claude Code, Kaggle, Colab, Excel, Looker Studio, Tableau Public |
 | **Manufacturing** | Statistical Quality Control, Process Engineering |
+
+</details>
 
 ---
 
