@@ -252,7 +252,7 @@ Trunk rotation vs pitch speed: r=0.425. Bug fix [PR #384](https://github.com/pyo
 
 **[One-Camera Pitching Pose](https://github.com/yasumorishima/pitching-pose-one-camera)** — how much of a throw one camera can measure, scored against Theia3D (8 synchronized 360 fps cameras, Driveline OpenBiomechanics)
 
-<img src="https://raw.githubusercontent.com/yasumorishima/pitching-pose-one-camera/main/results/score/one_camera.gif" width="600">
+<img src="https://raw.githubusercontent.com/yasumorishima/pitching-pose-one-camera/main/results/score/one_camera_skeleton.gif" width="600">
 
 Knee-flexion RMSE 2.6–4.2° from the best angle (front-right) but 19–28° from directly behind; elbow-flexion RMSE 14–41° from every single camera. Every setting frozen in one commit, then scored once. One throw, one athlete.
 
