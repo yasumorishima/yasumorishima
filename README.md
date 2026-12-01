@@ -53,7 +53,7 @@ More in the [server notes](https://github.com/yasumorishima/stackchan-lab/tree/m
 
 </details>
 
-Write-up: [stackchan-lab](https://github.com/yasumorishima/stackchan-lab#readme) · Private: [stackchan-logs](https://github.com/yasumorishima/stackchan-logs) 🔒 · [stackchan-cache](https://github.com/yasumorishima/stackchan-cache) 🔒
+Write-up: [stackchan-lab](https://github.com/yasumorishima/stackchan-lab#readme) · [stackchan-logs](https://github.com/yasumorishima/stackchan-logs) 🔒 *(private, server logs)* · [stackchan-cache](https://github.com/yasumorishima/stackchan-cache) 🔒 *(private, song cache)*
 
 `M5Stack CoreS3 (ESP32-S3) / Raspberry Pi 5 / Python (aiohttp, WebSocket) / sherpa-onnx + ReazonSpeech / Open JTalk / MCP / Opus`
 
@@ -307,7 +307,7 @@ Real phone clips (pitcher and batter): [video-pose-eval](https://github.com/yasu
 - **Target**: the first earthquake, an isolated M≥6 with nothing larger before it; goal AUC 0.90 (0.122 to go). Older 0.90-0.92 figures were pooled with aftershocks and are not sudden-mainshock skill
 - **Evaluation**: walk-forward, 37 windows, 1989–2026, plus a pre-1990 arena; 68 non-catalogue pilot groups read since round 960, none at the gate yet; prospective tests on 2027+ windows
 - **Rules**: pre-registered, frozen scripts, compared against permutation floors — [RESEARCH-LOG.md](https://github.com/yasumorishima/japan-geohazard-monitor/blob/master/RESEARCH-LOG.md)
-- **Data**: public HF dataset, weekly CI; licensed inputs in [geohazard-restricted-inputs](https://github.com/yasumorishima/geohazard-restricted-inputs) 🔒
+- **Data**: public HF dataset, weekly CI; licensed inputs in [geohazard-restricted-inputs](https://github.com/yasumorishima/geohazard-restricted-inputs) 🔒 *(private, licensed inputs)*
 - **InSAR**: 2026 Kumamoto M7.1 displacement from Sentinel-1 ([details](https://github.com/yasumorishima/japan-geohazard-monitor/tree/master/research/kumamoto2026_insar))
 
 </details>
@@ -365,7 +365,7 @@ Paper scorebook photos → at-bat data · OpenCV on a Raspberry Pi 5 · constrai
 
 </details>
 
-Code: [baseball-scorebook-reader](https://github.com/yasumorishima/baseball-scorebook-reader) (MIT) · Write-up: [docs](https://github.com/yasumorishima/baseball-scorebook-ocr-docs) · [Notation guide](https://github.com/yasumorishima/baseball-scorebook-ocr-docs/blob/main/notation.md) (JP) · Ground truth with names: [private](https://github.com/yasumorishima/baseball-scorebook-ocr) 🔒 · Blog: [DEV.to](https://dev.to/yasumorishima/reading-paper-baseball-scorebooks-with-claude-code-and-checking-them-with-arithmetic-2f23) / [Qiita](https://qiita.com/ussu_ussu_ussu/items/c9ecfde3d172a0069c65) (JP)
+Code: [baseball-scorebook-reader](https://github.com/yasumorishima/baseball-scorebook-reader) (MIT) · Write-up: [docs](https://github.com/yasumorishima/baseball-scorebook-ocr-docs) · [Notation guide](https://github.com/yasumorishima/baseball-scorebook-ocr-docs/blob/main/notation.md) (JP) · [baseball-scorebook-ocr](https://github.com/yasumorishima/baseball-scorebook-ocr) 🔒 *(private, ground truth with names)* · Blog: [DEV.to](https://dev.to/yasumorishima/reading-paper-baseball-scorebooks-with-claude-code-and-checking-them-with-arithmetic-2f23) / [Qiita](https://qiita.com/ussu_ussu_ussu/items/c9ecfde3d172a0069c65) (JP)
 
 ### [Document Extraction Lab](https://github.com/yasumorishima/document-extraction-lab) *(active)*
 
@@ -399,7 +399,7 @@ Characters drawn as vector outlines, so there is no text to copy. The usual answ
 
 <!-- OSS_STATS_START -->(218 PRs / 171 Merged)<!-- OSS_STATS_END --> across 49 repositories. See [oss-contributions](https://github.com/yasumorishima/oss-contributions) for full details.
 
-PR review: CodeRabbit, with one central config in [coderabbit](https://github.com/yasumorishima/coderabbit) 🔒 (docs-only PRs stay quiet), and CodeQL on public repos and forks, with coverage and triage notes in [codeql](https://github.com/yasumorishima/codeql) 🔒.
+PR review: CodeRabbit, with one central config in [coderabbit](https://github.com/yasumorishima/coderabbit) 🔒 *(private, central config; docs-only PRs stay quiet)*, and CodeQL on public repos and forks, with coverage and triage notes in [codeql](https://github.com/yasumorishima/codeql) 🔒 *(private, coverage and triage notes)*.
 
 <details>
 <summary>PR highlights (click to expand)</summary>
@@ -446,7 +446,7 @@ PR review: CodeRabbit, with one central config in [coderabbit](https://github.co
 
 ### Kaggle
 
-🔗 **[Kaggle Profile](https://www.kaggle.com/yasunorim)** · **[Competition Code (GitHub)](https://github.com/yasumorishima/kaggle-competitions)** · **[Notebooks](https://www.kaggle.com/yasunorim/code)** · **[Datasets](https://www.kaggle.com/yasunorim/datasets)** · [Notes](https://github.com/yasumorishima/kaggle-notes) 🔒
+🔗 **[Kaggle Profile](https://www.kaggle.com/yasunorim)** · **[Competition Code (GitHub)](https://github.com/yasumorishima/kaggle-competitions)** · **[Notebooks](https://www.kaggle.com/yasunorim/code)** · **[Datasets](https://www.kaggle.com/yasunorim/datasets)** · [kaggle-notes](https://github.com/yasumorishima/kaggle-notes) 🔒 *(private, check logs and backlog)*
 
 <!-- KAGGLE_COMP_STATS_START -->Notebooks Expert | 🥉 14 Bronze Notebook Medals<!-- KAGGLE_COMP_STATS_END -->
 
@@ -497,15 +497,15 @@ PR review: CodeRabbit, with one central config in [coderabbit](https://github.co
 
 ### SIGNATE
 
-🔗 **[Competition Code (GitHub)](https://github.com/yasumorishima/signate-comp)** 🔒 · **Tooling:** [signate-deploy](https://github.com/yasumorishima/signate-deploy) (submit via GitHub Actions) · [signate-wandb-sync](https://github.com/yasumorishima/signate-wandb-sync) (scores to W&B)
+🔗 **[signate-comp](https://github.com/yasumorishima/signate-comp)** 🔒 *(private, competition code)* · **Tooling:** [signate-deploy](https://github.com/yasumorishima/signate-deploy) (submit via GitHub Actions) · [signate-wandb-sync](https://github.com/yasumorishima/signate-wandb-sync) (scores to W&B)
 
 **Active:** 5th Air Combat AI Challenge (to 2026-12-04) · 3rd MLIT Geospatial Data Challenge — foot-traffic forecasting for new stores (to 2027-01-12)
 
-**Finished 2026:** NEDO Baggage-Loading Optimization (<!-- RANK_NEDO_START -->167/591<!-- RANK_NEDO_END -->) · NIR Moisture Prediction · [AI Engineering Challenge](https://github.com/yasumorishima/signate-ai-engineering-challenge) 🔒 (LLM / RAG)
+**Finished 2026:** NEDO Baggage-Loading Optimization (<!-- RANK_NEDO_START -->167/591<!-- RANK_NEDO_END -->) · NIR Moisture Prediction · AI Engineering Challenge — [signate-ai-engineering-challenge](https://github.com/yasumorishima/signate-ai-engineering-challenge) 🔒 *(private, RAG agent)*
 
 ### DrivenData
 
-**[DrivenData Competitions](https://github.com/yasumorishima/drivendata-comp)** — GitHub Actions + GPU pipeline · latest: [On Top of Pasketti](https://www.drivendata.org/competitions/309/) · Private: [drivendata-private](https://github.com/yasumorishima/drivendata-private) 🔒
+**[DrivenData Competitions](https://github.com/yasumorishima/drivendata-comp)** — GitHub Actions + GPU pipeline · latest: [On Top of Pasketti](https://www.drivendata.org/competitions/309/) · [drivendata-private](https://github.com/yasumorishima/drivendata-private) 🔒 *(private, working notes)*
 
 ---
 
