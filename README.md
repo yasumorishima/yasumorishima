@@ -93,7 +93,7 @@ Config record for the robot's Pi 5, so it can be rebuilt after an SD failure.
 <details>
 <summary>Architecture & features</summary>
 
-<!--ob:active_users-->11<!--/ob--> active users · <!--ob:pages-->44<!--/ob--> pages · <!--ob:db_tables-->23<!--/ob--> DB tables · <!--ob:e2e_tests-->19<!--/ob--> e2e tests · <!--ob:cost-->¥0<!--/ob-->/mo (<!--ob:ts_files-->159<!--/ob--> files, <!--ob:loc-->~22500<!--/ob--> LOC)
+<!--ob:active_users-->11<!--/ob--> active users · <!--ob:pages-->47<!--/ob--> pages · <!--ob:db_tables-->23<!--/ob--> DB tables · <!--ob:e2e_tests-->19<!--/ob--> e2e tests · <!--ob:cost-->¥0<!--/ob-->/mo (<!--ob:ts_files-->169<!--/ob--> files, <!--ob:loc-->~23300<!--/ob--> LOC)
 
 - **5-tier RBAC**: Next.js Middleware + Supabase RLS
 - **Member pipeline**: Google Form → Apps Script → GitHub Actions → Supabase; no names in Git
