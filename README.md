@@ -497,7 +497,7 @@ PR review: CodeRabbit, with one central config in [coderabbit](https://github.co
 
 ### SIGNATE
 
-🔗 **Tooling:** [signate-deploy](https://github.com/yasumorishima/signate-deploy) (submit via GitHub Actions) · [signate-wandb-sync](https://github.com/yasumorishima/signate-wandb-sync) (scores to W&B)
+🔗 **Tooling:** [signate-deploy](https://github.com/yasumorishima/signate-deploy) 🔒 (submit via GitHub Actions) · [signate-wandb-sync](https://github.com/yasumorishima/signate-wandb-sync) 🔒 (scores to W&B)
 
 **Active:** 5th Air Combat AI Challenge (to 2026-12-04) · 3rd MLIT Geospatial Data Challenge — foot-traffic forecasting for new stores (to 2027-01-12)
 
@@ -557,8 +557,8 @@ Demo passed on a real phone (2026-09-14) · passkey issue [dfinity/internet-iden
 | [baseball-field-viz](https://github.com/yasumorishima/baseball-field-viz) | Field drawing, spray and zone charts · [PyPI](https://pypi.org/project/baseball-field-viz/) |
 | [kaggle-notebook-deploy](https://github.com/yasumorishima/kaggle-notebook-deploy) | Deploy Kaggle Notebooks via `git push` · [PyPI](https://pypi.org/project/kaggle-notebook-deploy/) |
 | [kaggle-wandb-sync](https://github.com/yasumorishima/kaggle-wandb-sync) | Sync W&B offline runs from Kaggle · [PyPI](https://pypi.org/project/kaggle-wandb-sync/) |
-| [signate-deploy](https://github.com/yasumorishima/signate-deploy) | SIGNATE workflow via GitHub Actions · [PyPI](https://pypi.org/project/signate-deploy/) |
-| [signate-wandb-sync](https://github.com/yasumorishima/signate-wandb-sync) | SIGNATE scores to W&B · [PyPI](https://pypi.org/project/signate-wandb-sync/) |
+| [signate-deploy](https://github.com/yasumorishima/signate-deploy) 🔒 | SIGNATE workflow via GitHub Actions · [PyPI](https://pypi.org/project/signate-deploy/) |
+| [signate-wandb-sync](https://github.com/yasumorishima/signate-wandb-sync) 🔒 | SIGNATE scores to W&B · [PyPI](https://pypi.org/project/signate-wandb-sync/) |
 
 </details>
 
