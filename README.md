@@ -446,6 +446,8 @@ PR review: CodeRabbit, with one central config in [coderabbit](https://github.co
 
 ### Kaggle
 
+🔗 **[Kaggle Profile](https://www.kaggle.com/yasunorim)** · **[Competition Code (GitHub)](https://github.com/yasumorishima/kaggle-competitions)** · **[Notebooks](https://www.kaggle.com/yasunorim/code)** · **[Datasets](https://www.kaggle.com/yasunorim/datasets)**
+
 <!-- KAGGLE_COMP_STATS_START -->Notebooks Expert | 🥉 14 Bronze Notebook Medals<!-- KAGGLE_COMP_STATS_END -->
 
 **Active:** [Santa 2026](https://www.kaggle.com/competitions/santa-2026) ([search](https://github.com/yasumorishima/kaggle-competitions/tree/main/santa-2026), <!-- RANK_SANTA2026_START -->129/3085<!-- RANK_SANTA2026_END -->) · [Generalist Gaming Agent](https://www.kaggle.com/competitions/generalist-gaming-agent) ([agent](https://github.com/yasumorishima/kaggle-competitions/tree/main/gga), <!-- RANK_GGA_START -->266/316<!-- RANK_GGA_END -->)
@@ -469,7 +471,7 @@ PR review: CodeRabbit, with one central config in [coderabbit](https://github.co
 
 ### Kaggle Datasets
 
-<!-- KAGGLE_DS_STATS_START -->11 public datasets<!-- KAGGLE_DS_STATS_END -->
+<!-- KAGGLE_DS_STATS_START -->11 public datasets<!-- KAGGLE_DS_STATS_END --> · **[All datasets on Kaggle →](https://www.kaggle.com/yasunorim/datasets)**
 
 | Dataset | Description |
 |---------|-------------|
