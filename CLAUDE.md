@@ -12,6 +12,7 @@ GitHub profile repository. `README.md` is what appears on https://github.com/yas
   - `<!--ob:*-->` / `<!--fn:*-->` (written from the baseball site repos)
   - The phrases `across N repositories`, `N Bronze Notebook Medals`, `Bronze Medal Notebooks (N)` and `All N notebooks`
 - After editing, check that no link from the old README went missing and that each marker is still present.
+- Private repositories are linked as: [name](url) 🔒 *(private, what it holds)*.
 
 ## Automation
 
