@@ -256,12 +256,12 @@ Trunk rotation vs pitch speed: r=0.425. Bug fix [PR #384](https://github.com/pyo
 
 Knee-flexion RMSE 2.6–4.2° from the best angle (front-right) but 19–28° from directly behind; elbow-flexion RMSE 14–41° from every single camera. Every setting frozen in one commit, then scored once. One throw, one athlete.
 
+Real phone clips (pitcher and batter): [video-pose-eval](https://github.com/yasumorishima/video-pose-eval) 🔒 *(private, clips, labels and evaluation)*
+
 <details>
 <summary>Method</summary>
 
 2D keypoints (RTMPose) and a 3D lift (MotionBERT-Lite) per camera vs Theia3D and a 7-camera RANSAC triangulation (2.0 cm from Theia). Release frame re-checked on video (975, not the stated 950). Each check verified with planted defects. Data: OpenBiomechanics / Driveline Baseball, CC BY-NC-SA 4.0.
-
-Real-clip evaluation: [video-pose-eval](https://github.com/yasumorishima/video-pose-eval) 🔒 *(private)*
 
 </details>
 
