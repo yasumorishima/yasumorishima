@@ -584,6 +584,7 @@ Demo passed on a real phone (2026-09-14) · passkey issue [dfinity/internet-iden
 | Project | Description |
 |---|---|
 | [GAS Calendar Tool](https://github.com/yasumorishima/gas-calendar-tool) | Batch calendar registration |
+| [Gmail Auto-Label](https://github.com/yasumorishima/gas-gmail-auto-label) 🔒 · [Gmail Auto-Delete](https://github.com/yasumorishima/gas-gmail-auto-delete) 🔒 | Gmail labeling and cleanup in Apps Script, deployed by GitHub Actions |
 | [Dune Analytics](https://github.com/yasumorishima/dune-analytics) | [JPYC Stablecoin Dashboard](https://dune.com/shogaku_toushi/jpyc-date) |
 | **[selenium-to-playwright](https://github.com/yasumorishima/selenium-to-playwright)** 🔒 | Playwright automation + night batch |
 | [Archived Projects](https://github.com/yasumorishima/archived-projects) | Selenium, business tools, etc. |
@@ -627,7 +628,7 @@ Demo passed on a real phone (2026-09-14) · passkey issue [dfinity/internet-iden
 
 ## 📫 Contact & Blog
 * **Site:** [https://yasumorishima.github.io](https://yasumorishima.github.io)
-* **Blog:** [DEV.to (EN)](https://dev.to/yasumorishima) / [Zenn (JP)](https://zenn.dev/shogaku) / [Quarto Blog (EN)](https://yasumorishima.github.io/quarto-blog/)
+* **Blog:** [DEV.to (EN)](https://dev.to/yasumorishima) / [Zenn (JP)](https://zenn.dev/shogaku) / [Quarto Blog (EN)](https://yasumorishima.github.io/quarto-blog/) · article sources: [zenn-content](https://github.com/yasumorishima/zenn-content) / [qiita-content](https://github.com/yasumorishima/qiita-content)
 * **Claude Code notes:** [claude-code-notes](https://github.com/yasumorishima/claude-code-notes) (index of my Claude Code write-ups + small verified snippets)
 * **Kaggle:** [https://www.kaggle.com/yasunorim](https://www.kaggle.com/yasunorim)
 * **Wantedly:** [https://www.wantedly.com/id/yasunori_morishima_b](https://www.wantedly.com/id/yasunori_morishima_b)
