@@ -409,6 +409,9 @@ PR review: CodeRabbit, with one central config in [coderabbit](https://github.co
 | Repository | PR | Description |
 |---|---|---|
 | **dfinity/icp-js-core** | [#1270](https://github.com/dfinity/icp-js-core/pull/1270) | Candid decode error messages |
+| **dfinity/icp-js-core** | [#1278](https://github.com/dfinity/icp-js-core/pull/1278) | Deduplicate parallel subnet key fetches |
+| **dfinity/pic-js** | [#235](https://github.com/dfinity/pic-js/pull/235) | `fetchCanisterLogs` for PocketIC |
+| **dfinity/icp-js-bindgen** | [#125](https://github.com/dfinity/icp-js-bindgen/pull/125) | WASM double-initialization with concurrent plugins |
 | **line/line-bot-mcp-server** | [#369](https://github.com/line/line-bot-mcp-server/pull/369) | Add get_follower_ids tool |
 | **pyomeca/ezc3d** | [#384](https://github.com/pyomeca/ezc3d/pull/384) | Fix `__eq__` early return bug |
 | **codeforjapan/mapprint** | [#556](https://github.com/codeforjapan/mapprint/pull/556) | Share buttons on the disaster print map |
