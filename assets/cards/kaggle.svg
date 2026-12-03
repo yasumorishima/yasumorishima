@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="250" viewBox="0 0 400 250" role="img" aria-label="Kaggle: Competitions, notebooks, datasets">
+  <rect width="400" height="250" rx="20" fill="#1b8fc4"/>
+  <text x="200" y="128" font-family="Arial, sans-serif" font-size="40" font-weight="700" fill="#ffffff" text-anchor="middle">Kaggle</text>
+  <text x="200" y="172" font-family="Arial, sans-serif" font-size="19" fill="#e3f2fd" text-anchor="middle">Competitions, notebooks, datasets</text>
+</svg>

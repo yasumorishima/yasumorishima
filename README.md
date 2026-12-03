@@ -138,6 +138,27 @@ Write-up: [stackchan-lab](https://github.com/yasumorishima/stackchan-lab#readme)
 
 ## ⚾ Baseball Analytics
 
+<table>
+<tr>
+<td align="center" width="33%" valign="top"><a href="https://yasumorishima.github.io/mlb-win-probability/"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/winprob.jpg" height="120" alt="MLB win probability site"></a><br><b><a href="https://yasumorishima.github.io/mlb-win-probability/">MLB Win Probability</a></b><br><sub>Win chances, play by play</sub></td>
+<td align="center" width="33%" valign="top"><a href="https://npb-prediction.streamlit.app/"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/npb.jpg" height="120" alt="NPB 2026 prediction app"></a><br><b><a href="https://npb-prediction.streamlit.app/">NPB Prediction</a></b><br><sub>Japanese pro baseball season forecasts</sub></td>
+<td align="center" width="33%" valign="top"><a href="https://yasumorishima.github.io/wbc-scouting/"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/wbc.gif" height="120" alt="WBC 2026 scouting reports"></a><br><b><a href="https://yasumorishima.github.io/wbc-scouting/">WBC 2026 Scouting</a></b><br><sub>Reports on 19 countries, in the browser</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%" valign="top"><a href="https://github.com/yasumorishima/mlb-statcast-visualization"><img src="https://raw.githubusercontent.com/yasumorishima/mlb-statcast-visualization/main/update-2026/kikuchi_2026.gif" height="120" alt="Yusei Kikuchi pitch mix by year"></a><br><b><a href="https://github.com/yasumorishima/mlb-statcast-visualization">Statcast Analyses</a></b><br><sub>How Japanese MLB pitchers changed</sub></td>
+<td align="center" width="33%" valign="top"><a href="https://github.com/yasumorishima/baseball-bayes"><img src="https://raw.githubusercontent.com/yasumorishima/baseball-bayes/main/aging/curve.gif" height="120" alt="Aging curve animation"></a><br><b><a href="https://github.com/yasumorishima/baseball-bayes">Aging Curve</a></b><br><sub>How hitters rise and fall with age</sub></td>
+<td align="center" width="33%" valign="top"><a href="https://github.com/yasumorishima/mlb-pitch-forecast"><img src="https://raw.githubusercontent.com/yasumorishima/mlb-pitch-forecast/main/docs/images/example_prediction.png" height="120" alt="Next pitch prediction chart"></a><br><b><a href="https://github.com/yasumorishima/mlb-pitch-forecast">Next-Pitch Forecast</a></b><br><sub>Guessing the next pitch type</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%" valign="top"><a href="https://yasumorishima-mlb-bat-tracking.streamlit.app/"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/bat.jpg" height="120" alt="Bat speed leaderboard"></a><br><b><a href="https://yasumorishima-mlb-bat-tracking.streamlit.app/">Bat Tracking</a></b><br><sub>Who swings the fastest</sub></td>
+<td align="center" width="33%" valign="top"><a href="https://baseball-mlops.streamlit.app/"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/mlops.jpg" height="120" alt="Baseball MLOps app"></a><br><b><a href="https://baseball-mlops.streamlit.app/">Baseball MLOps</a></b><br><sub>Next-season forecasts, retrained automatically</sub></td>
+<td align="center" width="33%" valign="top"><a href="https://github.com/yasumorishima/pitching-pose-one-camera"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/pose.gif" height="120" alt="Pitching skeleton from one camera"></a><br><b><a href="https://github.com/yasumorishima/pitching-pose-one-camera">Pitching Pose</a></b><br><sub>Pitching form from one video</sub></td>
+</tr>
+</table>
+
+<details>
+<summary>🔧 All projects, results and articles (5 groups)</summary>
+
 <details>
 <summary>About this section</summary>
 
@@ -277,9 +298,27 @@ Also in baseball-cv: [comparison with professional players](https://github.com/y
 - **Handwritten scorebook reading** — see [Document OCR](#-document-ocr)
 - **[Ask the marts in Japanese](https://github.com/yasumorishima/stackchan-lab/blob/main/server/mlb_ask.py)** — spoken MLB questions → DuckDB, on Stack-chan
 
+</details>
+
 ---
 
 ## 🌍 Realtime Open Data
+
+<table>
+<tr>
+<td align="center" width="33%" valign="top"><a href="https://github.com/yasumorishima/japan-geohazard-monitor"><img src="https://raw.githubusercontent.com/yasumorishima/japan-geohazard-monitor/master/docs/screenshot.png" height="120" alt="Earthquake monitoring dashboard"></a><br><b><a href="https://github.com/yasumorishima/japan-geohazard-monitor">Japan Geohazard Monitor</a></b><br><sub>Research on forecasting big earthquakes</sub></td>
+<td align="center" width="33%" valign="top"><a href="https://yasumorishima.github.io/hormuz-ship-tracker/"><img src="https://raw.githubusercontent.com/yasumorishima/hormuz-ship-tracker/master/docs/screenshot.png" height="120" alt="Ship tracker map"></a><br><b><a href="https://yasumorishima.github.io/hormuz-ship-tracker/">Persian Gulf Ship Tracker</a></b><br><sub>Ships seen by radio and satellite radar</sub></td>
+<td align="center" width="33%" valign="top"><a href="https://yasumorishima.github.io/japan-wildlife-sightings/"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/wildlife.jpg" height="120" alt="Wildlife sightings map"></a><br><b><a href="https://yasumorishima.github.io/japan-wildlife-sightings/">Wildlife Sightings</a></b><br><sub>Bear sightings across Japan on one map</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%" valign="top"><a href="https://github.com/yasumorishima/earth-vital-signs"><img src="https://raw.githubusercontent.com/yasumorishima/earth-vital-signs/main/kaggle/cover.jpg" height="120" alt="Earth with a rising temperature line"></a><br><b><a href="https://github.com/yasumorishima/earth-vital-signs">Earth Vital Signs</a></b><br><sub>Sea ice, CO2 and temperature, daily</sub></td>
+<td align="center" width="33%" valign="top"><a href="https://github.com/yasumorishima/japan-road-traffic"><img src="https://raw.githubusercontent.com/yasumorishima/japan-road-traffic/main/docs/figures/day_japan.gif" height="120" alt="Animated map of traffic across Japan"></a><br><b><a href="https://github.com/yasumorishima/japan-road-traffic">Japan Road Traffic</a></b><br><sub>A day of highway traffic, animated</sub></td>
+<td align="center" width="33%" valign="top"><a href="https://github.com/yasumorishima/realtime-open-data"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/geo.png" height="120" alt="Japan earthquake map"></a><br><b><a href="https://github.com/yasumorishima/realtime-open-data">All open-data projects</a></b><br><sub>Index of every realtime project</sub></td>
+</tr>
+</table>
+
+<details>
+<summary>🔧 Details, evaluation and data notes</summary>
 
 <table>
 <tr>
@@ -332,9 +371,28 @@ Also in baseball-cv: [comparison with professional players](https://github.com/y
 
 </details>
 
+</details>
+
 ---
 
 ## 🧾 Document OCR
+
+<table>
+<tr>
+<td align="center" width="50%" valign="top"><a href="https://github.com/yasumorishima/baseball-scorebook-reader"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/score.gif" height="150" alt="Reading a handwritten scorebook"></a><br><b><a href="https://github.com/yasumorishima/baseball-scorebook-reader">Scorebook Reader</a></b><br><sub>Photo of a paper scorebook → stats</sub></td>
+<td align="center" width="50%" valign="top"><a href="https://github.com/yasumorishima/document-extraction-lab"><img src="https://raw.githubusercontent.com/yasumorishima/document-extraction-lab/main/topics/glyph-table/images/blog/fig-problem-en.png" height="150" alt="A normal PDF next to one with no text inside"></a><br><b><a href="https://github.com/yasumorishima/document-extraction-lab">Document Extraction Lab</a></b><br><sub>Reading PDFs whose text cannot be copied</sub></td>
+</tr>
+</table>
+
+<details>
+<summary>🖼 How the PDF reader works</summary>
+
+<img src="https://raw.githubusercontent.com/yasumorishima/document-extraction-lab/main/topics/glyph-table/images/blog/fig-flow-en.png" width="420" alt="Collect glyph shapes, group them, four AI models name each group, a person checks disagreements, then every month is a table lookup">
+
+</details>
+
+<details>
+<summary>🔧 Technical details and results</summary>
 
 <details>
 <summary>Approach</summary>
@@ -404,13 +462,17 @@ Characters drawn as vector outlines, so there is no text to copy. The usual answ
 
 </details>
 
+</details>
+
 ---
 
 ## 🌐 Open Source Contributions
 
-<!-- OSS_STATS_START -->(218 PRs / 171 Merged)<!-- OSS_STATS_END --> across 49 repositories. See [oss-contributions](https://github.com/yasumorishima/oss-contributions) for full details.
+**Open source:** <!-- OSS_STATS_START -->(218 PRs / 171 Merged)<!-- OSS_STATS_END --> across 49 repositories. See [oss-contributions](https://github.com/yasumorishima/oss-contributions) for full details.
 
-PR review: CodeRabbit, with one central config in [coderabbit](https://github.com/yasumorishima/coderabbit) 🔒 *(private, central config; docs-only PRs stay quiet)*, and CodeQL on public repos and forks, with coverage and triage notes in [codeql](https://github.com/yasumorishima/codeql) 🔒 *(private, coverage and triage notes)*.
+<a href="https://github.com/dfinity/icp-js-core/pull/1270"><img src="https://github.com/dfinity.png?size=96" width="44" height="44" alt="dfinity" title="dfinity"></a> <a href="https://github.com/line/line-bot-mcp-server/pull/369"><img src="https://github.com/line.png?size=96" width="44" height="44" alt="line" title="line"></a> <a href="https://github.com/daisy/MathCAT/pull/936"><img src="https://github.com/daisy.png?size=96" width="44" height="44" alt="daisy" title="daisy"></a> <a href="https://github.com/codeforjapan/mapprint/pull/563"><img src="https://github.com/codeforjapan.png?size=96" width="44" height="44" alt="codeforjapan" title="codeforjapan"></a> <a href="https://github.com/team-mirai"><img src="https://github.com/team-mirai.png?size=96" width="44" height="44" alt="team-mirai" title="team-mirai"></a> <a href="https://github.com/pyomeca/ezc3d/pull/384"><img src="https://github.com/pyomeca.png?size=96" width="44" height="44" alt="pyomeca" title="pyomeca"></a> <a href="https://github.com/hotosm/openaerialmap/pull/289"><img src="https://github.com/hotosm.png?size=96" width="44" height="44" alt="hotosm" title="hotosm"></a> <a href="https://github.com/apache/fineract-backoffice-ui/pull/321"><img src="https://github.com/apache.png?size=96" width="44" height="44" alt="apache" title="apache"></a> <a href="https://github.com/MobilityData/gtfs-validator/pull/2177"><img src="https://github.com/MobilityData.png?size=96" width="44" height="44" alt="MobilityData" title="MobilityData"></a> <a href="https://github.com/PHPOffice/PHPPresentation/pull/897"><img src="https://github.com/PHPOffice.png?size=96" width="44" height="44" alt="PHPOffice" title="PHPOffice"></a> <a href="https://github.com/sugarlabs/musicblocks-v4/pull/774"><img src="https://github.com/sugarlabs.png?size=96" width="44" height="44" alt="sugarlabs" title="sugarlabs"></a>
+
+<sub>Projects I have contributed to. Tap a logo to see one of the changes.</sub>
 
 <details>
 <summary>PR highlights (click to expand)</summary>
@@ -454,15 +516,30 @@ PR review: CodeRabbit, with one central config in [coderabbit](https://github.co
 
 </details>
 
+<details>
+<summary>🔧 How my own PRs are reviewed</summary>
+
+PR review: CodeRabbit, with one central config in [coderabbit](https://github.com/yasumorishima/coderabbit) 🔒 *(private, central config; docs-only PRs stay quiet)*, and CodeQL on public repos and forks, with coverage and triage notes in [codeql](https://github.com/yasumorishima/codeql) 🔒 *(private, coverage and triage notes)*.
+
+</details>
+
 ---
 
 ## 📊 Data & Competitions
+
+<table>
+<tr>
+<td align="center" width="33%" valign="top"><a href="https://www.kaggle.com/yasunorim"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/kaggle.svg" height="120" alt="Kaggle"></a><br><b><a href="https://www.kaggle.com/yasunorim">Kaggle</a></b><br><sub>Competitions, notebooks and datasets</sub></td>
+<td align="center" width="33%" valign="top"><a href="https://github.com/yasumorishima/signate-comp"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/signate.svg" height="120" alt="SIGNATE"></a><br><b><a href="https://github.com/yasumorishima/signate-comp">SIGNATE</a></b> 🔒 <i>(private, competition code)</i><br><sub>Japanese AI competitions</sub></td>
+<td align="center" width="33%" valign="top"><a href="https://github.com/yasumorishima/drivendata-comp"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/drivendata.svg" height="120" alt="DrivenData"></a><br><b><a href="https://github.com/yasumorishima/drivendata-comp">DrivenData</a></b><br><sub>Competitions run on GitHub Actions + GPU</sub></td>
+</tr>
+</table>
 
 ### Kaggle
 
 🔗 **[Kaggle Profile](https://www.kaggle.com/yasunorim)** · **[Competition Code (GitHub)](https://github.com/yasumorishima/kaggle-competitions)** · **[Notebooks](https://www.kaggle.com/yasunorim/code)** · **[Datasets](https://www.kaggle.com/yasunorim/datasets)** · [kaggle-notes](https://github.com/yasumorishima/kaggle-notes) 🔒 *(private, check logs and backlog)*
 
-<!-- KAGGLE_COMP_STATS_START -->Notebooks Expert | 🥉 15 Bronze Notebook Medals<!-- KAGGLE_COMP_STATS_END -->
+**Kaggle:** <!-- KAGGLE_COMP_STATS_START -->Notebooks Expert | 🥉 15 Bronze Notebook Medals<!-- KAGGLE_COMP_STATS_END -->
 
 **Active:** [Santa 2026](https://www.kaggle.com/competitions/santa-2026) ([search](https://github.com/yasumorishima/kaggle-competitions/tree/main/santa-2026), <!-- RANK_SANTA2026_START -->129/3085<!-- RANK_SANTA2026_END -->) · [Generalist Gaming Agent](https://www.kaggle.com/competitions/generalist-gaming-agent) ([agent](https://github.com/yasumorishima/kaggle-competitions/tree/main/gga), <!-- RANK_GGA_START -->266/316<!-- RANK_GGA_END -->)
 
@@ -485,7 +562,7 @@ PR review: CodeRabbit, with one central config in [coderabbit](https://github.co
 
 ### Kaggle Datasets
 
-<!-- KAGGLE_DS_STATS_START -->11 public datasets<!-- KAGGLE_DS_STATS_END --> · **[All datasets on Kaggle →](https://www.kaggle.com/yasunorim/datasets)**
+**Datasets:** <!-- KAGGLE_DS_STATS_START -->11 public datasets<!-- KAGGLE_DS_STATS_END --> · **[All datasets on Kaggle →](https://www.kaggle.com/yasunorim/datasets)**
 
 | Dataset | Description |
 |---------|-------------|
@@ -525,6 +602,14 @@ PR review: CodeRabbit, with one central config in [coderabbit](https://github.co
 
 ## 📱 Mobile & Web Apps
 
+<table>
+<tr>
+<td align="center" width="33%" valign="top"><a href="https://play.google.com/store/apps/details?id=com.diary.daily"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/diary.png" height="120" alt="Daily Diary app screens"></a><br><b><a href="https://play.google.com/store/apps/details?id=com.diary.daily">Daily Diary</a></b><br><sub>A diary app in 10 languages, on Google Play</sub></td>
+<td align="center" width="33%" valign="top"><a href="https://yasumorishima.github.io/fire-gapps/"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/fire.jpg" height="120" alt="Fire tablet helper page"></a><br><b><a href="https://yasumorishima.github.io/fire-gapps/">Fire Tablet Helper</a></b><br><sub>Step-by-step Google Play setup for Fire tablets</sub></td>
+<td align="center" width="33%" valign="top"><a href="https://github.com/yasumorishima/icrc167-android"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/icrc167-flow-light.svg" height="120" alt="Internet Identity sign-in flow"></a><br><b><a href="https://github.com/yasumorishima/icrc167-android">icrc167-android</a></b><br><sub>Sign in with a fingerprint, no server needed</sub></td>
+</tr>
+</table>
+
 <details>
 <summary>2 apps — Daily Diary (Google Play) · Fire Tablet Google Play Helper</summary>
 
@@ -536,6 +621,9 @@ PR review: CodeRabbit, with one central config in [coderabbit](https://github.co
 </details>
 
 ### [icrc167-android](https://github.com/yasumorishima/icrc167-android) — Internet Identity login for native Android (Active)
+
+<details>
+<summary>🖼 How the sign-in works, and what was measured</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/icrc167-flow-dark.svg">
@@ -563,9 +651,24 @@ Demo passed on a real phone (2026-09-14) · passkey issue [dfinity/internet-iden
 
 `Kotlin / Android / BLS12-381 · Ed25519 · ECDSA P-256 / CBOR / GitHub Actions`
 
+</details>
+
 ---
 
 ## 📦 PyPI Packages
+
+<table>
+<tr>
+<td align="center" width="33%" valign="top"><b><a href="https://github.com/yasumorishima/savant-extras">savant-extras</a></b><br><a href="https://pypi.org/project/savant-extras/"><img src="https://img.shields.io/pypi/v/savant-extras?label=PyPI" alt="PyPI version"></a> <img src="https://img.shields.io/pypi/dm/savant-extras?label=downloads" alt="downloads per month"><br><sub>Baseball Savant leaderboards</sub></td>
+<td align="center" width="33%" valign="top"><b><a href="https://github.com/yasumorishima/baseball-field-viz">baseball-field-viz</a></b><br><a href="https://pypi.org/project/baseball-field-viz/"><img src="https://img.shields.io/pypi/v/baseball-field-viz?label=PyPI" alt="PyPI version"></a> <img src="https://img.shields.io/pypi/dm/baseball-field-viz?label=downloads" alt="downloads per month"><br><sub>Draw a ballpark and spray charts</sub></td>
+<td align="center" width="33%" valign="top"><b><a href="https://github.com/yasumorishima/kaggle-notebook-deploy">kaggle-notebook-deploy</a></b><br><a href="https://pypi.org/project/kaggle-notebook-deploy/"><img src="https://img.shields.io/pypi/v/kaggle-notebook-deploy?label=PyPI" alt="PyPI version"></a> <img src="https://img.shields.io/pypi/dm/kaggle-notebook-deploy?label=downloads" alt="downloads per month"><br><sub>Kaggle notebooks via git push</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%" valign="top"><b><a href="https://github.com/yasumorishima/kaggle-wandb-sync">kaggle-wandb-sync</a></b><br><a href="https://pypi.org/project/kaggle-wandb-sync/"><img src="https://img.shields.io/pypi/v/kaggle-wandb-sync?label=PyPI" alt="PyPI version"></a> <img src="https://img.shields.io/pypi/dm/kaggle-wandb-sync?label=downloads" alt="downloads per month"><br><sub>Kaggle runs to W&B</sub></td>
+<td align="center" width="33%" valign="top"><b><a href="https://github.com/yasumorishima/signate-deploy">signate-deploy</a></b><br><a href="https://pypi.org/project/signate-deploy/"><img src="https://img.shields.io/pypi/v/signate-deploy?label=PyPI" alt="PyPI version"></a> <img src="https://img.shields.io/pypi/dm/signate-deploy?label=downloads" alt="downloads per month"><br><sub>SIGNATE via GitHub Actions</sub></td>
+<td align="center" width="33%" valign="top"><b><a href="https://github.com/yasumorishima/signate-wandb-sync">signate-wandb-sync</a></b><br><a href="https://pypi.org/project/signate-wandb-sync/"><img src="https://img.shields.io/pypi/v/signate-wandb-sync?label=PyPI" alt="PyPI version"></a> <img src="https://img.shields.io/pypi/dm/signate-wandb-sync?label=downloads" alt="downloads per month"><br><sub>SIGNATE scores to W&B</sub></td>
+</tr>
+</table>
 
 <details>
 <summary>6 packages (click to expand)</summary>
@@ -585,7 +688,7 @@ Demo passed on a real phone (2026-09-14) · passkey issue [dfinity/internet-iden
 
 ## 🔬 Learning Projects
 
-<a href="https://iqjbc-7aaaa-aaaaj-qnnsa-cai.icp0.io/"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/sansuu-shogi-sora.gif" width="600" alt="Sansuu, Shogi &amp; Sora: an arithmetic drill, a shogi game and tonight's sky, running on three phones"></a>
+<a href="https://iqjbc-7aaaa-aaaaj-qnnsa-cai.icp0.io/"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/sansuu-shogi-sora.gif" width="360" alt="Sansuu, Shogi &amp; Sora: an arithmetic drill, a shogi game and tonight's sky, running on three phones"></a>
 
 **[Sansuu, Shogi & Sora](https://iqjbc-7aaaa-aaaaj-qnnsa-cai.icp0.io/)** — a free learning site for kids on the Internet Computer: arithmetic drills, shogi and tonight's real sky. No ads, no sign-up, records stay on the device.<br>
 <sub>こども向けの無料の学習サイト。さんすうドリル・しょうぎ・いまの星空。広告なし・登録なし・記録は端末の中だけ。</sub>
