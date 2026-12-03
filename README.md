@@ -19,8 +19,8 @@ Manufacturing Engineer & Data Analyst with <!-- CAREER_YEARS_START -->18<!-- CAR
 
 <table>
 <tr>
-<td align="center" width="50%" valign="top"><a href="https://github.com/yasumorishima/stackchan-lab"><img src="https://raw.githubusercontent.com/yasumorishima/stackchan-lab/main/docs/media/stackchan.jpg" width="200" alt="Stack-chan, a small desk robot"></a><br><b><a href="https://github.com/yasumorishima/stackchan-lab">stackchan-lab</a></b><br><sub>A desk robot that talks and sings cheer songs</sub></td>
-<td align="center" width="50%" valign="top"><a href="https://github.com/yasumorishima/rpi5-infra"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/rpi5-infra.svg" width="200" alt="The robot's Raspberry Pi 5 home server"></a><br><b><a href="https://github.com/yasumorishima/rpi5-infra">rpi5-infra</a></b> 🔒 <i>(private, config record)</i><br><sub>The robot's home server, saved so it can be rebuilt</sub></td>
+<td align="center" width="50%" valign="top"><a href="https://github.com/yasumorishima/stackchan-lab"><img src="https://raw.githubusercontent.com/yasumorishima/stackchan-lab/main/docs/media/stackchan.jpg" height="150" alt="Stack-chan, a small desk robot"></a><br><b><a href="https://github.com/yasumorishima/stackchan-lab">stackchan-lab</a></b><br><sub>A desk robot that talks and sings cheer songs</sub></td>
+<td align="center" width="50%" valign="top"><a href="https://github.com/yasumorishima/rpi5-infra"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/rpi5-infra.svg" height="150" alt="The robot's Raspberry Pi 5 home server"></a><br><b><a href="https://github.com/yasumorishima/rpi5-infra">rpi5-infra</a></b> 🔒 <i>(private, config record)</i><br><sub>The robot's home server, saved so it can be rebuilt</sub></td>
 </tr>
 </table>
 
@@ -29,12 +29,12 @@ Manufacturing Engineer & Data Analyst with <!-- CAREER_YEARS_START -->18<!-- CAR
 
 <table>
 <tr>
-<td align="center"><img src="https://raw.githubusercontent.com/yasumorishima/stackchan-lab/main/docs/media/kyoda-cheer-song.gif" width="300" alt="Stack-chan singing a cheer song"><br><sub>Singing a cheer song</sub></td>
-<td align="center"><img src="https://raw.githubusercontent.com/yasumorishima/stackchan-lab/main/docs/media/readme/can.png" width="300" alt="What it can do: weather, news, baseball, cheer songs, money, quake and typhoon alerts, trains and more"><br><sub>What it can do</sub></td>
+<td align="center"><img src="https://raw.githubusercontent.com/yasumorishima/stackchan-lab/main/docs/media/kyoda-cheer-song.gif" height="200" alt="Stack-chan singing a cheer song"><br><sub>Singing a cheer song</sub></td>
+<td align="center"><img src="https://raw.githubusercontent.com/yasumorishima/stackchan-lab/main/docs/media/readme/can.png" width="260" alt="What it can do: weather, news, baseball, cheer songs, money, quake and typhoon alerts, trains and more"><br><sub>What it can do</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="https://raw.githubusercontent.com/yasumorishima/stackchan-lab/main/docs/media/readme/how.png" width="300" alt="How it works: you talk, the Pi at home listens, an AI thinks, looks things up, and answers by voice"><br><sub>How it works</sub></td>
-<td align="center"><img src="https://raw.githubusercontent.com/yasumorishima/stackchan-lab/main/docs/media/readme/wait.png" width="300" alt="It says 'just a moment' within 1.8 seconds instead of going silent"><br><sub>Never leaves you waiting in silence</sub></td>
+<td align="center"><img src="https://raw.githubusercontent.com/yasumorishima/stackchan-lab/main/docs/media/readme/how.png" width="260" alt="How it works: you talk, the Pi at home listens, an AI thinks, looks things up, and answers by voice"><br><sub>How it works</sub></td>
+<td align="center"><img src="https://raw.githubusercontent.com/yasumorishima/stackchan-lab/main/docs/media/readme/wait.png" width="260" alt="It says 'just a moment' within 1.8 seconds instead of going silent"><br><sub>Never leaves you waiting in silence</sub></td>
 </tr>
 </table>
 
@@ -90,15 +90,15 @@ Write-up: [stackchan-lab](https://github.com/yasumorishima/stackchan-lab#readme)
 
 <table>
 <tr>
-<td align="center" width="50%" valign="top"><a href="https://minami-baseball-ob.vercel.app/"><img src="https://raw.githubusercontent.com/yasumorishima/minami-baseball-ob-docs/main/screenshots/top-pc.png" width="260" alt="Minami Baseball OB site, top page"></a><br><b><a href="https://minami-baseball-ob.vercel.app/">Minami Baseball OB</a></b> · <a href="https://github.com/yasumorishima/minami-baseball-ob-docs">docs</a><br><sub>Alumni association site, game records back to 1955</sub></td>
-<td align="center" width="50%" valign="top"><a href="https://yokohama-funnies.vercel.app/"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/yokohama-funnies.jpg" width="260" alt="Yokohama Funnies team site, top page"></a><br><b><a href="https://yokohama-funnies.vercel.app/">Yokohama Funnies</a></b> · <a href="https://github.com/yasumorishima/yokohama-funnies-docs">docs</a><br><sub>Amateur baseball team site with player stats</sub></td>
+<td align="center" width="50%" valign="top"><a href="https://minami-baseball-ob.vercel.app/"><img src="https://raw.githubusercontent.com/yasumorishima/minami-baseball-ob-docs/main/screenshots/top-pc.png" height="150" alt="Minami Baseball OB site, top page"></a><br><b><a href="https://minami-baseball-ob.vercel.app/">Minami Baseball OB</a></b> · <a href="https://github.com/yasumorishima/minami-baseball-ob-docs">docs</a><br><sub>Alumni association site, game records back to 1955</sub></td>
+<td align="center" width="50%" valign="top"><a href="https://yokohama-funnies.vercel.app/"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/yokohama-funnies.jpg" height="150" alt="Yokohama Funnies team site, top page"></a><br><b><a href="https://yokohama-funnies.vercel.app/">Yokohama Funnies</a></b> · <a href="https://github.com/yasumorishima/yokohama-funnies-docs">docs</a><br><sub>Amateur baseball team site with player stats</sub></td>
 </tr>
 </table>
 
 <details>
 <summary>📸 More screenshots</summary>
 
-<a href="https://minami-baseball-ob.vercel.app/"><img src="https://raw.githubusercontent.com/yasumorishima/minami-baseball-ob-docs/main/screenshots/results.png" width="300" alt="Minami Baseball OB game results page"></a>
+<a href="https://minami-baseball-ob.vercel.app/"><img src="https://raw.githubusercontent.com/yasumorishima/minami-baseball-ob-docs/main/screenshots/results.png" width="240" alt="Minami Baseball OB game results page"></a>
 
 <sub>Minami Baseball OB: game results back to 1955</sub>
 
