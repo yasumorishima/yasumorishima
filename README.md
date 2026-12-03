@@ -145,7 +145,7 @@ Organised like a club's data-science group. MLB Statcast and public NPB stats, f
 
 | Project | What it answers | Links |
 |---|---|---|
-| **[MLB Win Probability Engine](https://github.com/yasumorishima/mlb-win-probability)** | Win probability from 915K plate appearances + a Claude bench coach | [Live](https://mlb-wp-engine.streamlit.app/) · [Result](https://github.com/yasumorishima/mlb-win-probability/blob/master/research/steal_claude/RESULTS.md) |
+| **[MLB Win Probability Engine](https://github.com/yasumorishima/mlb-win-probability)** | Win probability from 915K plate appearances + a Claude bench coach | [Live](https://yasumorishima.github.io/mlb-win-probability/) · [Result](https://github.com/yasumorishima/mlb-win-probability/blob/master/research/steal_claude/RESULTS.md) |
 | **[NPB Team Simulation](https://github.com/yasumorishima/npb-prediction)** | Monte Carlo season simulation | [Live](https://npb-prediction.streamlit.app/) · [Result](https://github.com/yasumorishima/npb-prediction/blob/main/data/backtest/2026_team_result.md) |
 | **[Next-Pitch Forecast](https://github.com/yasumorishima/mlb-pitch-forecast)** | Which pitch type comes next? Beats usage tables for 97.5% of pitchers | [Results](https://github.com/yasumorishima/mlb-pitch-forecast/blob/main/RESULTS.md) |
 | **[Pitch Shape × Swing Shape](https://github.com/yasumorishima/kaggle-datasets/tree/matchup-diag/pitch-swing-matchup)** *(in progress)* | Does pitch shape vs swing shape change the outcome? | [Plan & results](https://github.com/yasumorishima/kaggle-datasets/tree/matchup-diag/pitch-swing-matchup) |
@@ -194,7 +194,7 @@ Organised like a club's data-science group. MLB Statcast and public NPB stats, f
 | **NPB 2026** | Out-of-sample: beats both floors, ≈ Marcel alone | [JP](https://zenn.dev/shogaku/articles/npb-bayes-integration-production) / [EN](https://dev.to/yasumorishima/adding-bayesian-ensemble-monte-carlo-to-an-npb-prediction-app-58po) |
 | **NPB 2026 Teams** | Median-wins MAE 5.83; win ranges too narrow | [Result](https://github.com/yasumorishima/npb-prediction/blob/main/data/backtest/2026_team_result.md) |
 | **NPB 2021 Backtest** | MAE **10.90W** | [Repo](https://github.com/yasumorishima/npb-prediction/tree/main/research/2021-backtest) |
-| **MLB WP Engine** | Held-out 2026 Brier 0.158 | [Live](https://mlb-wp-engine.streamlit.app/) |
+| **MLB WP Engine** | Held-out 2026 Brier 0.158 | [Live](https://yasumorishima.github.io/mlb-win-probability/) |
 | **Baseball MLOps** | wOBA MAE .0287 (Marcel .0326) / xFIP MAE 0.483 (Marcel 0.558) | [Live](https://baseball-mlops.streamlit.app/) |
 
 </details>
@@ -375,7 +375,7 @@ Getting data out of documents (PDFs, scans, images), one topic per folder. Self-
 | --- | --- |
 | [glyph-table](https://github.com/yasumorishima/document-extraction-lab/tree/main/topics/glyph-table): PDFs whose text cannot be copied | evaluated against OCR, 4 Claude models and two related OSS tools on self-made samples and a real monthly report: **0 silent errors**, unknown shapes flagged with "?" |
 
-Reported upstream (2026-11): [pdf-glyph-mapping #10](https://github.com/shreevatsa/pdf-glyph-mapping/issues/10#issuecomment-7093906215) (4 breaks reproduced on the author's data, two one-line fixes proposed) · [CUNY pdf-accessibility-app #92](https://github.com/CUNY-AI-Lab/pdf-accessibility-app/issues/92) (look-alike substitutions pass unflagged; the maintainers addressed the gaps in their PR #100) · [#93](https://github.com/CUNY-AI-Lab/pdf-accessibility-app/issues/93) (characters missing from Japanese screen-reader text; fixed by their PR #94, OCRmyPDF 17.13.0) · [docling #2963](https://github.com/docling-project/docling/issues/2963#issuecomment-7120958919) (OCR fallback for PDFs without ToUnicode silently swaps look-alikes; [follow-up](https://github.com/docling-project/docling/issues/2963#issuecomment-7247746464))
+Reported upstream (2026-11): [pdf-glyph-mapping #10](https://github.com/shreevatsa/pdf-glyph-mapping/issues/10#issuecomment-7093906215) · [CUNY pdf-accessibility-app #92](https://github.com/CUNY-AI-Lab/pdf-accessibility-app/issues/92) and [#93](https://github.com/CUNY-AI-Lab/pdf-accessibility-app/issues/93) (both addressed by the maintainers) · [docling #2963](https://github.com/docling-project/docling/issues/2963#issuecomment-7120958919) ([follow-up](https://github.com/docling-project/docling/issues/2963#issuecomment-7247746464))
 
 Also tried (2026-12): a small ML reader for the shapes the table leaves as "?" — it fills many of them but adds silent errors on near-identical characters (一/ー, I/l), so it is kept as a suggestion for a person, not used automatically ([results, Japanese](https://github.com/yasumorishima/document-extraction-lab/blob/main/topics/glyph-table/results/ml-2026-12.md)).
 
