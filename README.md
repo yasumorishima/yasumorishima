@@ -13,7 +13,30 @@ Manufacturing Engineer & Data Analyst with <!-- CAREER_YEARS_START -->18<!-- CAR
   <img alt="At a glance: open-source, GitHub Actions automation, Kaggle and package metrics" src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/dashboard-light.svg">
 </picture>
 
-**Jump to** — [Robotics](#-robotics--embedded) · [Baseball websites](#-baseball-websites) · [Baseball analytics](#-baseball-analytics) · [Realtime open data](#-realtime-open-data) · [Document OCR](#-document-ocr) · [Open source](#-open-source-contributions) · [Competitions](#-data--competitions) · [Mobile and web apps](#-mobile--web-apps) · [PyPI](#-pypi-packages) · [Learning projects](#-learning-projects) · [Tech stack](#️-tech-stack) · [Career](#-career) · [Patents](#-patents) · [Contact](#-contact--blog)
+## 🎬 In Pictures
+
+What I build, in a minute — no code needed to follow. Tap a picture to open it.<br>
+<sub>コードを読まなくても分かる、作ったもの 9 つ。画像を押すと開きます。</sub>
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://iqjbc-7aaaa-aaaaj-qnnsa-cai.icp0.io/"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/gallery/kimaru.gif" width="100%" alt="Sansuu, Shogi &amp; Sora — learning site for kids"></a><br><b>Sansuu, Shogi &amp; Sora — learning site for kids</b><br><sub>Arithmetic drills, shogi, tonight's real sky and toddler games. No ads, no sign-up.</sub><br><sub>こども向けの学習サイト。広告なし・登録なし</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/yasumorishima/stackchan-lab"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/gallery/stackchan.jpg" width="100%" alt="Stack-chan — a talking desk robot"></a><br><b>Stack-chan — a talking desk robot</b><br><sub>Listens, answers in Japanese, tells the weather and sings.</sub><br><sub>話しかけると日本語で答える、机の上のロボット</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/yasumorishima/baseball-scorebook-reader"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/gallery/score.gif" width="100%" alt="Scorebook reader"></a><br><b>Scorebook reader</b><br><sub>Take a photo of a handwritten scorebook; get the stats table.</sub><br><sub>手書きのスコアブックを撮ると、成績表になる</sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://minami-baseball-ob.vercel.app/"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/gallery/ob.gif" width="100%" alt="Alumni association website"></a><br><b>Alumni association website</b><br><sub>Results, photos and news for a high-school baseball alumni group. In use.</sub><br><sub>高校野球部 OB 会の公式サイト（運用中）</sub></td>
+<td width="33%" valign="top"><a href="https://yokohama-funnies.vercel.app/"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/gallery/fun.gif" width="100%" alt="Amateur team website"></a><br><b>Amateur team website</b><br><sub>News, weather at the ground, results and photos for a weekend team.</sub><br><sub>草野球チームのサイト（運用中）</sub></td>
+<td width="33%" valign="top"><a href="https://yasumorishima.github.io/wbc-scouting/"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/gallery/wbc.gif" width="100%" alt="WBC 2026 scouting reports"></a><br><b>WBC 2026 scouting reports</b><br><sub>Pitcher and batter reports for each team, open in any browser.</sub><br><sub>WBC 2026 の 対戦相手の分析レポート</sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://play.google.com/store/apps/details?id=com.diary.daily"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/gallery/diary.png" width="100%" alt="Daily Diary (Google Play)"></a><br><b>Daily Diary (Google Play)</b><br><sub>A diary app in 10 languages that works offline.</sub><br><sub>10 か国語の日記アプリ。Google Play で公開中</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/yasumorishima/japan-geohazard-monitor"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/gallery/geo.png" width="100%" alt="Japan earthquake map"></a><br><b>Japan earthquake map</b><br><sub>Earthquakes around Japan on one live map, updated automatically.</sub><br><sub>日本の地震を 1 枚の地図に、自動で更新</sub></td>
+<td width="33%" valign="top"><a href="https://github.com/yasumorishima/pitching-pose-one-camera"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/gallery/pose.gif" width="100%" alt="Pitching form from one camera"></a><br><b>Pitching form from one camera</b><br><sub>Turns a single video of a pitcher into a moving skeleton to check form.</sub><br><sub>1 台のカメラの動画から、投球フォームの骨格を取り出す</sub></td>
+</tr>
+</table>
+
+**Jump to** — [In pictures](#-in-pictures) · [Robotics](#-robotics--embedded) · [Baseball websites](#-baseball-websites) · [Baseball analytics](#-baseball-analytics) · [Realtime open data](#-realtime-open-data) · [Document OCR](#-document-ocr) · [Open source](#-open-source-contributions) · [Competitions](#-data--competitions) · [Mobile and web apps](#-mobile--web-apps) · [PyPI](#-pypi-packages) · [Learning projects](#-learning-projects) · [Tech stack](#️-tech-stack) · [Career](#-career) · [Patents](#-patents) · [Contact](#-contact--blog)
 
 ## 🤖 Robotics / Embedded
 
