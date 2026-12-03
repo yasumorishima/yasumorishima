@@ -17,12 +17,33 @@ Manufacturing Engineer & Data Analyst with <!-- CAREER_YEARS_START -->18<!-- CAR
 
 ## 🤖 Robotics / Embedded
 
-### [stackchan-lab](https://github.com/yasumorishima/stackchan-lab) — M5 Stack-chan Development Log (Active)
+<table>
+<tr>
+<td align="center" width="50%" valign="top"><a href="https://github.com/yasumorishima/stackchan-lab"><img src="https://raw.githubusercontent.com/yasumorishima/stackchan-lab/main/docs/media/stackchan.jpg" width="200" alt="Stack-chan, a small desk robot"></a><br><b><a href="https://github.com/yasumorishima/stackchan-lab">stackchan-lab</a></b><br><sub>A desk robot that talks and sings cheer songs</sub></td>
+<td align="center" width="50%" valign="top"><a href="https://github.com/yasumorishima/rpi5-infra"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/rpi5-infra.svg" width="200" alt="The robot's Raspberry Pi 5 home server"></a><br><b><a href="https://github.com/yasumorishima/rpi5-infra">rpi5-infra</a></b> 🔒 <i>(private, config record)</i><br><sub>The robot's home server, saved so it can be rebuilt</sub></td>
+</tr>
+</table>
 
 <details>
-<summary>How the voice loop runs</summary>
+<summary>🎬 See it sing, and what it can do</summary>
 
-Stack-chan (`M5STACK-K151`) on a self-hosted Raspberry Pi 5 server — 19 server tools · 11 device tools over MCP · sings 16 cheer songs · stock firmware
+<table>
+<tr>
+<td align="center"><img src="https://raw.githubusercontent.com/yasumorishima/stackchan-lab/main/docs/media/kyoda-cheer-song.gif" width="300" alt="Stack-chan singing a cheer song"><br><sub>Singing a cheer song</sub></td>
+<td align="center"><img src="https://raw.githubusercontent.com/yasumorishima/stackchan-lab/main/docs/media/readme/can.png" width="300" alt="What it can do: weather, news, baseball, cheer songs, money, quake and typhoon alerts, trains and more"><br><sub>What it can do</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="https://raw.githubusercontent.com/yasumorishima/stackchan-lab/main/docs/media/readme/how.png" width="300" alt="How it works: you talk, the Pi at home listens, an AI thinks, looks things up, and answers by voice"><br><sub>How it works</sub></td>
+<td align="center"><img src="https://raw.githubusercontent.com/yasumorishima/stackchan-lab/main/docs/media/readme/wait.png" width="300" alt="It says 'just a moment' within 1.8 seconds instead of going silent"><br><sub>Never leaves you waiting in silence</sub></td>
+</tr>
+</table>
+
+</details>
+
+<details>
+<summary>🔧 Technical details</summary>
+
+**Voice loop** — Stack-chan (`M5STACK-K151`) on a self-hosted Raspberry Pi 5 server — 19 server tools · 11 device tools over MCP · sings 16 cheer songs · stock firmware
 
 | Stage | |
 | --- | --- |
@@ -35,10 +56,7 @@ Stack-chan (`M5STACK-K151`) on a self-hosted Raspberry Pi 5 server — 19 server
 | Latency | spoken sentence by sentence while the reply streams |
 | Shipping | Pi polls `main`, tests on staging, swaps in, rolls back on failure |
 
-</details>
-
-<details>
-<summary>What went wrong, and what it turned out to be</summary>
+**What went wrong, and what it turned out to be**
 
 | Symptom | Cause |
 | --- | --- |
@@ -51,49 +69,45 @@ Stack-chan (`M5STACK-K151`) on a self-hosted Raspberry Pi 5 server — 19 server
 
 More in the [server notes](https://github.com/yasumorishima/stackchan-lab/tree/main/server#readme).
 
-</details>
-
 Write-up: [stackchan-lab](https://github.com/yasumorishima/stackchan-lab#readme) · [stackchan-logs](https://github.com/yasumorishima/stackchan-logs) 🔒 *(private, server logs)* · [stackchan-cache](https://github.com/yasumorishima/stackchan-cache) 🔒 *(private, song cache)*
 
 `M5Stack CoreS3 (ESP32-S3) / Raspberry Pi 5 / Python (aiohttp, WebSocket) / sherpa-onnx + ReazonSpeech / Open JTalk / MCP / Opus`
 
-### [rpi5-infra](https://github.com/yasumorishima/rpi5-infra) 🔒 *(private, config record)*
-
-<details>
-<summary>What it records, and what it leaves out</summary>
-
-Config record for the robot's Pi 5, so it can be rebuilt after an SD failure.
+**rpi5-infra** — config record for the robot's Pi 5, so it can be rebuilt after an SD failure.
 
 | | |
 | --- | --- |
 | Recorded | firewall, systemd units, cron, listening ports, running services |
 | Left out | secrets and credential files |
 
-</details>
-
 `Raspberry Pi OS / systemd / ufw / cron / Tailscale`
+
+</details>
 
 ---
 
 ## ⚾ Baseball Websites
 
-### [Minami Baseball OB](https://minami-baseball-ob.vercel.app/) — Alumni Association Site (In Production)
-
 <table>
 <tr>
-<td align="center"><b>PC (Light)</b></td>
-<td align="center"><b>Game Results</b></td>
-</tr>
-<tr>
-<td><a href="https://minami-baseball-ob.vercel.app/"><img src="https://raw.githubusercontent.com/yasumorishima/minami-baseball-ob-docs/main/screenshots/top-pc.png" width="420"></a></td>
-<td><img src="https://raw.githubusercontent.com/yasumorishima/minami-baseball-ob-docs/main/screenshots/results.png" width="420"></td>
+<td align="center" width="50%" valign="top"><a href="https://minami-baseball-ob.vercel.app/"><img src="https://raw.githubusercontent.com/yasumorishima/minami-baseball-ob-docs/main/screenshots/top-pc.png" width="260" alt="Minami Baseball OB site, top page"></a><br><b><a href="https://minami-baseball-ob.vercel.app/">Minami Baseball OB</a></b> · <a href="https://github.com/yasumorishima/minami-baseball-ob-docs">docs</a><br><sub>Alumni association site, game records back to 1955</sub></td>
+<td align="center" width="50%" valign="top"><a href="https://yokohama-funnies.vercel.app/"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/yokohama-funnies.jpg" width="260" alt="Yokohama Funnies team site, top page"></a><br><b><a href="https://yokohama-funnies.vercel.app/">Yokohama Funnies</a></b> · <a href="https://github.com/yasumorishima/yokohama-funnies-docs">docs</a><br><sub>Amateur baseball team site with player stats</sub></td>
 </tr>
 </table>
 
 <details>
-<summary>Architecture & features</summary>
+<summary>📸 More screenshots</summary>
 
-<!--ob:active_users-->11<!--/ob--> active users · <!--ob:pages-->47<!--/ob--> pages · <!--ob:db_tables-->23<!--/ob--> DB tables · <!--ob:e2e_tests-->19<!--/ob--> e2e tests · <!--ob:cost-->¥0<!--/ob-->/mo (<!--ob:ts_files-->169<!--/ob--> files, <!--ob:loc-->~23300<!--/ob--> LOC)
+<a href="https://minami-baseball-ob.vercel.app/"><img src="https://raw.githubusercontent.com/yasumorishima/minami-baseball-ob-docs/main/screenshots/results.png" width="300" alt="Minami Baseball OB game results page"></a>
+
+<sub>Minami Baseball OB: game results back to 1955</sub>
+
+</details>
+
+<details>
+<summary>🔧 Technical details</summary>
+
+**[Minami Baseball OB](https://minami-baseball-ob.vercel.app/)** (in production) — <!--ob:active_users-->11<!--/ob--> active users · <!--ob:pages-->47<!--/ob--> pages · <!--ob:db_tables-->23<!--/ob--> DB tables · <!--ob:e2e_tests-->19<!--/ob--> e2e tests · <!--ob:cost-->¥0<!--/ob-->/mo (<!--ob:ts_files-->169<!--/ob--> files, <!--ob:loc-->~23300<!--/ob--> LOC)
 
 - **5-tier RBAC**: Next.js Middleware + Supabase RLS
 - **Member pipeline**: Google Form → Apps Script → GitHub Actions → Supabase; no names in Git
@@ -102,18 +116,11 @@ Config record for the robot's Pi 5, so it can be rebuilt after an SD failure.
 - **Security**: RLS on all tables, CODEOWNERS, secret scanning
 - **Silent-fail monitoring**: hourly health check, auto-opened issues, email alerts
 
-</details>
-
 **[Technical Documentation](https://github.com/yasumorishima/minami-baseball-ob-docs)**
 
 `Next.js 15 / TypeScript 5.8 / Tailwind CSS 4 / Supabase / Vercel / GitHub Actions / Google Apps Script / GA4`
 
-### [Yokohama Funnies](https://yokohama-funnies.vercel.app/) — Amateur Baseball Team Site (In Production)
-
-<details>
-<summary>Architecture & features</summary>
-
-Forked from Minami Baseball OB — <!--fn:players-->23<!--/fn-->-player roster · <!--fn:pages-->48<!--/fn--> pages · <!--fn:db_tables-->32<!--/fn--> DB tables · <!--fn:e2e_tests-->19<!--/fn--> e2e tests · <!--fn:cost-->¥0<!--/fn-->/mo (<!--fn:ts_files-->175<!--/fn--> files, <!--fn:loc-->~24700<!--/fn--> LOC)
+**[Yokohama Funnies](https://yokohama-funnies.vercel.app/)** (in production) — forked from Minami Baseball OB — <!--fn:players-->23<!--/fn-->-player roster · <!--fn:pages-->48<!--/fn--> pages · <!--fn:db_tables-->32<!--/fn--> DB tables · <!--fn:e2e_tests-->19<!--/fn--> e2e tests · <!--fn:cost-->¥0<!--/fn-->/mo (<!--fn:ts_files-->175<!--/fn--> files, <!--fn:loc-->~24700<!--/fn--> LOC)
 
 - **5-tier RBAC** with Google OAuth
 - **Approve by merge**: a form request becomes a PR; merging grants the role
@@ -121,11 +128,11 @@ Forked from Minami Baseball OB — <!--fn:players-->23<!--/fn-->-player roster �
 - **Stat input**: spreadsheet migration, then scorebook photos read by Claude Code (Opus 5.5) and checked by arithmetic before saving
 - **Security & monitoring**: RLS, gitleaks, hourly health check
 
-</details>
-
 **[Technical Documentation](https://github.com/yasumorishima/yokohama-funnies-docs)** · **[Scorebook → stats how-to (JP)](https://github.com/yasumorishima/baseball-scorebook-ocr-docs/blob/main/stats-from-scorebook.md)** · [Runbook](https://github.com/yasumorishima/yokohama-funnies/blob/main/docs/scorebook-to-stats.md) 🔒
 
 `Next.js 15 / TypeScript 5.8 / Tailwind CSS 4 / Supabase / Vercel / GitHub Actions / Google Apps Script`
+
+</details>
 
 ---
 
