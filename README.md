@@ -258,6 +258,8 @@ Knee-flexion RMSE 2.6–4.2° from the best angle (front-right) but 19–28° fr
 
 Real phone clips (pitcher and batter): [video-pose-eval](https://github.com/yasumorishima/video-pose-eval) 🔒 *(private, clips, labels and evaluation)*
 
+Also in baseball-cv: [comparison with professional players](https://github.com/yasumorishima/baseball-cv#compare-with-professional-players-compare_to_prospy) and a release-frame check on [167 broadcast pitch clips](https://github.com/yasumorishima/baseball-cv#how-far-to-trust-it).
+
 <details>
 <summary>Method</summary>
 
