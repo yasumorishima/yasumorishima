@@ -141,7 +141,7 @@ Write-up: [stackchan-lab](https://github.com/yasumorishima/stackchan-lab#readme)
 <table>
 <tr>
 <td align="center" width="33%" valign="top"><a href="https://yasumorishima.github.io/mlb-win-probability/"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/winprob.jpg" height="120" alt="MLB win probability site"></a><br><b><a href="https://yasumorishima.github.io/mlb-win-probability/">MLB Win Probability</a></b><br><sub>Win chances, play by play</sub></td>
-<td align="center" width="33%" valign="top"><a href="https://npb-prediction.streamlit.app/"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/npb.jpg" height="120" alt="NPB 2026 prediction app"></a><br><b><a href="https://npb-prediction.streamlit.app/">NPB Prediction</a></b><br><sub>Japanese pro baseball season forecasts</sub></td>
+<td align="center" width="33%" valign="top"><a href="https://yasumorishima.github.io/npb-prediction/"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/npb.jpg" height="120" alt="NPB 2026 prediction app"></a><br><b><a href="https://yasumorishima.github.io/npb-prediction/">NPB Prediction</a></b><br><sub>Japanese pro baseball season forecasts</sub></td>
 <td align="center" width="33%" valign="top"><a href="https://yasumorishima.github.io/wbc-scouting/"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/wbc.gif" height="120" alt="WBC 2026 scouting reports"></a><br><b><a href="https://yasumorishima.github.io/wbc-scouting/">WBC 2026 Scouting</a></b><br><sub>Reports on 19 countries, in the browser</sub></td>
 </tr>
 <tr>
@@ -150,8 +150,8 @@ Write-up: [stackchan-lab](https://github.com/yasumorishima/stackchan-lab#readme)
 <td align="center" width="33%" valign="top"><a href="https://github.com/yasumorishima/mlb-pitch-forecast"><img src="https://raw.githubusercontent.com/yasumorishima/mlb-pitch-forecast/main/docs/images/example_prediction.png" height="120" alt="Next pitch prediction chart"></a><br><b><a href="https://github.com/yasumorishima/mlb-pitch-forecast">Next-Pitch Forecast</a></b><br><sub>Guessing the next pitch type</sub></td>
 </tr>
 <tr>
-<td align="center" width="33%" valign="top"><a href="https://yasumorishima-mlb-bat-tracking.streamlit.app/"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/bat.jpg" height="120" alt="Bat speed leaderboard"></a><br><b><a href="https://yasumorishima-mlb-bat-tracking.streamlit.app/">Bat Tracking</a></b><br><sub>Who swings the fastest</sub></td>
-<td align="center" width="33%" valign="top"><a href="https://baseball-mlops.streamlit.app/"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/mlops.jpg" height="120" alt="Baseball MLOps app"></a><br><b><a href="https://baseball-mlops.streamlit.app/">Baseball MLOps</a></b><br><sub>Next-season forecasts, retrained automatically</sub></td>
+<td align="center" width="33%" valign="top"><a href="https://yasumorishima.github.io/mlb-bat-tracking-dashboard/"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/bat.jpg" height="120" alt="Bat speed leaderboard"></a><br><b><a href="https://yasumorishima.github.io/mlb-bat-tracking-dashboard/">Bat Tracking</a></b><br><sub>Who swings the fastest</sub></td>
+<td align="center" width="33%" valign="top"><a href="https://yasumorishima.github.io/baseball-mlops/"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/mlops.jpg" height="120" alt="Baseball MLOps app"></a><br><b><a href="https://yasumorishima.github.io/baseball-mlops/">Baseball MLOps</a></b><br><sub>Next-season forecasts, retrained automatically</sub></td>
 <td align="center" width="33%" valign="top"><a href="https://github.com/yasumorishima/pitching-pose-one-camera"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/pose.gif" height="120" alt="Pitching skeleton from one camera"></a><br><b><a href="https://github.com/yasumorishima/pitching-pose-one-camera">Pitching Pose</a></b><br><sub>Pitching form from one video</sub></td>
 </tr>
 </table>
@@ -174,7 +174,7 @@ Organised like a club's data-science group. MLB Statcast and public NPB stats, f
 | Project | What it answers | Links |
 |---|---|---|
 | **[MLB Win Probability Engine](https://github.com/yasumorishima/mlb-win-probability)** | Win probability from 915K plate appearances + a Claude bench coach | [Live](https://yasumorishima.github.io/mlb-win-probability/) · [Result](https://github.com/yasumorishima/mlb-win-probability/blob/master/research/steal_claude/RESULTS.md) |
-| **[NPB Team Simulation](https://github.com/yasumorishima/npb-prediction)** | Monte Carlo season simulation | [Live](https://npb-prediction.streamlit.app/) · [Result](https://github.com/yasumorishima/npb-prediction/blob/main/data/backtest/2026_team_result.md) |
+| **[NPB Team Simulation](https://github.com/yasumorishima/npb-prediction)** | Monte Carlo season simulation | [Live](https://yasumorishima.github.io/npb-prediction/) · [Result](https://github.com/yasumorishima/npb-prediction/blob/main/data/backtest/2026_team_result.md) |
 | **[Next-Pitch Forecast](https://github.com/yasumorishima/mlb-pitch-forecast)** | Which pitch type comes next? Beats usage tables for 97.5% of pitchers | [Results](https://github.com/yasumorishima/mlb-pitch-forecast/blob/main/RESULTS.md) |
 | **[Pitch Shape × Swing Shape](https://github.com/yasumorishima/kaggle-datasets/tree/matchup-diag/pitch-swing-matchup)** *(in progress)* | Does pitch shape vs swing shape change the outcome? | [Plan & results](https://github.com/yasumorishima/kaggle-datasets/tree/matchup-diag/pitch-swing-matchup) |
 
@@ -205,7 +205,7 @@ Organised like a club's data-science group. MLB Statcast and public NPB stats, f
 
 | Project | What it answers | Links |
 |---|---|---|
-| **[NPB Season Prediction](https://github.com/yasumorishima/npb-prediction)** | Player projections: Bayesian ensemble (Marcel + Stan/Ridge + ML) | [Live](https://npb-prediction.streamlit.app/) · Article [JP](https://zenn.dev/shogaku/articles/npb-bayes-integration-production) / [EN](https://dev.to/yasumorishima/adding-bayesian-ensemble-monte-carlo-to-an-npb-prediction-app-58po) |
+| **[NPB Season Prediction](https://github.com/yasumorishima/npb-prediction)** | Player projections: Bayesian ensemble (Marcel + Stan/Ridge + ML) | [Live](https://yasumorishima.github.io/npb-prediction/) · Article [JP](https://zenn.dev/shogaku/articles/npb-bayes-integration-production) / [EN](https://dev.to/yasumorishima/adding-bayesian-ensemble-monte-carlo-to-an-npb-prediction-app-58po) |
 | **[NPB Foreign Player Study](https://github.com/yasumorishima/npb-foreign-statcast)** | Does MLB Statcast predict a foreign player's first NPB season? | [Repo](https://github.com/yasumorishima/npb-foreign-statcast) |
 | **[Aging Curve & Development Tracker](https://github.com/yasumorishima/baseball-bayes)** | Stan aging model + each hitter against his expected band | [Repo](https://github.com/yasumorishima/baseball-bayes) · [Tracker](https://github.com/yasumorishima/baseball-bayes/tree/main/development) |
 | **[Which KPIs Carry Over](https://github.com/yasumorishima/mlb-data-pipeline)** | Which numbers repeat next season? Skill does, luck does not | Article [JP](https://qiita.com/ussu_ussu_ussu/items/81b75c0020bf2e1d84f3) / [EN](https://dev.to/yasumorishima/does-a-pitchs-performance-carry-over-to-next-season-whiff-rate-vs-run-value-on-8022-mlb-pairs-bj) |
@@ -223,7 +223,7 @@ Organised like a club's data-science group. MLB Statcast and public NPB stats, f
 | **NPB 2026 Teams** | Median-wins MAE 5.83; win ranges too narrow | [Result](https://github.com/yasumorishima/npb-prediction/blob/main/data/backtest/2026_team_result.md) |
 | **NPB 2021 Backtest** | MAE **10.90W** | [Repo](https://github.com/yasumorishima/npb-prediction/tree/main/research/2021-backtest) |
 | **MLB WP Engine** | Held-out 2026 Brier 0.158 | [Live](https://yasumorishima.github.io/mlb-win-probability/) |
-| **Baseball MLOps** | wOBA MAE .0287 (Marcel .0326) / xFIP MAE 0.483 (Marcel 0.558) | [Live](https://baseball-mlops.streamlit.app/) |
+| **Baseball MLOps** | wOBA MAE .0287 (Marcel .0326) / xFIP MAE 0.483 (Marcel 0.558) | [Live](https://yasumorishima.github.io/baseball-mlops/) |
 
 </details>
 
@@ -236,7 +236,7 @@ Organised like a club's data-science group. MLB Statcast and public NPB stats, f
 |---|---|---|
 | **Scouting dashboards** | Leaderboards and pitch reliability on the dbt marts | [Looker](https://lookerstudio.google.com/reporting/9c1d9fa2-c796-45a0-85de-633a888c4fd9) · [Tableau](https://public.tableau.com/app/profile/y.m7878/viz/MLBScoutingDashboard/1) |
 | **[WBC 2026 Scouting](https://github.com/yasumorishima/wbc-scouting)** | 37 Statcast apps, 19 countries, in the browser | [All 37](https://yasumorishima.github.io/wbc-scouting/) / [Japan Pitchers](https://yasumorishima.github.io/wbc-scouting/japan-pitchers.html) |
-| **[MLB Bat Tracking Dashboard](https://github.com/yasumorishima/mlb-bat-tracking-dashboard)** | Leaderboard, comparison, lineup builder | [Live](https://yasumorishima-mlb-bat-tracking.streamlit.app/) |
+| **[MLB Bat Tracking Dashboard](https://github.com/yasumorishima/mlb-bat-tracking-dashboard)** | Leaderboard, comparison, lineup builder | [Live](https://yasumorishima.github.io/mlb-bat-tracking-dashboard/) |
 | **Amateur team stats** | Real team stats read from paper scorebooks | [Site](https://yokohama-funnies.vercel.app/) · [How-to (JP)](https://github.com/yasumorishima/baseball-scorebook-ocr-docs/blob/main/stats-from-scorebook.md) · [Runbook](https://github.com/yasumorishima/yokohama-funnies/blob/main/docs/scorebook-to-stats.md) 🔒 |
 
 </details>
@@ -250,7 +250,7 @@ Organised like a club's data-science group. MLB Statcast and public NPB stats, f
 |---|---|---|
 | **[MLB Data Pipeline](https://github.com/yasumorishima/mlb-data-pipeline)** | Public HF dataset, refreshed weekly + dbt / DuckDB marts | [HF Dataset](https://huggingface.co/datasets/yasumorishima/mlb-stats) |
 | **[Next-Pitch Forecast API](https://github.com/yasumorishima/mlb-pitch-forecast#api)** | Free JSON API, refreshed daily in season | [API](https://mlb-pitch-forecast.vercel.app/api/predict) |
-| **[Baseball MLOps Pipeline](https://github.com/yasumorishima/baseball-mlops)** | 5-model ensemble from the W&B registry | [Live](https://baseball-mlops.streamlit.app/) |
+| **[Baseball MLOps Pipeline](https://github.com/yasumorishima/baseball-mlops)** | 5-model ensemble from the W&B registry | [Live](https://yasumorishima.github.io/baseball-mlops/) |
 | **[savant-extras](https://github.com/yasumorishima/savant-extras)** | PyPI package for Baseball Savant leaderboards | [PyPI](https://pypi.org/project/savant-extras/) |
 | **Gated Kaggle datasets** | Statcast + bat tracking (2.14M pitches), published only when checks pass | [Statcast](https://www.kaggle.com/datasets/yasunorim/mlb-statcast-bat-tracking-2024-2025) |
 
