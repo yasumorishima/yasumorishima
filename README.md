@@ -588,15 +588,25 @@ PR review: CodeRabbit, with one central config in [coderabbit](https://github.co
 
 ### SIGNATE
 
+<details>
+<summary>Competitions and tooling</summary>
+
 🔗 **[signate-comp](https://github.com/yasumorishima/signate-comp)** 🔒 *(private, competition code)* · **Tooling:** [signate-deploy](https://github.com/yasumorishima/signate-deploy) (submit via GitHub Actions) · [signate-wandb-sync](https://github.com/yasumorishima/signate-wandb-sync) (scores to W&B)
 
 **Active:** 5th Air Combat AI Challenge (to 2026-12-04) · 3rd MLIT Geospatial Data Challenge — foot-traffic forecasting for new stores (to 2027-01-12)
 
 **Finished 2026:** NEDO Baggage-Loading Optimization (<!-- RANK_NEDO_START -->167/591<!-- RANK_NEDO_END -->) · NIR Moisture Prediction · AI Engineering Challenge — [signate-ai-engineering-challenge](https://github.com/yasumorishima/signate-ai-engineering-challenge) 🔒 *(private, RAG agent)*
 
+</details>
+
 ### DrivenData
 
+<details>
+<summary>Pipeline and latest competition</summary>
+
 **[DrivenData Competitions](https://github.com/yasumorishima/drivendata-comp)** — GitHub Actions + GPU pipeline · latest: [On Top of Pasketti](https://www.drivendata.org/competitions/309/) · [drivendata-private](https://github.com/yasumorishima/drivendata-private) 🔒 *(private, working notes)*
+
+</details>
 
 ---
 
