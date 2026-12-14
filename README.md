@@ -623,9 +623,10 @@ PR review: CodeRabbit ([coderabbit](https://github.com/yasumorishima/coderabbit)
 <td align="center" width="33%" valign="top"><a href="https://github.com/yasumorishima/yasumorishima.github.io/tree/main/fire-gapps"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/fire.jpg" height="120" alt="Fire tablet helper page"></a><br><b><a href="https://github.com/yasumorishima/yasumorishima.github.io/tree/main/fire-gapps">Fire Tablet Helper</a></b> · <a href="https://yasumorishima.github.io/fire-gapps/">▶ App</a><br><sub>Step-by-step Google Play setup for Fire tablets</sub></td>
 <td align="center" width="33%" valign="top"><a href="https://github.com/yasumorishima/icrc167-android"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/icrc167-flow-light.svg" height="120" alt="Internet Identity sign-in flow"></a><br><b><a href="https://github.com/yasumorishima/icrc167-android">icrc167-android</a></b><br><sub>Sign in with a fingerprint, no server needed</sub></td>
 </tr>
+<tr>
+<td align="center" width="33%" valign="top"><a href="https://mirai-gikai-yokohama.vercel.app"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/mirai-yokohama.png" height="120" alt="みらい議会＠横浜市 top page"></a><br><b><a href="https://github.com/yasumorishima/mirai-gikai/tree/yokohama/develop">みらい議会＠横浜市</a></b> · <a href="https://mirai-gikai-yokohama.vercel.app">▶ Site</a><br><sub>Yokohama city-council bills in plain Japanese</sub><br><sub><a href="https://github.com/yasumorishima/mirai-gikai-yokohama-notes">mirai-gikai-yokohama-notes</a> 🔒 <i>(private, working notes)</i></sub></td>
+</tr>
 </table>
-
-**[みらい議会＠横浜市](https://mirai-gikai-yokohama.vercel.app)** — Yokohama city-council bills in plain Japanese, refreshed daily · [Code](https://github.com/yasumorishima/mirai-gikai/tree/yokohama/develop) (fork of team-mirai/mirai-gikai, AGPL) · [mirai-gikai-yokohama-notes](https://github.com/yasumorishima/mirai-gikai-yokohama-notes) 🔒 *(private, working notes)*
 
 <details>
 <summary>2 apps — Daily Diary (Google Play) · Fire Tablet Google Play Helper</summary>
