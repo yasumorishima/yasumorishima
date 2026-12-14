@@ -13,7 +13,16 @@ Manufacturing Engineer & Data Analyst with <!-- CAREER_YEARS_START -->18<!-- CAR
   <img alt="At a glance: open-source, GitHub Actions automation, Kaggle and package metrics" src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/dashboard-light.svg">
 </picture>
 
-**Jump to** — [Robotics](#-robotics--embedded) · [Baseball websites](#-baseball-websites) · [Baseball analytics](#-baseball-analytics) · [Realtime open data](#-realtime-open-data) · [Document OCR](#-document-ocr) · [Open source](#-open-source-contributions) · [Competitions](#-data--competitions) · [Mobile and web apps](#-mobile--web-apps) · [PyPI](#-pypi-packages) · [Learning projects](#-learning-projects) · [Tech stack](#️-tech-stack) · [Career](#-career) · [Patents](#-patents) · [Contact](#-contact--blog)
+**Jump to** — [Civic tech](#️-civic-tech) · [Robotics](#-robotics--embedded) · [Baseball websites](#-baseball-websites) · [Baseball analytics](#-baseball-analytics) · [Realtime open data](#-realtime-open-data) · [Document OCR](#-document-ocr) · [Open source](#-open-source-contributions) · [Competitions](#-data--competitions) · [Mobile and web apps](#-mobile--web-apps) · [PyPI](#-pypi-packages) · [Learning projects](#-learning-projects) · [Tech stack](#️-tech-stack) · [Career](#-career) · [Patents](#-patents) · [Contact](#-contact--blog)
+
+## 🏛️ Civic Tech
+
+<table>
+<tr>
+<td align="center" width="50%" valign="top"><a href="https://mirai-gikai-yokohama.vercel.app"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/mirai-yokohama.png" height="150" alt="みらい議会＠横浜市 top page"></a></td>
+<td width="50%" valign="top"><b><a href="https://mirai-gikai-yokohama.vercel.app">みらい議会＠横浜市</a></b><br><br>For the people of Yokohama: every city-council bill since 2019, so residents can see what their council decides. Bills are taken from the city's site each day, with a plain summary and a detailed one written from the bill PDF.<br><br><a href="https://mirai-gikai-yokohama.vercel.app">▶ Site</a> · <a href="https://github.com/yasumorishima/mirai-gikai/tree/yokohama/develop">Code</a> (fork of team-mirai/mirai-gikai, AGPL) · <a href="https://github.com/yasumorishima/mirai-gikai-yokohama-notes">mirai-gikai-yokohama-notes</a> 🔒 <i>(private, working notes)</i></td>
+</tr>
+</table>
 
 ## 🤖 Robotics / Embedded
 
@@ -622,9 +631,6 @@ PR review: CodeRabbit ([coderabbit](https://github.com/yasumorishima/coderabbit)
 <td align="center" width="33%" valign="top"><a href="https://github.com/yasumorishima/diary-app-flutter"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/diary.png" height="120" alt="Daily Diary app screens"></a><br><b><a href="https://github.com/yasumorishima/diary-app-flutter">Daily Diary</a></b> · <a href="https://play.google.com/store/apps/details?id=com.diary.daily">▶ Google Play</a><br><sub>A diary app in 10 languages, on Google Play</sub></td>
 <td align="center" width="33%" valign="top"><a href="https://github.com/yasumorishima/yasumorishima.github.io/tree/main/fire-gapps"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/fire.jpg" height="120" alt="Fire tablet helper page"></a><br><b><a href="https://github.com/yasumorishima/yasumorishima.github.io/tree/main/fire-gapps">Fire Tablet Helper</a></b> · <a href="https://yasumorishima.github.io/fire-gapps/">▶ App</a><br><sub>Step-by-step Google Play setup for Fire tablets</sub></td>
 <td align="center" width="33%" valign="top"><a href="https://github.com/yasumorishima/icrc167-android"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/icrc167-flow-light.svg" height="120" alt="Internet Identity sign-in flow"></a><br><b><a href="https://github.com/yasumorishima/icrc167-android">icrc167-android</a></b><br><sub>Sign in with a fingerprint, no server needed</sub></td>
-</tr>
-<tr>
-<td align="center" width="33%" valign="top"><a href="https://mirai-gikai-yokohama.vercel.app"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/mirai-yokohama.png" height="120" alt="みらい議会＠横浜市 top page"></a><br><b><a href="https://github.com/yasumorishima/mirai-gikai/tree/yokohama/develop">みらい議会＠横浜市</a></b> · <a href="https://mirai-gikai-yokohama.vercel.app">▶ Site</a><br><sub>Yokohama city-council bills in plain Japanese</sub><br><sub><a href="https://github.com/yasumorishima/mirai-gikai-yokohama-notes">mirai-gikai-yokohama-notes</a> 🔒 <i>(private, working notes)</i></sub></td>
 </tr>
 </table>
 
