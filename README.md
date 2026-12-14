@@ -497,11 +497,11 @@ Characters drawn as vector outlines, so there is no text to copy. The usual answ
 | **PHPOffice/PHPPresentation** | [#897](https://github.com/PHPOffice/PHPPresentation/pull/897) | PHP 8.4/8.5 static analysis, 144 findings fixed |
 | **project-inclusive/OpenFisca-Japan** | [#479-484](https://github.com/project-inclusive/OpenFisca-Japan/pull/479) | Six welfare benefits added |
 | **MobilityData/gtfs-validator** | [#2177](https://github.com/MobilityData/gtfs-validator/pull/2177) | Require stop IDs on transfers |
-| **sugarlabs/musicblocks-v4** | [#774](https://github.com/sugarlabs/musicblocks-v4/pull/774) | Palette interactions with tests |
+| **sugarlabs/musicblocks-v4** | [#774](https://github.com/sugarlabs/musicblocks-v4/pull/774) | Palette interaction tests |
 | **AtsushiSakai/PythonRobotics** | [#1408](https://github.com/AtsushiSakai/PythonRobotics/pull/1408) | CI on Python 3.14 |
 | **optuna/optuna** | — | Hyperparameter optimization framework |
 | **pandas-dev/pandas** | — | Data analysis library |
-| **jldbc/pybaseball** | [#514](https://github.com/jldbc/pybaseball/pull/514) | Bug fixes & pandas 3 compatibility |
+| **jldbc/pybaseball** | [#514](https://github.com/jldbc/pybaseball/pull/514) | Fixes & pandas 3 support |
 
 <details>
 <summary>team-mirai — Civic Tech OSS (<!-- TEAM_MIRAI_STATS_START -->26 PRs (14 Merged / 4 Open / 8 Closed)<!-- TEAM_MIRAI_STATS_END -->)</summary>
@@ -519,7 +519,7 @@ Characters drawn as vector outlines, so there is no text to copy. The usual answ
 <details>
 <summary>🔧 How my own PRs are reviewed</summary>
 
-PR review: CodeRabbit, with one central config in [coderabbit](https://github.com/yasumorishima/coderabbit) 🔒 *(private, central config; docs-only PRs stay quiet)*, and CodeQL on public repos and forks, with coverage and triage notes in [codeql](https://github.com/yasumorishima/codeql) 🔒 *(private, coverage and triage notes)*.
+PR review: CodeRabbit ([coderabbit](https://github.com/yasumorishima/coderabbit) 🔒 *(private, central config)*) and CodeQL on public repos and forks ([codeql](https://github.com/yasumorishima/codeql) 🔒 *(private, triage notes)*).
 
 </details>
 
@@ -624,6 +624,8 @@ PR review: CodeRabbit, with one central config in [coderabbit](https://github.co
 <td align="center" width="33%" valign="top"><a href="https://github.com/yasumorishima/icrc167-android"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/icrc167-flow-light.svg" height="120" alt="Internet Identity sign-in flow"></a><br><b><a href="https://github.com/yasumorishima/icrc167-android">icrc167-android</a></b><br><sub>Sign in with a fingerprint, no server needed</sub></td>
 </tr>
 </table>
+
+**[みらい議会＠横浜市](https://mirai-gikai-yokohama.vercel.app)** — Yokohama city-council bills in plain Japanese, refreshed daily · [Code](https://github.com/yasumorishima/mirai-gikai/tree/yokohama/develop) (fork of team-mirai/mirai-gikai, AGPL) · [mirai-gikai-yokohama-notes](https://github.com/yasumorishima/mirai-gikai-yokohama-notes) 🔒 *(private, working notes)*
 
 <details>
 <summary>2 apps — Daily Diary (Google Play) · Fire Tablet Google Play Helper</summary>
