@@ -19,7 +19,7 @@ Manufacturing Engineer & Data Analyst with <!-- CAREER_YEARS_START -->18<!-- CAR
 
 <table>
 <tr>
-<td align="center" width="50%" valign="top"><a href="https://mirai-gikai-yokohama.vercel.app"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/mirai-yokohama.png" height="150" alt="みらい議会＠横浜市 top page"></a><br><b><a href="https://mirai-gikai-yokohama.vercel.app">みらい議会＠横浜市</a></b> · <a href="https://github.com/yasumorishima/mirai-gikai/tree/yokohama/develop">Code</a><br><sub>Every Yokohama city-council bill, in plain words for residents</sub></td>
+<td align="center" width="50%" valign="top"><a href="https://mirai-gikai-yokohama.vercel.app"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/mirai-yokohama.png" height="150" alt="みらい議会＠横浜市 top page"></a><br><b><a href="https://mirai-gikai-yokohama.vercel.app">みらい議会＠横浜市</a></b> · <a href="https://github.com/yasumorishima/mirai-gikai/tree/yokohama/develop">Code</a><br><sub>Yokohama city-council bills, in plain words for residents</sub></td>
 <td align="center" width="50%" valign="top"><a href="https://github.com/yasumorishima/mirai-gikai-yokohama-notes"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/mirai-yokohama-notes.svg" height="150" alt="Working notes for みらい議会＠横浜市"></a><br><b><a href="https://github.com/yasumorishima/mirai-gikai-yokohama-notes">mirai-gikai-yokohama-notes</a></b> 🔒 <i>(private, working notes)</i><br><sub>How the bills are collected and summarized</sub></td>
 </tr>
 </table>
