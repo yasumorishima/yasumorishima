@@ -26,3 +26,9 @@ GitHub profile repository. `README.md` is what appears on https://github.com/yas
 - Reply to the owner in Japanese.
 - Never suggest paid plans, upgrades or paid services (e.g. GitHub Pro), not even as a side note. If a feature is not available for free, say so and work around it for free or leave it (owner, 2026-12-01).
 - Do not force-push from a cloud session; the permission check blocks it. To restart a branch whose PR was already merged, merge the old remote branch into the new one and push normally.
+
+## 一時ファイルの置き方（2026-12-20）
+
+- 一時ファイル（確認用スクリプト・画面写真・ログ・PR の本文の下書き）はリポジトリに置かず、セッションの一時フォルダ（クラウドは scratchpad、ローカルは決めた作業用フォルダ）に置く。
+- 一時フォルダの直下にはファイルを置かない。`tasks/<作業名>/` を作り、その中だけに置く。何度も使う道具は `bin/`、終わった作業は `archive/` に移す。
+- 一時フォルダの `README.md` にこの決まりを書いておき、作業の前に読む。
