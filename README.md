@@ -95,6 +95,19 @@ Write-up: [stackchan-lab](https://github.com/yasumorishima/stackchan-lab#readme)
 
 ---
 
+## 🖨️ 3D Printing
+
+<table>
+<tr>
+<td align="center" width="50%" valign="top"><a href="https://github.com/yasumorishima/3d-prints"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/3d-prints.svg" height="150" alt="A 3D printer: things I designed and printed"></a><br><b><a href="https://github.com/yasumorishima/3d-prints">3d-prints</a></b><br><sub>What I designed and printed, one folder per object</sub></td>
+<td align="center" width="50%" valign="top"><a href="https://github.com/yasumorishima/3d-prints-private"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/3d-prints-private.svg" height="150" alt="Private 3D models"></a><br><b><a href="https://github.com/yasumorishima/3d-prints-private">3d-prints-private</a></b> 🔒 <i>(private, models I can't share)</i><br><sub>Downloaded models and personal measurements</sub></td>
+</tr>
+</table>
+
+`FlashForge Adventurer 3 / FlashPrint / PLA · ABS`
+
+---
+
 ## ⚾ Baseball Websites
 
 <table>
