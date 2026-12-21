@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300" role="img" aria-label="Private 3D models: downloaded models and personal measurements">
+  <rect width="400" height="300" rx="20" fill="#1f2a37"/>
+  <g transform="translate(150 45)">
+    <path d="M50 0 L100 28 L100 84 L50 112 L0 84 L0 28 Z" fill="#ff8a65"/>
+    <path d="M50 0 L100 28 L50 56 L0 28 Z" fill="#ffab91"/>
+    <path d="M50 56 L50 112 L0 84 L0 28 Z" fill="#e64a19"/>
+    <rect x="62" y="82" width="44" height="34" rx="5" fill="#ffd54f"/>
+    <path d="M70 82 v-10 a14 14 0 0 1 28 0 v10" fill="none" stroke="#ffd54f" stroke-width="6"/>
+  </g>
+  <text x="200" y="218" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff" text-anchor="middle">Models I can't share</text>
+  <text x="200" y="252" font-family="Arial, sans-serif" font-size="17" fill="#b0bec5" text-anchor="middle">Downloaded models · personal sizes</text>
+</svg>
