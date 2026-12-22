@@ -296,7 +296,7 @@ Organised like a club's data-science group. MLB Statcast and public NPB stats, f
 <details>
 <summary>Finding & articles</summary>
 
-Trunk rotation vs pitch speed: r=0.425. Bug fix [PR #384](https://github.com/pyomeca/ezc3d/pull/384) to ezc3d. [Article (JP)](https://zenn.dev/shogaku/articles/baseball-cv-skeleton-biomechanics) / [Article (EN)](https://dev.to/yasumorishima/3d-skeleton-detection-from-baseball-motion-capture-data-with-driveline-c3d-29ja)
+100 pitchers: faster torso rotation, more layback and a stronger front-leg push go with faster pitches; stride length was not shown to ([analysis](https://github.com/yasumorishima/baseball-cv#what-goes-with-ball-speed)). Bug fix [PR #384](https://github.com/pyomeca/ezc3d/pull/384) to ezc3d. [Article (JP)](https://zenn.dev/shogaku/articles/baseball-cv-skeleton-biomechanics) / [Article (EN)](https://dev.to/yasumorishima/3d-skeleton-detection-from-baseball-motion-capture-data-with-driveline-c3d-29ja)
 
 </details>
 
