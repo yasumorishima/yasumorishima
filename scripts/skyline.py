@@ -3,7 +3,8 @@
 
 Writes assets/skyline-{light,dark}.svg (shown in the README) and
 assets/skyline.stl (GitHub opens it in a viewer that can be rotated).
-Standard library only.
+Standard library only. update_readme.py calls this daily, and pushing a change to
+this file starts the same workflow, so a new look is rendered with real data.
 """
 
 import json
