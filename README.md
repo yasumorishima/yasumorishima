@@ -13,6 +13,13 @@ Manufacturing Engineer & Data Analyst with <!-- CAREER_YEARS_START -->18<!-- CAR
   <img alt="At a glance: open-source, GitHub Actions automation, Kaggle and package metrics" src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/dashboard-light.svg">
 </picture>
 
+<a href="https://github.com/yasumorishima/yasumorishima/blob/main/assets/skyline.stl"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/skyline-dark.svg">
+  <img alt="3D skyline of my GitHub contributions over the last year, one bar per day" src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/skyline-light.svg">
+</picture></a>
+
+<sub>🧊 [Open the 3D model](https://github.com/yasumorishima/yasumorishima/blob/main/assets/skyline.stl) — drag to rotate, or 3D-print it</sub>
+
 **Jump to** — [Civic tech](#️-civic-tech) · [Robotics](#-robotics--embedded) · [Baseball websites](#-baseball-websites) · [Baseball analytics](#-baseball-analytics) · [Realtime open data](#-realtime-open-data) · [Document OCR](#-document-ocr) · [Open source](#-open-source-contributions) · [Competitions](#-data--competitions) · [Mobile and web apps](#-mobile--web-apps) · [PyPI](#-pypi-packages) · [Learning projects](#-learning-projects) · [Tech stack](#️-tech-stack) · [Career](#-career) · [Patents](#-patents) · [Contact](#-contact--blog)
 
 ## 🏛️ Civic Tech
@@ -159,6 +166,8 @@ Write-up: [stackchan-lab](https://github.com/yasumorishima/stackchan-lab#readme)
 ---
 
 ## ⚾ Baseball Analytics
+
+<p align="center"><a href="https://github.com/yasumorishima/mlb-statcast-visualization"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/pitch3d.gif" width="640" alt="Rotating 3D view of Yoshinobu Yamamoto's four-seam, splitter and curveball paths in 2026"></a><br><sub>Real pitch paths from Statcast: they leave the hand together and arrive far apart</sub></p>
 
 <table>
 <tr>
