@@ -16,8 +16,9 @@ GitHub profile repository. `README.md` is what appears on https://github.com/yas
 
 ## Automation
 
-- `.github/workflows/update-profile.yml` runs `scripts/update_readme.py` daily and whenever `config.json` is pushed. It updates the stats in `README.md` and commits them to `main`.
+- `.github/workflows/update-profile.yml` runs `scripts/update_readme.py` daily and whenever `config.json` or `scripts/skyline.py` is pushed. It updates the stats in `README.md` and commits them to `main`.
 - `scripts/dashboard.py` generates `assets/dashboard-{light,dark}.svg`.
+- `scripts/skyline.py` generates `assets/skyline-{light,dark}.svg` daily and `assets/skyline.stl` on Mondays, from the contribution calendar. `scripts/pitch3d.py` makes `assets/cards/pitch3d.gif` and is run by hand.
 - Competition ranks: add an entry to `competition_ranks` in `config.json`, and put the matching `RANK_*` marker in the README.
 
 ## Workflow
