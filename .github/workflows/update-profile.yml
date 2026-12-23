@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - 'config.json'
+      - 'scripts/skyline.py'
   schedule:
     # Daily: medal counts follow live votes on Kaggle and can drop.
     - cron: '17 21 * * *'
