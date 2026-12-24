@@ -314,6 +314,10 @@ Organised like a club's data-science group. MLB Statcast and public NPB stats, f
 </tr>
 </table>
 
+<img src="https://raw.githubusercontent.com/yasumorishima/baseball-cv/master/data/output/published/bat_path.gif" width="600" alt="3D bat path of one professional hitter's swing, coloured by bat speed">
+
+[3D bat path](https://github.com/yasumorishima/baseball-cv#バットの軌道-3d--3d-bat-path-bat_path-2026-12-24) of one professional hitter's swing, from motion-capture markers on the bat (not estimated from video). Just before contact: bat speed 117 km/h, attack angle +3°, bat tilt −36°.
+
 <details>
 <summary>Finding & articles</summary>
 
