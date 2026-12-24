@@ -750,17 +750,17 @@ Demo passed on a real phone (2026-09-14) · passkey issue [dfinity/internet-iden
 
 ## 🔬 Learning Projects
 
-<a href="https://iqjbc-7aaaa-aaaaj-qnnsa-cai.icp0.io/"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/sansuu-shogi-sora.gif" width="360" alt="Sansuu, Shogi &amp; Sora: an arithmetic drill, a shogi game and tonight's sky, running on three phones"></a>
+<a href="https://iqjbc-7aaaa-aaaaj-qnnsa-cai.icp0.io/"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/sansuu-shogi-sora.gif" width="360" alt="Sansuu, Shogi &amp; Sora: an arithmetic drill, a box unfolding into its net and filling with cubes, tonight's sky and a shogi game, running on three phones"></a>
 
-**[Sansuu, Shogi & Sora](https://iqjbc-7aaaa-aaaaj-qnnsa-cai.icp0.io/)** — a free learning site for kids on the Internet Computer: arithmetic drills, shogi and tonight's real sky. No ads, no sign-up, records stay on the device.<br>
-<sub>こども向けの無料の学習サイト。さんすうドリル・しょうぎ・いまの星空。広告なし・登録なし・記録は端末の中だけ。</sub>
+**[Sansuu, Shogi & Sora](https://iqjbc-7aaaa-aaaaj-qnnsa-cai.icp0.io/)** — a free learning site for kids on the Internet Computer: arithmetic drills, 3D shapes to turn and unfold, shogi and tonight's real sky. No ads, no sign-up, records stay on the device.<br>
+<sub>こども向けの無料の学習サイト。算数ドリル・回して開ける立体・将棋・今の星空。広告なし・登録なし・記録は端末の中だけ。</sub>
 
 <details>
 <summary>4 projects — Sansuu, Shogi & Sora · OpenClaw Bot · alexa-rpi5 · Slide Decks</summary>
 
 | Project | Description |
 |---|---|
-| **[Sansuu, Shogi & Sora](https://github.com/yasumorishima/icp-counter-learning)** | Arithmetic, shogi, planetarium, toddler games · usable without sight · [Live](https://iqjbc-7aaaa-aaaaj-qnnsa-cai.icp0.io/) |
+| **[Sansuu, Shogi & Sora](https://github.com/yasumorishima/icp-counter-learning)** | Arithmetic, 3D shapes, shogi, planetarium, toddler games · usable without sight · [Live](https://iqjbc-7aaaa-aaaaj-qnnsa-cai.icp0.io/) |
 | **[OpenClaw Twitter Bot](https://github.com/yasumorishima/raspi-baseball-bot)** | Pi 5 + Gemini auto-tweet bot (stopped) · [Article (JP)](https://zenn.dev/shogaku/articles/raspi-baseball-bot-openclaw-gemini) |
 | **[alexa-rpi5](https://github.com/yasumorishima/alexa-rpi5)** 🔒 | Pi 5 → Fire TV Cube control hub |
 | **[Slide Decks with Claude Code](https://github.com/yasumorishima/slide-deck-with-claude-code)** 🔒 | Notes on HTML / PDF slides with Claude Code |
