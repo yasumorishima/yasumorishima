@@ -17,6 +17,7 @@ from pathlib import Path
 import requests
 
 import dashboard
+import skyline
 
 ROOT = Path(__file__).resolve().parent.parent
 README = ROOT / "README.md"
@@ -675,6 +676,13 @@ def main():
 
     README.write_text(readme, encoding="utf-8")
     print("Profile README.md updated.")
+
+    print("Rendering contribution skyline...")
+    try:
+        for path in skyline.write("yasumorishima"):
+            print(f"  Wrote {path.name}")
+    except Exception as e:
+        print(f"  WARNING: skyline failed: {e}", file=sys.stderr)
 
     print("Measuring GitHub Actions activity...")
     activity = get_actions_activity()
