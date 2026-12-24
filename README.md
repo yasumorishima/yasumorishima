@@ -20,7 +20,7 @@ Manufacturing Engineer & Data Analyst with <!-- CAREER_YEARS_START -->18<!-- CAR
 
 <sub>🧊 [Open the 3D model](https://github.com/yasumorishima/yasumorishima/blob/main/assets/skyline.stl) — drag to rotate, or 3D-print it</sub>
 
-**Jump to** — [Civic tech](#️-civic-tech) · [Robotics](#-robotics--embedded) · [Baseball websites](#-baseball-websites) · [Baseball analytics](#-baseball-analytics) · [Realtime open data](#-realtime-open-data) · [Document OCR](#-document-ocr) · [Open source](#-open-source-contributions) · [Competitions](#-data--competitions) · [Mobile and web apps](#-mobile--web-apps) · [PyPI](#-pypi-packages) · [Learning projects](#-learning-projects) · [Tech stack](#️-tech-stack) · [Career](#-career) · [Patents](#-patents) · [Contact](#-contact--blog)
+**Jump to** — [Civic tech](#️-civic-tech) · [Robotics](#-robotics--embedded) · [3D cities](#️-3d-cities) · [Baseball websites](#-baseball-websites) · [Baseball analytics](#-baseball-analytics) · [Realtime open data](#-realtime-open-data) · [Document OCR](#-document-ocr) · [Open source](#-open-source-contributions) · [Competitions](#-data--competitions) · [Mobile and web apps](#-mobile--web-apps) · [PyPI](#-pypi-packages) · [Learning projects](#-learning-projects) · [Tech stack](#️-tech-stack) · [Career](#-career) · [Patents](#-patents) · [Contact](#-contact--blog)
 
 ## 🏛️ Civic Tech
 
@@ -112,6 +112,18 @@ Write-up: [stackchan-lab](https://github.com/yasumorishima/stackchan-lab#readme)
 </table>
 
 `FlashForge Adventurer 3 / FlashPrint / PLA · ABS`
+
+---
+
+## 🏙️ 3D Cities
+
+<table>
+<tr>
+<td align="center" width="50%" valign="top"><a href="https://github.com/yasumorishima/plateau-3d"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/plateau-3d.svg" height="150" alt="Illustration of a block of city buildings in 3D"></a><br><b><a href="https://github.com/yasumorishima/plateau-3d">plateau-3d</a></b> <i>(just started)</i><br><sub>Drawing Japanese cities in 3D from open city models, starting with Yokohama</sub></td>
+</tr>
+</table>
+
+`Project PLATEAU / 3D Tiles`
 
 ---
 
