@@ -119,11 +119,11 @@ Write-up: [stackchan-lab](https://github.com/yasumorishima/stackchan-lab#readme)
 
 <table>
 <tr>
-<td align="center" width="50%" valign="top"><a href="https://github.com/yasumorishima/plateau-3d"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/plateau-3d.svg" height="150" alt="Illustration of a block of city buildings in 3D"></a><br><b><a href="https://github.com/yasumorishima/plateau-3d">plateau-3d</a></b> <i>(just started)</i><br><sub>Drawing Japanese cities in 3D from open city models, starting with Yokohama</sub></td>
+<td align="center" width="50%" valign="top"><a href="https://github.com/yasumorishima/plateau-3d"><img src="https://raw.githubusercontent.com/yasumorishima/plateau-3d/main/docs/images/minatomirai.jpg" height="150" alt="Minato Mirai, Yokohama in 3D, seen from the sea"></a><br><b><a href="https://github.com/yasumorishima/plateau-3d">plateau-3d</a></b> · <a href="https://yasumorishima.github.io/plateau-3d/">▶ App</a><br><sub>Drawing Japanese cities in 3D from open city models, starting with Yokohama</sub></td>
 </tr>
 </table>
 
-`Project PLATEAU / 3D Tiles`
+`Project PLATEAU / 3D Tiles / three.js`
 
 ---
 
