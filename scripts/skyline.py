@@ -1,15 +1,12 @@
 # -*- coding: utf-8 -*-
 """Render the last year of GitHub contributions as a 3D skyline.
 
-Writes assets/skyline-{light,dark}.svg (shown in the README) and
-assets/skyline.stl (GitHub opens it in a viewer that can be rotated), and puts
-a lighter copy of the model into README.md, where GitHub shows it in the page.
+Writes assets/skyline-{light,dark}.svg, shown in the README.
 Standard library only. update_readme.py calls this daily, and pushing a change to
 this file starts the same workflow, so a new look is rendered with real data.
 """
 
 import json
-import struct
 import subprocess
 from datetime import date
 from pathlib import Path
@@ -22,8 +19,6 @@ WEEK = (14.2, 3.7)    # screen step per week
 DAY = (-7.2, 5.4)     # screen step per weekday
 FILL = 0.8            # bar footprint, the rest is the gap
 MAX_H = 105
-STL_START, STL_END = "<!-- SKYLINE_STL_START -->", "<!-- SKYLINE_STL_END -->"
-README_MAX = 480_000  # GitHub cuts a README off at 500 KiB
 MIN_H = 4             # shortest bar for a day with any activity
 
 # One hue, quiet to busy; the busy end is the one that stands out on the surface.
@@ -141,77 +136,6 @@ def render(cal: dict, theme: str) -> str:
     return "\n".join(out) + "\n"
 
 
-def stl(cal: dict) -> bytes:
-    """The same skyline as a solid on a base plate, in millimetres."""
-    tris = []
-
-    def box(x0, y0, z0, x1, y1, z1):
-        p = [(x, y, z) for z in (z0, z1) for y in (y0, y1) for x in (x0, x1)]
-        for normal, (a, b, c, d) in (
-            ((0, 0, -1), (0, 2, 3, 1)), ((0, 0, 1), (4, 5, 7, 6)),
-            ((0, -1, 0), (0, 1, 5, 4)), ((0, 1, 0), (2, 6, 7, 3)),
-            ((-1, 0, 0), (0, 4, 6, 2)), ((1, 0, 0), (1, 3, 7, 5)),
-        ):
-            tris.append((normal, p[a], p[b], p[c]))
-            tris.append((normal, p[a], p[c], p[d]))
-
-    weeks = cal["weeks"]
-    peak = max(d["contributionCount"] for w in weeks for d in w["contributionDays"])
-    box(-2, -2, 0, len(weeks) * 2.5 + 2, 7 * 2.5 + 2, 3)
-    for wi, week in enumerate(weeks):
-        for d in week["contributionDays"]:
-            if d["contributionCount"]:
-                x, y = wi * 2.5, (6 - d["weekday"]) * 2.5
-                top = 3 + max(0.8, _level(d["contributionCount"], peak) * 22)
-                # Sunk into the plate so that a slicer sees one body.
-                box(x, y, 2, x + 2.3, y + 2.3, top)
-    body = b"".join(
-        struct.pack("<12fH", *n, *a, *b, *c, 0) for n, a, b, c in tris
-    )
-    return b"contribution skyline".ljust(80) + struct.pack("<I", len(tris)) + body
-
-
-def inline_stl(cal: dict) -> str:
-    """The skyline as text for a ```stl block: whole numbers, no hidden bottoms."""
-    out = ["solid skyline"]
-
-    def box(x0, y0, z0, x1, y1, z1):
-        p = [(x, y, z) for z in (z0, z1) for y in (y0, y1) for x in (x0, x1)]
-        for normal, (a, b, c, d) in (
-            ("0 0 1", (4, 5, 7, 6)), ("0 -1 0", (0, 1, 5, 4)), ("0 1 0", (2, 6, 7, 3)),
-            ("-1 0 0", (0, 4, 6, 2)), ("1 0 0", (1, 3, 7, 5)),
-        ):
-            for corners in ((a, b, c), (a, c, d)):
-                out.append(f"facet normal {normal}\nouter loop")
-                out.extend("vertex %d %d %d" % p[k] for k in corners)
-                out.append("endloop\nendfacet")
-
-    weeks = cal["weeks"]
-    peak = max(d["contributionCount"] for w in weeks for d in w["contributionDays"])
-    box(-3, -3, -4, len(weeks) * 4 + 2, 30, 0)
-    for wi, week in enumerate(weeks):
-        for d in week["contributionDays"]:
-            if d["contributionCount"]:
-                x, y = wi * 4, (6 - d["weekday"]) * 4
-                top = max(2, round(_level(d["contributionCount"], peak) * 52))
-                box(x, y, 0, x + 3, y + 3, top)
-    return "\n".join(out + ["endsolid skyline"])
-
-
-def put_inline(readme: str, model: str) -> str:
-    """README with the model between the SKYLINE_STL markers; unchanged if it cannot fit."""
-    if readme.count(STL_START) != 1 or readme.count(STL_END) != 1:
-        print("  SKYLINE_STL markers missing, model not placed")
-        return readme
-    head, rest = readme.split(STL_START)
-    tail = rest.split(STL_END)[1]
-    new = f"{head}{STL_START}\n\n```stl\n{model}\n```\n\n{STL_END}{tail}"
-    if len(new.encode("utf-8")) > README_MAX:
-        print("  README would be too long for GitHub to show, model not placed")
-        return readme
-    return new
-
-
 def write(login: str) -> list[Path]:
     """Refresh the skyline files. Old files stay when the calendar is unreachable."""
     cal = fetch(login)
@@ -221,15 +145,6 @@ def write(login: str) -> list[Path]:
     for theme in THEMES:
         path = ASSETS / f"skyline-{theme}.svg"
         path.write_text(render(cal, theme), encoding="utf-8")
-        written.append(path)
-    # Binary, so refreshed weekly to keep the repository small.
-    path = ASSETS / "skyline.stl"
-    if not path.exists() or date.today().weekday() == 0:
-        path.write_bytes(stl(cal))
-        written.append(path)
-        path = ASSETS.parent / "README.md"
-        path.write_text(put_inline(path.read_text(encoding="utf-8"), inline_stl(cal)),
-                        encoding="utf-8")
         written.append(path)
     return written
 
