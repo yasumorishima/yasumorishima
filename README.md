@@ -194,7 +194,7 @@ Write-up: [stackchan-lab](https://github.com/yasumorishima/stackchan-lab#readme)
 </tr>
 <tr>
 <td align="center" width="33%" valign="top"><a href="https://github.com/yasumorishima/mlb-bat-tracking-dashboard"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/bat.jpg" height="120" alt="Bat speed leaderboard"></a><br><b><a href="https://github.com/yasumorishima/mlb-bat-tracking-dashboard">Bat Tracking</a></b> · <a href="https://yasumorishima.github.io/mlb-bat-tracking-dashboard/">▶ App</a><br><sub>Who swings the fastest</sub></td>
-<td align="center" width="33%" valign="top"><a href="https://github.com/yasumorishima/baseball-mlops"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/mlops.jpg" height="120" alt="Baseball MLOps app"></a><br><b><a href="https://github.com/yasumorishima/baseball-mlops">Baseball MLOps</a></b> · <a href="https://yasumorishima.github.io/baseball-mlops/">▶ App</a><br><sub>Next-season forecasts, retrained automatically</sub></td>
+<td align="center" width="33%" valign="top"><a href="https://github.com/yasumorishima/baseball-mlops"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/mlops.jpg" height="120" alt="Baseball MLOps app"></a><br><b><a href="https://github.com/yasumorishima/baseball-mlops">Baseball MLOps</a></b> · <a href="https://yasumorishima.github.io/baseball-mlops/">▶ App</a><br><sub>Next-season forecasts, checked against 2026</sub></td>
 <td align="center" width="33%" valign="top"><a href="https://github.com/yasumorishima/pitching-pose-one-camera"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/pose.gif" height="120" alt="Pitching skeleton from one camera"></a><br><b><a href="https://github.com/yasumorishima/pitching-pose-one-camera">Pitching Pose</a></b><br><sub>Pitching form from one video</sub></td>
 </tr>
 </table>
@@ -262,11 +262,11 @@ Organised like a club's data-science group. MLB Statcast and public NPB stats, f
 
 | System | Key Metric | Articles |
 |--------|-----------|----------|
-| **NPB 2026** | Out-of-sample: beats both floors, ≈ Marcel alone | [JP](https://zenn.dev/shogaku/articles/npb-bayes-integration-production) / [EN](https://dev.to/yasumorishima/adding-bayesian-ensemble-monte-carlo-to-an-npb-prediction-app-58po) |
+| **NPB 2026** | Final 2026 check: closer than each player's last season; not distinguishable from Marcel | [JP](https://zenn.dev/shogaku/articles/npb-bayes-integration-production) / [EN](https://dev.to/yasumorishima/adding-bayesian-ensemble-monte-carlo-to-an-npb-prediction-app-58po) |
 | **NPB 2026 Teams** | Median-wins MAE 5.83; win ranges too narrow | [Result](https://github.com/yasumorishima/npb-prediction/blob/main/data/backtest/2026_team_result.md) |
 | **NPB 2021 Backtest** | MAE **10.90W** | [Repo](https://github.com/yasumorishima/npb-prediction/tree/main/research/2021-backtest) |
 | **MLB WP Engine** | Held-out 2026 Brier 0.158 | [Live](https://yasumorishima.github.io/mlb-win-probability/) |
-| **Baseball MLOps** | wOBA MAE .0287 (Marcel .0326) / xFIP MAE 0.483 (Marcel 0.558) | [Live](https://yasumorishima.github.io/baseball-mlops/) |
+| **Baseball MLOps** | 2026 out-of-sample: wOBA MAE .0270 (Marcel .0285) / xFIP MAE 0.449 (Marcel 0.483) | [Live](https://yasumorishima.github.io/baseball-mlops/) |
 
 </details>
 
@@ -293,7 +293,7 @@ Organised like a club's data-science group. MLB Statcast and public NPB stats, f
 |---|---|---|
 | **[MLB Data Pipeline](https://github.com/yasumorishima/mlb-data-pipeline)** | Public HF dataset, refreshed weekly + dbt / DuckDB marts | [HF Dataset](https://huggingface.co/datasets/yasumorishima/mlb-stats) |
 | **[Next-Pitch Forecast API](https://github.com/yasumorishima/mlb-pitch-forecast#api)** | Free JSON API, refreshed daily in season | [API](https://mlb-pitch-forecast.vercel.app/api/predict) |
-| **[Baseball MLOps Pipeline](https://github.com/yasumorishima/baseball-mlops)** | 5-model ensemble from the W&B registry | [Live](https://yasumorishima.github.io/baseball-mlops/) |
+| **[Baseball MLOps Pipeline](https://github.com/yasumorishima/baseball-mlops)** | Forecasts fixed before 2026, scored once, shown in 3D | [Live](https://yasumorishima.github.io/baseball-mlops/) |
 | **[savant-extras](https://github.com/yasumorishima/savant-extras)** | PyPI package for Baseball Savant leaderboards | [PyPI](https://pypi.org/project/savant-extras/) |
 | **Gated Kaggle datasets** | Statcast + bat tracking (2.14M pitches), published only when checks pass | [Statcast](https://www.kaggle.com/datasets/yasunorim/mlb-statcast-bat-tracking-2024-2025) |
 
