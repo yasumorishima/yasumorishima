@@ -18,7 +18,23818 @@ Manufacturing Engineer & Data Analyst with <!-- CAREER_YEARS_START -->18<!-- CAR
   <img alt="3D skyline of my GitHub contributions over the last year, one bar per day" src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/skyline-light.svg">
 </picture></a>
 
-<sub>🧊 [Open the 3D model](https://github.com/yasumorishima/yasumorishima/blob/main/assets/skyline.stl) — drag to rotate, or 3D-print it</sub>
+<sub>🧊 The same skyline as a model: drag to turn it, buttons to zoom</sub>
+
+<!-- SKYLINE_STL_START -->
+
+```stl
+solid skyline
+facet normal 0 0 1
+outer loop
+vertex -8 -8 0
+vertex 536 -8 0
+vertex 536 76 0
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex -8 -8 0
+vertex 536 76 0
+vertex -8 76 0
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex -8 -8 -10
+vertex 536 -8 -10
+vertex 536 -8 0
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex -8 -8 -10
+vertex 536 -8 0
+vertex -8 -8 0
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex -8 76 -10
+vertex -8 76 0
+vertex 536 76 0
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex -8 76 -10
+vertex 536 76 0
+vertex 536 76 -10
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex -8 -8 -10
+vertex -8 -8 0
+vertex -8 76 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex -8 -8 -10
+vertex -8 76 0
+vertex -8 76 -10
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 536 -8 -10
+vertex 536 76 -10
+vertex 536 76 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 536 -8 -10
+vertex 536 76 0
+vertex 536 -8 0
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 10 0 10
+vertex 18 0 10
+vertex 18 8 10
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 10 0 10
+vertex 18 8 10
+vertex 10 8 10
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 10 0 0
+vertex 18 0 0
+vertex 18 0 10
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 10 0 0
+vertex 18 0 10
+vertex 10 0 10
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 10 8 0
+vertex 10 8 10
+vertex 18 8 10
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 10 8 0
+vertex 18 8 10
+vertex 18 8 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 10 0 0
+vertex 10 0 10
+vertex 10 8 10
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 10 0 0
+vertex 10 8 10
+vertex 10 8 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 18 0 0
+vertex 18 8 0
+vertex 18 8 10
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 18 0 0
+vertex 18 8 10
+vertex 18 0 10
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 20 10 10
+vertex 28 10 10
+vertex 28 18 10
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 20 10 10
+vertex 28 18 10
+vertex 20 18 10
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 20 10 0
+vertex 28 10 0
+vertex 28 10 10
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 20 10 0
+vertex 28 10 10
+vertex 20 10 10
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 20 18 0
+vertex 20 18 10
+vertex 28 18 10
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 20 18 0
+vertex 28 18 10
+vertex 28 18 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 20 10 0
+vertex 20 10 10
+vertex 20 18 10
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 20 10 0
+vertex 20 18 10
+vertex 20 18 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 28 10 0
+vertex 28 18 0
+vertex 28 18 10
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 28 10 0
+vertex 28 18 10
+vertex 28 10 10
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 40 60 27
+vertex 48 60 27
+vertex 48 68 27
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 40 60 27
+vertex 48 68 27
+vertex 40 68 27
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 40 60 0
+vertex 48 60 0
+vertex 48 60 27
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 40 60 0
+vertex 48 60 27
+vertex 40 60 27
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 40 68 0
+vertex 40 68 27
+vertex 48 68 27
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 40 68 0
+vertex 48 68 27
+vertex 48 68 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 40 60 0
+vertex 40 60 27
+vertex 40 68 27
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 40 60 0
+vertex 40 68 27
+vertex 40 68 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 48 60 0
+vertex 48 68 0
+vertex 48 68 27
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 48 60 0
+vertex 48 68 27
+vertex 48 60 27
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 40 40 25
+vertex 48 40 25
+vertex 48 48 25
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 40 40 25
+vertex 48 48 25
+vertex 40 48 25
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 40 40 0
+vertex 48 40 0
+vertex 48 40 25
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 40 40 0
+vertex 48 40 25
+vertex 40 40 25
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 40 48 0
+vertex 40 48 25
+vertex 48 48 25
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 40 48 0
+vertex 48 48 25
+vertex 48 48 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 40 40 0
+vertex 40 40 25
+vertex 40 48 25
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 40 40 0
+vertex 40 48 25
+vertex 40 48 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 48 40 0
+vertex 48 48 0
+vertex 48 48 25
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 48 40 0
+vertex 48 48 25
+vertex 48 40 25
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 40 30 19
+vertex 48 30 19
+vertex 48 38 19
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 40 30 19
+vertex 48 38 19
+vertex 40 38 19
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 40 30 0
+vertex 48 30 0
+vertex 48 30 19
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 40 30 0
+vertex 48 30 19
+vertex 40 30 19
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 40 38 0
+vertex 40 38 19
+vertex 48 38 19
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 40 38 0
+vertex 48 38 19
+vertex 48 38 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 40 30 0
+vertex 40 30 19
+vertex 40 38 19
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 40 30 0
+vertex 40 38 19
+vertex 40 38 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 48 30 0
+vertex 48 38 0
+vertex 48 38 19
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 48 30 0
+vertex 48 38 19
+vertex 48 30 19
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 40 10 16
+vertex 48 10 16
+vertex 48 18 16
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 40 10 16
+vertex 48 18 16
+vertex 40 18 16
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 40 10 0
+vertex 48 10 0
+vertex 48 10 16
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 40 10 0
+vertex 48 10 16
+vertex 40 10 16
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 40 18 0
+vertex 40 18 16
+vertex 48 18 16
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 40 18 0
+vertex 48 18 16
+vertex 48 18 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 40 10 0
+vertex 40 10 16
+vertex 40 18 16
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 40 10 0
+vertex 40 18 16
+vertex 40 18 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 48 10 0
+vertex 48 18 0
+vertex 48 18 16
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 48 10 0
+vertex 48 18 16
+vertex 48 10 16
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 50 60 14
+vertex 58 60 14
+vertex 58 68 14
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 50 60 14
+vertex 58 68 14
+vertex 50 68 14
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 50 60 0
+vertex 58 60 0
+vertex 58 60 14
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 50 60 0
+vertex 58 60 14
+vertex 50 60 14
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 50 68 0
+vertex 50 68 14
+vertex 58 68 14
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 50 68 0
+vertex 58 68 14
+vertex 58 68 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 50 60 0
+vertex 50 60 14
+vertex 50 68 14
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 50 60 0
+vertex 50 68 14
+vertex 50 68 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 58 60 0
+vertex 58 68 0
+vertex 58 68 14
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 58 60 0
+vertex 58 68 14
+vertex 58 60 14
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 50 50 24
+vertex 58 50 24
+vertex 58 58 24
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 50 50 24
+vertex 58 58 24
+vertex 50 58 24
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 50 50 0
+vertex 58 50 0
+vertex 58 50 24
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 50 50 0
+vertex 58 50 24
+vertex 50 50 24
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 50 58 0
+vertex 50 58 24
+vertex 58 58 24
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 50 58 0
+vertex 58 58 24
+vertex 58 58 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 50 50 0
+vertex 50 50 24
+vertex 50 58 24
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 50 50 0
+vertex 50 58 24
+vertex 50 58 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 58 50 0
+vertex 58 58 0
+vertex 58 58 24
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 58 50 0
+vertex 58 58 24
+vertex 58 50 24
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 50 40 24
+vertex 58 40 24
+vertex 58 48 24
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 50 40 24
+vertex 58 48 24
+vertex 50 48 24
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 50 40 0
+vertex 58 40 0
+vertex 58 40 24
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 50 40 0
+vertex 58 40 24
+vertex 50 40 24
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 50 48 0
+vertex 50 48 24
+vertex 58 48 24
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 50 48 0
+vertex 58 48 24
+vertex 58 48 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 50 40 0
+vertex 50 40 24
+vertex 50 48 24
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 50 40 0
+vertex 50 48 24
+vertex 50 48 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 58 40 0
+vertex 58 48 0
+vertex 58 48 24
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 58 40 0
+vertex 58 48 24
+vertex 58 40 24
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 50 30 7
+vertex 58 30 7
+vertex 58 38 7
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 50 30 7
+vertex 58 38 7
+vertex 50 38 7
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 50 30 0
+vertex 58 30 0
+vertex 58 30 7
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 50 30 0
+vertex 58 30 7
+vertex 50 30 7
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 50 38 0
+vertex 50 38 7
+vertex 58 38 7
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 50 38 0
+vertex 58 38 7
+vertex 58 38 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 50 30 0
+vertex 50 30 7
+vertex 50 38 7
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 50 30 0
+vertex 50 38 7
+vertex 50 38 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 58 30 0
+vertex 58 38 0
+vertex 58 38 7
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 58 30 0
+vertex 58 38 7
+vertex 58 30 7
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 50 20 28
+vertex 58 20 28
+vertex 58 28 28
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 50 20 28
+vertex 58 28 28
+vertex 50 28 28
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 50 20 0
+vertex 58 20 0
+vertex 58 20 28
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 50 20 0
+vertex 58 20 28
+vertex 50 20 28
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 50 28 0
+vertex 50 28 28
+vertex 58 28 28
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 50 28 0
+vertex 58 28 28
+vertex 58 28 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 50 20 0
+vertex 50 20 28
+vertex 50 28 28
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 50 20 0
+vertex 50 28 28
+vertex 50 28 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 58 20 0
+vertex 58 28 0
+vertex 58 28 28
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 58 20 0
+vertex 58 28 28
+vertex 58 20 28
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 50 10 10
+vertex 58 10 10
+vertex 58 18 10
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 50 10 10
+vertex 58 18 10
+vertex 50 18 10
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 50 10 0
+vertex 58 10 0
+vertex 58 10 10
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 50 10 0
+vertex 58 10 10
+vertex 50 10 10
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 50 18 0
+vertex 50 18 10
+vertex 58 18 10
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 50 18 0
+vertex 58 18 10
+vertex 58 18 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 50 10 0
+vertex 50 10 10
+vertex 50 18 10
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 50 10 0
+vertex 50 18 10
+vertex 50 18 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 58 10 0
+vertex 58 18 0
+vertex 58 18 10
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 58 10 0
+vertex 58 18 10
+vertex 58 10 10
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 50 0 24
+vertex 58 0 24
+vertex 58 8 24
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 50 0 24
+vertex 58 8 24
+vertex 50 8 24
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 50 0 0
+vertex 58 0 0
+vertex 58 0 24
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 50 0 0
+vertex 58 0 24
+vertex 50 0 24
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 50 8 0
+vertex 50 8 24
+vertex 58 8 24
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 50 8 0
+vertex 58 8 24
+vertex 58 8 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 50 0 0
+vertex 50 0 24
+vertex 50 8 24
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 50 0 0
+vertex 50 8 24
+vertex 50 8 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 58 0 0
+vertex 58 8 0
+vertex 58 8 24
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 58 0 0
+vertex 58 8 24
+vertex 58 0 24
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 60 60 19
+vertex 68 60 19
+vertex 68 68 19
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 60 60 19
+vertex 68 68 19
+vertex 60 68 19
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 60 60 0
+vertex 68 60 0
+vertex 68 60 19
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 60 60 0
+vertex 68 60 19
+vertex 60 60 19
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 60 68 0
+vertex 60 68 19
+vertex 68 68 19
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 60 68 0
+vertex 68 68 19
+vertex 68 68 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 60 60 0
+vertex 60 60 19
+vertex 60 68 19
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 60 60 0
+vertex 60 68 19
+vertex 60 68 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 68 60 0
+vertex 68 68 0
+vertex 68 68 19
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 68 60 0
+vertex 68 68 19
+vertex 68 60 19
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 60 50 14
+vertex 68 50 14
+vertex 68 58 14
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 60 50 14
+vertex 68 58 14
+vertex 60 58 14
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 60 50 0
+vertex 68 50 0
+vertex 68 50 14
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 60 50 0
+vertex 68 50 14
+vertex 60 50 14
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 60 58 0
+vertex 60 58 14
+vertex 68 58 14
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 60 58 0
+vertex 68 58 14
+vertex 68 58 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 60 50 0
+vertex 60 50 14
+vertex 60 58 14
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 60 50 0
+vertex 60 58 14
+vertex 60 58 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 68 50 0
+vertex 68 58 0
+vertex 68 58 14
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 68 50 0
+vertex 68 58 14
+vertex 68 50 14
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 60 40 30
+vertex 68 40 30
+vertex 68 48 30
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 60 40 30
+vertex 68 48 30
+vertex 60 48 30
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 60 40 0
+vertex 68 40 0
+vertex 68 40 30
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 60 40 0
+vertex 68 40 30
+vertex 60 40 30
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 60 48 0
+vertex 60 48 30
+vertex 68 48 30
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 60 48 0
+vertex 68 48 30
+vertex 68 48 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 60 40 0
+vertex 60 40 30
+vertex 60 48 30
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 60 40 0
+vertex 60 48 30
+vertex 60 48 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 68 40 0
+vertex 68 48 0
+vertex 68 48 30
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 68 40 0
+vertex 68 48 30
+vertex 68 40 30
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 60 30 39
+vertex 68 30 39
+vertex 68 38 39
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 60 30 39
+vertex 68 38 39
+vertex 60 38 39
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 60 30 0
+vertex 68 30 0
+vertex 68 30 39
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 60 30 0
+vertex 68 30 39
+vertex 60 30 39
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 60 38 0
+vertex 60 38 39
+vertex 68 38 39
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 60 38 0
+vertex 68 38 39
+vertex 68 38 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 60 30 0
+vertex 60 30 39
+vertex 60 38 39
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 60 30 0
+vertex 60 38 39
+vertex 60 38 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 68 30 0
+vertex 68 38 0
+vertex 68 38 39
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 68 30 0
+vertex 68 38 39
+vertex 68 30 39
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 60 20 44
+vertex 68 20 44
+vertex 68 28 44
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 60 20 44
+vertex 68 28 44
+vertex 60 28 44
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 60 20 0
+vertex 68 20 0
+vertex 68 20 44
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 60 20 0
+vertex 68 20 44
+vertex 60 20 44
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 60 28 0
+vertex 60 28 44
+vertex 68 28 44
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 60 28 0
+vertex 68 28 44
+vertex 68 28 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 60 20 0
+vertex 60 20 44
+vertex 60 28 44
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 60 20 0
+vertex 60 28 44
+vertex 60 28 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 68 20 0
+vertex 68 28 0
+vertex 68 28 44
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 68 20 0
+vertex 68 28 44
+vertex 68 20 44
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 60 10 30
+vertex 68 10 30
+vertex 68 18 30
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 60 10 30
+vertex 68 18 30
+vertex 60 18 30
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 60 10 0
+vertex 68 10 0
+vertex 68 10 30
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 60 10 0
+vertex 68 10 30
+vertex 60 10 30
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 60 18 0
+vertex 60 18 30
+vertex 68 18 30
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 60 18 0
+vertex 68 18 30
+vertex 68 18 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 60 10 0
+vertex 60 10 30
+vertex 60 18 30
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 60 10 0
+vertex 60 18 30
+vertex 60 18 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 68 10 0
+vertex 68 18 0
+vertex 68 18 30
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 68 10 0
+vertex 68 18 30
+vertex 68 10 30
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 60 0 36
+vertex 68 0 36
+vertex 68 8 36
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 60 0 36
+vertex 68 8 36
+vertex 60 8 36
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 60 0 0
+vertex 68 0 0
+vertex 68 0 36
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 60 0 0
+vertex 68 0 36
+vertex 60 0 36
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 60 8 0
+vertex 60 8 36
+vertex 68 8 36
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 60 8 0
+vertex 68 8 36
+vertex 68 8 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 60 0 0
+vertex 60 0 36
+vertex 60 8 36
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 60 0 0
+vertex 60 8 36
+vertex 60 8 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 68 0 0
+vertex 68 8 0
+vertex 68 8 36
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 68 0 0
+vertex 68 8 36
+vertex 68 0 36
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 70 60 46
+vertex 78 60 46
+vertex 78 68 46
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 70 60 46
+vertex 78 68 46
+vertex 70 68 46
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 70 60 0
+vertex 78 60 0
+vertex 78 60 46
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 70 60 0
+vertex 78 60 46
+vertex 70 60 46
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 70 68 0
+vertex 70 68 46
+vertex 78 68 46
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 70 68 0
+vertex 78 68 46
+vertex 78 68 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 70 60 0
+vertex 70 60 46
+vertex 70 68 46
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 70 60 0
+vertex 70 68 46
+vertex 70 68 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 78 60 0
+vertex 78 68 0
+vertex 78 68 46
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 78 60 0
+vertex 78 68 46
+vertex 78 60 46
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 70 50 59
+vertex 78 50 59
+vertex 78 58 59
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 70 50 59
+vertex 78 58 59
+vertex 70 58 59
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 70 50 0
+vertex 78 50 0
+vertex 78 50 59
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 70 50 0
+vertex 78 50 59
+vertex 70 50 59
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 70 58 0
+vertex 70 58 59
+vertex 78 58 59
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 70 58 0
+vertex 78 58 59
+vertex 78 58 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 70 50 0
+vertex 70 50 59
+vertex 70 58 59
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 70 50 0
+vertex 70 58 59
+vertex 70 58 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 78 50 0
+vertex 78 58 0
+vertex 78 58 59
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 78 50 0
+vertex 78 58 59
+vertex 78 50 59
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 70 40 52
+vertex 78 40 52
+vertex 78 48 52
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 70 40 52
+vertex 78 48 52
+vertex 70 48 52
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 70 40 0
+vertex 78 40 0
+vertex 78 40 52
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 70 40 0
+vertex 78 40 52
+vertex 70 40 52
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 70 48 0
+vertex 70 48 52
+vertex 78 48 52
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 70 48 0
+vertex 78 48 52
+vertex 78 48 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 70 40 0
+vertex 70 40 52
+vertex 70 48 52
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 70 40 0
+vertex 70 48 52
+vertex 70 48 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 78 40 0
+vertex 78 48 0
+vertex 78 48 52
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 78 40 0
+vertex 78 48 52
+vertex 78 40 52
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 70 30 38
+vertex 78 30 38
+vertex 78 38 38
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 70 30 38
+vertex 78 38 38
+vertex 70 38 38
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 70 30 0
+vertex 78 30 0
+vertex 78 30 38
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 70 30 0
+vertex 78 30 38
+vertex 70 30 38
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 70 38 0
+vertex 70 38 38
+vertex 78 38 38
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 70 38 0
+vertex 78 38 38
+vertex 78 38 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 70 30 0
+vertex 70 30 38
+vertex 70 38 38
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 70 30 0
+vertex 70 38 38
+vertex 70 38 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 78 30 0
+vertex 78 38 0
+vertex 78 38 38
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 78 30 0
+vertex 78 38 38
+vertex 78 30 38
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 70 20 38
+vertex 78 20 38
+vertex 78 28 38
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 70 20 38
+vertex 78 28 38
+vertex 70 28 38
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 70 20 0
+vertex 78 20 0
+vertex 78 20 38
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 70 20 0
+vertex 78 20 38
+vertex 70 20 38
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 70 28 0
+vertex 70 28 38
+vertex 78 28 38
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 70 28 0
+vertex 78 28 38
+vertex 78 28 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 70 20 0
+vertex 70 20 38
+vertex 70 28 38
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 70 20 0
+vertex 70 28 38
+vertex 70 28 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 78 20 0
+vertex 78 28 0
+vertex 78 28 38
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 78 20 0
+vertex 78 28 38
+vertex 78 20 38
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 70 10 40
+vertex 78 10 40
+vertex 78 18 40
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 70 10 40
+vertex 78 18 40
+vertex 70 18 40
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 70 10 0
+vertex 78 10 0
+vertex 78 10 40
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 70 10 0
+vertex 78 10 40
+vertex 70 10 40
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 70 18 0
+vertex 70 18 40
+vertex 78 18 40
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 70 18 0
+vertex 78 18 40
+vertex 78 18 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 70 10 0
+vertex 70 10 40
+vertex 70 18 40
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 70 10 0
+vertex 70 18 40
+vertex 70 18 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 78 10 0
+vertex 78 18 0
+vertex 78 18 40
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 78 10 0
+vertex 78 18 40
+vertex 78 10 40
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 70 0 52
+vertex 78 0 52
+vertex 78 8 52
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 70 0 52
+vertex 78 8 52
+vertex 70 8 52
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 70 0 0
+vertex 78 0 0
+vertex 78 0 52
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 70 0 0
+vertex 78 0 52
+vertex 70 0 52
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 70 8 0
+vertex 70 8 52
+vertex 78 8 52
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 70 8 0
+vertex 78 8 52
+vertex 78 8 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 70 0 0
+vertex 70 0 52
+vertex 70 8 52
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 70 0 0
+vertex 70 8 52
+vertex 70 8 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 78 0 0
+vertex 78 8 0
+vertex 78 8 52
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 78 0 0
+vertex 78 8 52
+vertex 78 0 52
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 80 60 28
+vertex 88 60 28
+vertex 88 68 28
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 80 60 28
+vertex 88 68 28
+vertex 80 68 28
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 80 60 0
+vertex 88 60 0
+vertex 88 60 28
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 80 60 0
+vertex 88 60 28
+vertex 80 60 28
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 80 68 0
+vertex 80 68 28
+vertex 88 68 28
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 80 68 0
+vertex 88 68 28
+vertex 88 68 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 80 60 0
+vertex 80 60 28
+vertex 80 68 28
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 80 60 0
+vertex 80 68 28
+vertex 80 68 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 88 60 0
+vertex 88 68 0
+vertex 88 68 28
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 88 60 0
+vertex 88 68 28
+vertex 88 60 28
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 80 50 36
+vertex 88 50 36
+vertex 88 58 36
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 80 50 36
+vertex 88 58 36
+vertex 80 58 36
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 80 50 0
+vertex 88 50 0
+vertex 88 50 36
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 80 50 0
+vertex 88 50 36
+vertex 80 50 36
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 80 58 0
+vertex 80 58 36
+vertex 88 58 36
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 80 58 0
+vertex 88 58 36
+vertex 88 58 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 80 50 0
+vertex 80 50 36
+vertex 80 58 36
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 80 50 0
+vertex 80 58 36
+vertex 80 58 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 88 50 0
+vertex 88 58 0
+vertex 88 58 36
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 88 50 0
+vertex 88 58 36
+vertex 88 50 36
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 80 40 29
+vertex 88 40 29
+vertex 88 48 29
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 80 40 29
+vertex 88 48 29
+vertex 80 48 29
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 80 40 0
+vertex 88 40 0
+vertex 88 40 29
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 80 40 0
+vertex 88 40 29
+vertex 80 40 29
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 80 48 0
+vertex 80 48 29
+vertex 88 48 29
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 80 48 0
+vertex 88 48 29
+vertex 88 48 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 80 40 0
+vertex 80 40 29
+vertex 80 48 29
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 80 40 0
+vertex 80 48 29
+vertex 80 48 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 88 40 0
+vertex 88 48 0
+vertex 88 48 29
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 88 40 0
+vertex 88 48 29
+vertex 88 40 29
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 80 30 22
+vertex 88 30 22
+vertex 88 38 22
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 80 30 22
+vertex 88 38 22
+vertex 80 38 22
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 80 30 0
+vertex 88 30 0
+vertex 88 30 22
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 80 30 0
+vertex 88 30 22
+vertex 80 30 22
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 80 38 0
+vertex 80 38 22
+vertex 88 38 22
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 80 38 0
+vertex 88 38 22
+vertex 88 38 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 80 30 0
+vertex 80 30 22
+vertex 80 38 22
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 80 30 0
+vertex 80 38 22
+vertex 80 38 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 88 30 0
+vertex 88 38 0
+vertex 88 38 22
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 88 30 0
+vertex 88 38 22
+vertex 88 30 22
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 80 20 47
+vertex 88 20 47
+vertex 88 28 47
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 80 20 47
+vertex 88 28 47
+vertex 80 28 47
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 80 20 0
+vertex 88 20 0
+vertex 88 20 47
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 80 20 0
+vertex 88 20 47
+vertex 80 20 47
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 80 28 0
+vertex 80 28 47
+vertex 88 28 47
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 80 28 0
+vertex 88 28 47
+vertex 88 28 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 80 20 0
+vertex 80 20 47
+vertex 80 28 47
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 80 20 0
+vertex 80 28 47
+vertex 80 28 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 88 20 0
+vertex 88 28 0
+vertex 88 28 47
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 88 20 0
+vertex 88 28 47
+vertex 88 20 47
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 80 10 21
+vertex 88 10 21
+vertex 88 18 21
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 80 10 21
+vertex 88 18 21
+vertex 80 18 21
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 80 10 0
+vertex 88 10 0
+vertex 88 10 21
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 80 10 0
+vertex 88 10 21
+vertex 80 10 21
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 80 18 0
+vertex 80 18 21
+vertex 88 18 21
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 80 18 0
+vertex 88 18 21
+vertex 88 18 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 80 10 0
+vertex 80 10 21
+vertex 80 18 21
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 80 10 0
+vertex 80 18 21
+vertex 80 18 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 88 10 0
+vertex 88 18 0
+vertex 88 18 21
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 88 10 0
+vertex 88 18 21
+vertex 88 10 21
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 80 0 45
+vertex 88 0 45
+vertex 88 8 45
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 80 0 45
+vertex 88 8 45
+vertex 80 8 45
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 80 0 0
+vertex 88 0 0
+vertex 88 0 45
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 80 0 0
+vertex 88 0 45
+vertex 80 0 45
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 80 8 0
+vertex 80 8 45
+vertex 88 8 45
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 80 8 0
+vertex 88 8 45
+vertex 88 8 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 80 0 0
+vertex 80 0 45
+vertex 80 8 45
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 80 0 0
+vertex 80 8 45
+vertex 80 8 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 88 0 0
+vertex 88 8 0
+vertex 88 8 45
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 88 0 0
+vertex 88 8 45
+vertex 88 0 45
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 90 60 49
+vertex 98 60 49
+vertex 98 68 49
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 90 60 49
+vertex 98 68 49
+vertex 90 68 49
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 90 60 0
+vertex 98 60 0
+vertex 98 60 49
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 90 60 0
+vertex 98 60 49
+vertex 90 60 49
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 90 68 0
+vertex 90 68 49
+vertex 98 68 49
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 90 68 0
+vertex 98 68 49
+vertex 98 68 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 90 60 0
+vertex 90 60 49
+vertex 90 68 49
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 90 60 0
+vertex 90 68 49
+vertex 90 68 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 98 60 0
+vertex 98 68 0
+vertex 98 68 49
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 98 60 0
+vertex 98 68 49
+vertex 98 60 49
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 90 50 53
+vertex 98 50 53
+vertex 98 58 53
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 90 50 53
+vertex 98 58 53
+vertex 90 58 53
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 90 50 0
+vertex 98 50 0
+vertex 98 50 53
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 90 50 0
+vertex 98 50 53
+vertex 90 50 53
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 90 58 0
+vertex 90 58 53
+vertex 98 58 53
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 90 58 0
+vertex 98 58 53
+vertex 98 58 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 90 50 0
+vertex 90 50 53
+vertex 90 58 53
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 90 50 0
+vertex 90 58 53
+vertex 90 58 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 98 50 0
+vertex 98 58 0
+vertex 98 58 53
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 98 50 0
+vertex 98 58 53
+vertex 98 50 53
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 90 40 31
+vertex 98 40 31
+vertex 98 48 31
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 90 40 31
+vertex 98 48 31
+vertex 90 48 31
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 90 40 0
+vertex 98 40 0
+vertex 98 40 31
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 90 40 0
+vertex 98 40 31
+vertex 90 40 31
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 90 48 0
+vertex 90 48 31
+vertex 98 48 31
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 90 48 0
+vertex 98 48 31
+vertex 98 48 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 90 40 0
+vertex 90 40 31
+vertex 90 48 31
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 90 40 0
+vertex 90 48 31
+vertex 90 48 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 98 40 0
+vertex 98 48 0
+vertex 98 48 31
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 98 40 0
+vertex 98 48 31
+vertex 98 40 31
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 90 30 44
+vertex 98 30 44
+vertex 98 38 44
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 90 30 44
+vertex 98 38 44
+vertex 90 38 44
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 90 30 0
+vertex 98 30 0
+vertex 98 30 44
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 90 30 0
+vertex 98 30 44
+vertex 90 30 44
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 90 38 0
+vertex 90 38 44
+vertex 98 38 44
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 90 38 0
+vertex 98 38 44
+vertex 98 38 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 90 30 0
+vertex 90 30 44
+vertex 90 38 44
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 90 30 0
+vertex 90 38 44
+vertex 90 38 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 98 30 0
+vertex 98 38 0
+vertex 98 38 44
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 98 30 0
+vertex 98 38 44
+vertex 98 30 44
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 90 20 32
+vertex 98 20 32
+vertex 98 28 32
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 90 20 32
+vertex 98 28 32
+vertex 90 28 32
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 90 20 0
+vertex 98 20 0
+vertex 98 20 32
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 90 20 0
+vertex 98 20 32
+vertex 90 20 32
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 90 28 0
+vertex 90 28 32
+vertex 98 28 32
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 90 28 0
+vertex 98 28 32
+vertex 98 28 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 90 20 0
+vertex 90 20 32
+vertex 90 28 32
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 90 20 0
+vertex 90 28 32
+vertex 90 28 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 98 20 0
+vertex 98 28 0
+vertex 98 28 32
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 98 20 0
+vertex 98 28 32
+vertex 98 20 32
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 90 10 66
+vertex 98 10 66
+vertex 98 18 66
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 90 10 66
+vertex 98 18 66
+vertex 90 18 66
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 90 10 0
+vertex 98 10 0
+vertex 98 10 66
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 90 10 0
+vertex 98 10 66
+vertex 90 10 66
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 90 18 0
+vertex 90 18 66
+vertex 98 18 66
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 90 18 0
+vertex 98 18 66
+vertex 98 18 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 90 10 0
+vertex 90 10 66
+vertex 90 18 66
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 90 10 0
+vertex 90 18 66
+vertex 90 18 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 98 10 0
+vertex 98 18 0
+vertex 98 18 66
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 98 10 0
+vertex 98 18 66
+vertex 98 10 66
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 90 0 80
+vertex 98 0 80
+vertex 98 8 80
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 90 0 80
+vertex 98 8 80
+vertex 90 8 80
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 90 0 0
+vertex 98 0 0
+vertex 98 0 80
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 90 0 0
+vertex 98 0 80
+vertex 90 0 80
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 90 8 0
+vertex 90 8 80
+vertex 98 8 80
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 90 8 0
+vertex 98 8 80
+vertex 98 8 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 90 0 0
+vertex 90 0 80
+vertex 90 8 80
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 90 0 0
+vertex 90 8 80
+vertex 90 8 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 98 0 0
+vertex 98 8 0
+vertex 98 8 80
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 98 0 0
+vertex 98 8 80
+vertex 98 0 80
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 100 60 78
+vertex 108 60 78
+vertex 108 68 78
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 100 60 78
+vertex 108 68 78
+vertex 100 68 78
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 100 60 0
+vertex 108 60 0
+vertex 108 60 78
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 100 60 0
+vertex 108 60 78
+vertex 100 60 78
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 100 68 0
+vertex 100 68 78
+vertex 108 68 78
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 100 68 0
+vertex 108 68 78
+vertex 108 68 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 100 60 0
+vertex 100 60 78
+vertex 100 68 78
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 100 60 0
+vertex 100 68 78
+vertex 100 68 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 108 60 0
+vertex 108 68 0
+vertex 108 68 78
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 108 60 0
+vertex 108 68 78
+vertex 108 60 78
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 100 50 45
+vertex 108 50 45
+vertex 108 58 45
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 100 50 45
+vertex 108 58 45
+vertex 100 58 45
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 100 50 0
+vertex 108 50 0
+vertex 108 50 45
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 100 50 0
+vertex 108 50 45
+vertex 100 50 45
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 100 58 0
+vertex 100 58 45
+vertex 108 58 45
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 100 58 0
+vertex 108 58 45
+vertex 108 58 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 100 50 0
+vertex 100 50 45
+vertex 100 58 45
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 100 50 0
+vertex 100 58 45
+vertex 100 58 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 108 50 0
+vertex 108 58 0
+vertex 108 58 45
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 108 50 0
+vertex 108 58 45
+vertex 108 50 45
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 100 40 62
+vertex 108 40 62
+vertex 108 48 62
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 100 40 62
+vertex 108 48 62
+vertex 100 48 62
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 100 40 0
+vertex 108 40 0
+vertex 108 40 62
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 100 40 0
+vertex 108 40 62
+vertex 100 40 62
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 100 48 0
+vertex 100 48 62
+vertex 108 48 62
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 100 48 0
+vertex 108 48 62
+vertex 108 48 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 100 40 0
+vertex 100 40 62
+vertex 100 48 62
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 100 40 0
+vertex 100 48 62
+vertex 100 48 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 108 40 0
+vertex 108 48 0
+vertex 108 48 62
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 108 40 0
+vertex 108 48 62
+vertex 108 40 62
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 100 30 63
+vertex 108 30 63
+vertex 108 38 63
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 100 30 63
+vertex 108 38 63
+vertex 100 38 63
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 100 30 0
+vertex 108 30 0
+vertex 108 30 63
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 100 30 0
+vertex 108 30 63
+vertex 100 30 63
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 100 38 0
+vertex 100 38 63
+vertex 108 38 63
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 100 38 0
+vertex 108 38 63
+vertex 108 38 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 100 30 0
+vertex 100 30 63
+vertex 100 38 63
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 100 30 0
+vertex 100 38 63
+vertex 100 38 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 108 30 0
+vertex 108 38 0
+vertex 108 38 63
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 108 30 0
+vertex 108 38 63
+vertex 108 30 63
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 100 20 89
+vertex 108 20 89
+vertex 108 28 89
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 100 20 89
+vertex 108 28 89
+vertex 100 28 89
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 100 20 0
+vertex 108 20 0
+vertex 108 20 89
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 100 20 0
+vertex 108 20 89
+vertex 100 20 89
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 100 28 0
+vertex 100 28 89
+vertex 108 28 89
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 100 28 0
+vertex 108 28 89
+vertex 108 28 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 100 20 0
+vertex 100 20 89
+vertex 100 28 89
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 100 20 0
+vertex 100 28 89
+vertex 100 28 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 108 20 0
+vertex 108 28 0
+vertex 108 28 89
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 108 20 0
+vertex 108 28 89
+vertex 108 20 89
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 100 10 43
+vertex 108 10 43
+vertex 108 18 43
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 100 10 43
+vertex 108 18 43
+vertex 100 18 43
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 100 10 0
+vertex 108 10 0
+vertex 108 10 43
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 100 10 0
+vertex 108 10 43
+vertex 100 10 43
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 100 18 0
+vertex 100 18 43
+vertex 108 18 43
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 100 18 0
+vertex 108 18 43
+vertex 108 18 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 100 10 0
+vertex 100 10 43
+vertex 100 18 43
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 100 10 0
+vertex 100 18 43
+vertex 100 18 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 108 10 0
+vertex 108 18 0
+vertex 108 18 43
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 108 10 0
+vertex 108 18 43
+vertex 108 10 43
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 100 0 65
+vertex 108 0 65
+vertex 108 8 65
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 100 0 65
+vertex 108 8 65
+vertex 100 8 65
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 100 0 0
+vertex 108 0 0
+vertex 108 0 65
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 100 0 0
+vertex 108 0 65
+vertex 100 0 65
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 100 8 0
+vertex 100 8 65
+vertex 108 8 65
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 100 8 0
+vertex 108 8 65
+vertex 108 8 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 100 0 0
+vertex 100 0 65
+vertex 100 8 65
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 100 0 0
+vertex 100 8 65
+vertex 100 8 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 108 0 0
+vertex 108 8 0
+vertex 108 8 65
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 108 0 0
+vertex 108 8 65
+vertex 108 0 65
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 110 60 52
+vertex 118 60 52
+vertex 118 68 52
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 110 60 52
+vertex 118 68 52
+vertex 110 68 52
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 110 60 0
+vertex 118 60 0
+vertex 118 60 52
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 110 60 0
+vertex 118 60 52
+vertex 110 60 52
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 110 68 0
+vertex 110 68 52
+vertex 118 68 52
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 110 68 0
+vertex 118 68 52
+vertex 118 68 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 110 60 0
+vertex 110 60 52
+vertex 110 68 52
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 110 60 0
+vertex 110 68 52
+vertex 110 68 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 118 60 0
+vertex 118 68 0
+vertex 118 68 52
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 118 60 0
+vertex 118 68 52
+vertex 118 60 52
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 110 50 43
+vertex 118 50 43
+vertex 118 58 43
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 110 50 43
+vertex 118 58 43
+vertex 110 58 43
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 110 50 0
+vertex 118 50 0
+vertex 118 50 43
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 110 50 0
+vertex 118 50 43
+vertex 110 50 43
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 110 58 0
+vertex 110 58 43
+vertex 118 58 43
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 110 58 0
+vertex 118 58 43
+vertex 118 58 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 110 50 0
+vertex 110 50 43
+vertex 110 58 43
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 110 50 0
+vertex 110 58 43
+vertex 110 58 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 118 50 0
+vertex 118 58 0
+vertex 118 58 43
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 118 50 0
+vertex 118 58 43
+vertex 118 50 43
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 110 40 35
+vertex 118 40 35
+vertex 118 48 35
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 110 40 35
+vertex 118 48 35
+vertex 110 48 35
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 110 40 0
+vertex 118 40 0
+vertex 118 40 35
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 110 40 0
+vertex 118 40 35
+vertex 110 40 35
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 110 48 0
+vertex 110 48 35
+vertex 118 48 35
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 110 48 0
+vertex 118 48 35
+vertex 118 48 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 110 40 0
+vertex 110 40 35
+vertex 110 48 35
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 110 40 0
+vertex 110 48 35
+vertex 110 48 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 118 40 0
+vertex 118 48 0
+vertex 118 48 35
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 118 40 0
+vertex 118 48 35
+vertex 118 40 35
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 110 30 33
+vertex 118 30 33
+vertex 118 38 33
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 110 30 33
+vertex 118 38 33
+vertex 110 38 33
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 110 30 0
+vertex 118 30 0
+vertex 118 30 33
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 110 30 0
+vertex 118 30 33
+vertex 110 30 33
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 110 38 0
+vertex 110 38 33
+vertex 118 38 33
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 110 38 0
+vertex 118 38 33
+vertex 118 38 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 110 30 0
+vertex 110 30 33
+vertex 110 38 33
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 110 30 0
+vertex 110 38 33
+vertex 110 38 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 118 30 0
+vertex 118 38 0
+vertex 118 38 33
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 118 30 0
+vertex 118 38 33
+vertex 118 30 33
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 110 20 43
+vertex 118 20 43
+vertex 118 28 43
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 110 20 43
+vertex 118 28 43
+vertex 110 28 43
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 110 20 0
+vertex 118 20 0
+vertex 118 20 43
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 110 20 0
+vertex 118 20 43
+vertex 110 20 43
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 110 28 0
+vertex 110 28 43
+vertex 118 28 43
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 110 28 0
+vertex 118 28 43
+vertex 118 28 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 110 20 0
+vertex 110 20 43
+vertex 110 28 43
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 110 20 0
+vertex 110 28 43
+vertex 110 28 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 118 20 0
+vertex 118 28 0
+vertex 118 28 43
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 118 20 0
+vertex 118 28 43
+vertex 118 20 43
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 110 10 30
+vertex 118 10 30
+vertex 118 18 30
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 110 10 30
+vertex 118 18 30
+vertex 110 18 30
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 110 10 0
+vertex 118 10 0
+vertex 118 10 30
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 110 10 0
+vertex 118 10 30
+vertex 110 10 30
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 110 18 0
+vertex 110 18 30
+vertex 118 18 30
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 110 18 0
+vertex 118 18 30
+vertex 118 18 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 110 10 0
+vertex 110 10 30
+vertex 110 18 30
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 110 10 0
+vertex 110 18 30
+vertex 110 18 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 118 10 0
+vertex 118 18 0
+vertex 118 18 30
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 118 10 0
+vertex 118 18 30
+vertex 118 10 30
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 110 0 57
+vertex 118 0 57
+vertex 118 8 57
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 110 0 57
+vertex 118 8 57
+vertex 110 8 57
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 110 0 0
+vertex 118 0 0
+vertex 118 0 57
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 110 0 0
+vertex 118 0 57
+vertex 110 0 57
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 110 8 0
+vertex 110 8 57
+vertex 118 8 57
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 110 8 0
+vertex 118 8 57
+vertex 118 8 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 110 0 0
+vertex 110 0 57
+vertex 110 8 57
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 110 0 0
+vertex 110 8 57
+vertex 110 8 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 118 0 0
+vertex 118 8 0
+vertex 118 8 57
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 118 0 0
+vertex 118 8 57
+vertex 118 0 57
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 120 60 62
+vertex 128 60 62
+vertex 128 68 62
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 120 60 62
+vertex 128 68 62
+vertex 120 68 62
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 120 60 0
+vertex 128 60 0
+vertex 128 60 62
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 120 60 0
+vertex 128 60 62
+vertex 120 60 62
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 120 68 0
+vertex 120 68 62
+vertex 128 68 62
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 120 68 0
+vertex 128 68 62
+vertex 128 68 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 120 60 0
+vertex 120 60 62
+vertex 120 68 62
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 120 60 0
+vertex 120 68 62
+vertex 120 68 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 128 60 0
+vertex 128 68 0
+vertex 128 68 62
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 128 60 0
+vertex 128 68 62
+vertex 128 60 62
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 120 50 47
+vertex 128 50 47
+vertex 128 58 47
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 120 50 47
+vertex 128 58 47
+vertex 120 58 47
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 120 50 0
+vertex 128 50 0
+vertex 128 50 47
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 120 50 0
+vertex 128 50 47
+vertex 120 50 47
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 120 58 0
+vertex 120 58 47
+vertex 128 58 47
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 120 58 0
+vertex 128 58 47
+vertex 128 58 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 120 50 0
+vertex 120 50 47
+vertex 120 58 47
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 120 50 0
+vertex 120 58 47
+vertex 120 58 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 128 50 0
+vertex 128 58 0
+vertex 128 58 47
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 128 50 0
+vertex 128 58 47
+vertex 128 50 47
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 120 40 31
+vertex 128 40 31
+vertex 128 48 31
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 120 40 31
+vertex 128 48 31
+vertex 120 48 31
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 120 40 0
+vertex 128 40 0
+vertex 128 40 31
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 120 40 0
+vertex 128 40 31
+vertex 120 40 31
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 120 48 0
+vertex 120 48 31
+vertex 128 48 31
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 120 48 0
+vertex 128 48 31
+vertex 128 48 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 120 40 0
+vertex 120 40 31
+vertex 120 48 31
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 120 40 0
+vertex 120 48 31
+vertex 120 48 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 128 40 0
+vertex 128 48 0
+vertex 128 48 31
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 128 40 0
+vertex 128 48 31
+vertex 128 40 31
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 120 30 45
+vertex 128 30 45
+vertex 128 38 45
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 120 30 45
+vertex 128 38 45
+vertex 120 38 45
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 120 30 0
+vertex 128 30 0
+vertex 128 30 45
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 120 30 0
+vertex 128 30 45
+vertex 120 30 45
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 120 38 0
+vertex 120 38 45
+vertex 128 38 45
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 120 38 0
+vertex 128 38 45
+vertex 128 38 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 120 30 0
+vertex 120 30 45
+vertex 120 38 45
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 120 30 0
+vertex 120 38 45
+vertex 120 38 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 128 30 0
+vertex 128 38 0
+vertex 128 38 45
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 128 30 0
+vertex 128 38 45
+vertex 128 30 45
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 120 20 57
+vertex 128 20 57
+vertex 128 28 57
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 120 20 57
+vertex 128 28 57
+vertex 120 28 57
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 120 20 0
+vertex 128 20 0
+vertex 128 20 57
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 120 20 0
+vertex 128 20 57
+vertex 120 20 57
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 120 28 0
+vertex 120 28 57
+vertex 128 28 57
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 120 28 0
+vertex 128 28 57
+vertex 128 28 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 120 20 0
+vertex 120 20 57
+vertex 120 28 57
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 120 20 0
+vertex 120 28 57
+vertex 120 28 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 128 20 0
+vertex 128 28 0
+vertex 128 28 57
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 128 20 0
+vertex 128 28 57
+vertex 128 20 57
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 120 10 45
+vertex 128 10 45
+vertex 128 18 45
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 120 10 45
+vertex 128 18 45
+vertex 120 18 45
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 120 10 0
+vertex 128 10 0
+vertex 128 10 45
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 120 10 0
+vertex 128 10 45
+vertex 120 10 45
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 120 18 0
+vertex 120 18 45
+vertex 128 18 45
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 120 18 0
+vertex 128 18 45
+vertex 128 18 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 120 10 0
+vertex 120 10 45
+vertex 120 18 45
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 120 10 0
+vertex 120 18 45
+vertex 120 18 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 128 10 0
+vertex 128 18 0
+vertex 128 18 45
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 128 10 0
+vertex 128 18 45
+vertex 128 10 45
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 120 0 60
+vertex 128 0 60
+vertex 128 8 60
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 120 0 60
+vertex 128 8 60
+vertex 120 8 60
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 120 0 0
+vertex 128 0 0
+vertex 128 0 60
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 120 0 0
+vertex 128 0 60
+vertex 120 0 60
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 120 8 0
+vertex 120 8 60
+vertex 128 8 60
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 120 8 0
+vertex 128 8 60
+vertex 128 8 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 120 0 0
+vertex 120 0 60
+vertex 120 8 60
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 120 0 0
+vertex 120 8 60
+vertex 120 8 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 128 0 0
+vertex 128 8 0
+vertex 128 8 60
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 128 0 0
+vertex 128 8 60
+vertex 128 0 60
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 130 60 56
+vertex 138 60 56
+vertex 138 68 56
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 130 60 56
+vertex 138 68 56
+vertex 130 68 56
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 130 60 0
+vertex 138 60 0
+vertex 138 60 56
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 130 60 0
+vertex 138 60 56
+vertex 130 60 56
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 130 68 0
+vertex 130 68 56
+vertex 138 68 56
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 130 68 0
+vertex 138 68 56
+vertex 138 68 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 130 60 0
+vertex 130 60 56
+vertex 130 68 56
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 130 60 0
+vertex 130 68 56
+vertex 130 68 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 138 60 0
+vertex 138 68 0
+vertex 138 68 56
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 138 60 0
+vertex 138 68 56
+vertex 138 60 56
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 130 50 47
+vertex 138 50 47
+vertex 138 58 47
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 130 50 47
+vertex 138 58 47
+vertex 130 58 47
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 130 50 0
+vertex 138 50 0
+vertex 138 50 47
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 130 50 0
+vertex 138 50 47
+vertex 130 50 47
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 130 58 0
+vertex 130 58 47
+vertex 138 58 47
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 130 58 0
+vertex 138 58 47
+vertex 138 58 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 130 50 0
+vertex 130 50 47
+vertex 130 58 47
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 130 50 0
+vertex 130 58 47
+vertex 130 58 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 138 50 0
+vertex 138 58 0
+vertex 138 58 47
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 138 50 0
+vertex 138 58 47
+vertex 138 50 47
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 130 40 76
+vertex 138 40 76
+vertex 138 48 76
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 130 40 76
+vertex 138 48 76
+vertex 130 48 76
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 130 40 0
+vertex 138 40 0
+vertex 138 40 76
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 130 40 0
+vertex 138 40 76
+vertex 130 40 76
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 130 48 0
+vertex 130 48 76
+vertex 138 48 76
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 130 48 0
+vertex 138 48 76
+vertex 138 48 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 130 40 0
+vertex 130 40 76
+vertex 130 48 76
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 130 40 0
+vertex 130 48 76
+vertex 130 48 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 138 40 0
+vertex 138 48 0
+vertex 138 48 76
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 138 40 0
+vertex 138 48 76
+vertex 138 40 76
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 130 30 16
+vertex 138 30 16
+vertex 138 38 16
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 130 30 16
+vertex 138 38 16
+vertex 130 38 16
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 130 30 0
+vertex 138 30 0
+vertex 138 30 16
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 130 30 0
+vertex 138 30 16
+vertex 130 30 16
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 130 38 0
+vertex 130 38 16
+vertex 138 38 16
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 130 38 0
+vertex 138 38 16
+vertex 138 38 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 130 30 0
+vertex 130 30 16
+vertex 130 38 16
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 130 30 0
+vertex 130 38 16
+vertex 130 38 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 138 30 0
+vertex 138 38 0
+vertex 138 38 16
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 138 30 0
+vertex 138 38 16
+vertex 138 30 16
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 130 20 45
+vertex 138 20 45
+vertex 138 28 45
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 130 20 45
+vertex 138 28 45
+vertex 130 28 45
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 130 20 0
+vertex 138 20 0
+vertex 138 20 45
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 130 20 0
+vertex 138 20 45
+vertex 130 20 45
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 130 28 0
+vertex 130 28 45
+vertex 138 28 45
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 130 28 0
+vertex 138 28 45
+vertex 138 28 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 130 20 0
+vertex 130 20 45
+vertex 130 28 45
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 130 20 0
+vertex 130 28 45
+vertex 130 28 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 138 20 0
+vertex 138 28 0
+vertex 138 28 45
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 138 20 0
+vertex 138 28 45
+vertex 138 20 45
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 130 10 20
+vertex 138 10 20
+vertex 138 18 20
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 130 10 20
+vertex 138 18 20
+vertex 130 18 20
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 130 10 0
+vertex 138 10 0
+vertex 138 10 20
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 130 10 0
+vertex 138 10 20
+vertex 130 10 20
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 130 18 0
+vertex 130 18 20
+vertex 138 18 20
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 130 18 0
+vertex 138 18 20
+vertex 138 18 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 130 10 0
+vertex 130 10 20
+vertex 130 18 20
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 130 10 0
+vertex 130 18 20
+vertex 130 18 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 138 10 0
+vertex 138 18 0
+vertex 138 18 20
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 138 10 0
+vertex 138 18 20
+vertex 138 10 20
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 130 0 51
+vertex 138 0 51
+vertex 138 8 51
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 130 0 51
+vertex 138 8 51
+vertex 130 8 51
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 130 0 0
+vertex 138 0 0
+vertex 138 0 51
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 130 0 0
+vertex 138 0 51
+vertex 130 0 51
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 130 8 0
+vertex 130 8 51
+vertex 138 8 51
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 130 8 0
+vertex 138 8 51
+vertex 138 8 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 130 0 0
+vertex 130 0 51
+vertex 130 8 51
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 130 0 0
+vertex 130 8 51
+vertex 130 8 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 138 0 0
+vertex 138 8 0
+vertex 138 8 51
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 138 0 0
+vertex 138 8 51
+vertex 138 0 51
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 140 60 43
+vertex 148 60 43
+vertex 148 68 43
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 140 60 43
+vertex 148 68 43
+vertex 140 68 43
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 140 60 0
+vertex 148 60 0
+vertex 148 60 43
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 140 60 0
+vertex 148 60 43
+vertex 140 60 43
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 140 68 0
+vertex 140 68 43
+vertex 148 68 43
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 140 68 0
+vertex 148 68 43
+vertex 148 68 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 140 60 0
+vertex 140 60 43
+vertex 140 68 43
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 140 60 0
+vertex 140 68 43
+vertex 140 68 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 148 60 0
+vertex 148 68 0
+vertex 148 68 43
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 148 60 0
+vertex 148 68 43
+vertex 148 60 43
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 140 50 36
+vertex 148 50 36
+vertex 148 58 36
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 140 50 36
+vertex 148 58 36
+vertex 140 58 36
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 140 50 0
+vertex 148 50 0
+vertex 148 50 36
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 140 50 0
+vertex 148 50 36
+vertex 140 50 36
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 140 58 0
+vertex 140 58 36
+vertex 148 58 36
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 140 58 0
+vertex 148 58 36
+vertex 148 58 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 140 50 0
+vertex 140 50 36
+vertex 140 58 36
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 140 50 0
+vertex 140 58 36
+vertex 140 58 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 148 50 0
+vertex 148 58 0
+vertex 148 58 36
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 148 50 0
+vertex 148 58 36
+vertex 148 50 36
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 140 40 32
+vertex 148 40 32
+vertex 148 48 32
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 140 40 32
+vertex 148 48 32
+vertex 140 48 32
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 140 40 0
+vertex 148 40 0
+vertex 148 40 32
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 140 40 0
+vertex 148 40 32
+vertex 140 40 32
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 140 48 0
+vertex 140 48 32
+vertex 148 48 32
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 140 48 0
+vertex 148 48 32
+vertex 148 48 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 140 40 0
+vertex 140 40 32
+vertex 140 48 32
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 140 40 0
+vertex 140 48 32
+vertex 140 48 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 148 40 0
+vertex 148 48 0
+vertex 148 48 32
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 148 40 0
+vertex 148 48 32
+vertex 148 40 32
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 140 30 31
+vertex 148 30 31
+vertex 148 38 31
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 140 30 31
+vertex 148 38 31
+vertex 140 38 31
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 140 30 0
+vertex 148 30 0
+vertex 148 30 31
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 140 30 0
+vertex 148 30 31
+vertex 140 30 31
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 140 38 0
+vertex 140 38 31
+vertex 148 38 31
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 140 38 0
+vertex 148 38 31
+vertex 148 38 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 140 30 0
+vertex 140 30 31
+vertex 140 38 31
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 140 30 0
+vertex 140 38 31
+vertex 140 38 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 148 30 0
+vertex 148 38 0
+vertex 148 38 31
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 148 30 0
+vertex 148 38 31
+vertex 148 30 31
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 140 20 40
+vertex 148 20 40
+vertex 148 28 40
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 140 20 40
+vertex 148 28 40
+vertex 140 28 40
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 140 20 0
+vertex 148 20 0
+vertex 148 20 40
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 140 20 0
+vertex 148 20 40
+vertex 140 20 40
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 140 28 0
+vertex 140 28 40
+vertex 148 28 40
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 140 28 0
+vertex 148 28 40
+vertex 148 28 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 140 20 0
+vertex 140 20 40
+vertex 140 28 40
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 140 20 0
+vertex 140 28 40
+vertex 140 28 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 148 20 0
+vertex 148 28 0
+vertex 148 28 40
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 148 20 0
+vertex 148 28 40
+vertex 148 20 40
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 140 10 38
+vertex 148 10 38
+vertex 148 18 38
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 140 10 38
+vertex 148 18 38
+vertex 140 18 38
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 140 10 0
+vertex 148 10 0
+vertex 148 10 38
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 140 10 0
+vertex 148 10 38
+vertex 140 10 38
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 140 18 0
+vertex 140 18 38
+vertex 148 18 38
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 140 18 0
+vertex 148 18 38
+vertex 148 18 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 140 10 0
+vertex 140 10 38
+vertex 140 18 38
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 140 10 0
+vertex 140 18 38
+vertex 140 18 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 148 10 0
+vertex 148 18 0
+vertex 148 18 38
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 148 10 0
+vertex 148 18 38
+vertex 148 10 38
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 140 0 58
+vertex 148 0 58
+vertex 148 8 58
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 140 0 58
+vertex 148 8 58
+vertex 140 8 58
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 140 0 0
+vertex 148 0 0
+vertex 148 0 58
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 140 0 0
+vertex 148 0 58
+vertex 140 0 58
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 140 8 0
+vertex 140 8 58
+vertex 148 8 58
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 140 8 0
+vertex 148 8 58
+vertex 148 8 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 140 0 0
+vertex 140 0 58
+vertex 140 8 58
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 140 0 0
+vertex 140 8 58
+vertex 140 8 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 148 0 0
+vertex 148 8 0
+vertex 148 8 58
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 148 0 0
+vertex 148 8 58
+vertex 148 0 58
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 150 60 54
+vertex 158 60 54
+vertex 158 68 54
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 150 60 54
+vertex 158 68 54
+vertex 150 68 54
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 150 60 0
+vertex 158 60 0
+vertex 158 60 54
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 150 60 0
+vertex 158 60 54
+vertex 150 60 54
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 150 68 0
+vertex 150 68 54
+vertex 158 68 54
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 150 68 0
+vertex 158 68 54
+vertex 158 68 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 150 60 0
+vertex 150 60 54
+vertex 150 68 54
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 150 60 0
+vertex 150 68 54
+vertex 150 68 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 158 60 0
+vertex 158 68 0
+vertex 158 68 54
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 158 60 0
+vertex 158 68 54
+vertex 158 60 54
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 150 50 43
+vertex 158 50 43
+vertex 158 58 43
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 150 50 43
+vertex 158 58 43
+vertex 150 58 43
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 150 50 0
+vertex 158 50 0
+vertex 158 50 43
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 150 50 0
+vertex 158 50 43
+vertex 150 50 43
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 150 58 0
+vertex 150 58 43
+vertex 158 58 43
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 150 58 0
+vertex 158 58 43
+vertex 158 58 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 150 50 0
+vertex 150 50 43
+vertex 150 58 43
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 150 50 0
+vertex 150 58 43
+vertex 150 58 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 158 50 0
+vertex 158 58 0
+vertex 158 58 43
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 158 50 0
+vertex 158 58 43
+vertex 158 50 43
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 150 40 44
+vertex 158 40 44
+vertex 158 48 44
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 150 40 44
+vertex 158 48 44
+vertex 150 48 44
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 150 40 0
+vertex 158 40 0
+vertex 158 40 44
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 150 40 0
+vertex 158 40 44
+vertex 150 40 44
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 150 48 0
+vertex 150 48 44
+vertex 158 48 44
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 150 48 0
+vertex 158 48 44
+vertex 158 48 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 150 40 0
+vertex 150 40 44
+vertex 150 48 44
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 150 40 0
+vertex 150 48 44
+vertex 150 48 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 158 40 0
+vertex 158 48 0
+vertex 158 48 44
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 158 40 0
+vertex 158 48 44
+vertex 158 40 44
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 150 30 41
+vertex 158 30 41
+vertex 158 38 41
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 150 30 41
+vertex 158 38 41
+vertex 150 38 41
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 150 30 0
+vertex 158 30 0
+vertex 158 30 41
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 150 30 0
+vertex 158 30 41
+vertex 150 30 41
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 150 38 0
+vertex 150 38 41
+vertex 158 38 41
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 150 38 0
+vertex 158 38 41
+vertex 158 38 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 150 30 0
+vertex 150 30 41
+vertex 150 38 41
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 150 30 0
+vertex 150 38 41
+vertex 150 38 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 158 30 0
+vertex 158 38 0
+vertex 158 38 41
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 158 30 0
+vertex 158 38 41
+vertex 158 30 41
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 150 20 45
+vertex 158 20 45
+vertex 158 28 45
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 150 20 45
+vertex 158 28 45
+vertex 150 28 45
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 150 20 0
+vertex 158 20 0
+vertex 158 20 45
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 150 20 0
+vertex 158 20 45
+vertex 150 20 45
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 150 28 0
+vertex 150 28 45
+vertex 158 28 45
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 150 28 0
+vertex 158 28 45
+vertex 158 28 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 150 20 0
+vertex 150 20 45
+vertex 150 28 45
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 150 20 0
+vertex 150 28 45
+vertex 150 28 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 158 20 0
+vertex 158 28 0
+vertex 158 28 45
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 158 20 0
+vertex 158 28 45
+vertex 158 20 45
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 150 10 51
+vertex 158 10 51
+vertex 158 18 51
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 150 10 51
+vertex 158 18 51
+vertex 150 18 51
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 150 10 0
+vertex 158 10 0
+vertex 158 10 51
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 150 10 0
+vertex 158 10 51
+vertex 150 10 51
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 150 18 0
+vertex 150 18 51
+vertex 158 18 51
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 150 18 0
+vertex 158 18 51
+vertex 158 18 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 150 10 0
+vertex 150 10 51
+vertex 150 18 51
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 150 10 0
+vertex 150 18 51
+vertex 150 18 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 158 10 0
+vertex 158 18 0
+vertex 158 18 51
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 158 10 0
+vertex 158 18 51
+vertex 158 10 51
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 150 0 42
+vertex 158 0 42
+vertex 158 8 42
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 150 0 42
+vertex 158 8 42
+vertex 150 8 42
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 150 0 0
+vertex 158 0 0
+vertex 158 0 42
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 150 0 0
+vertex 158 0 42
+vertex 150 0 42
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 150 8 0
+vertex 150 8 42
+vertex 158 8 42
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 150 8 0
+vertex 158 8 42
+vertex 158 8 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 150 0 0
+vertex 150 0 42
+vertex 150 8 42
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 150 0 0
+vertex 150 8 42
+vertex 150 8 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 158 0 0
+vertex 158 8 0
+vertex 158 8 42
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 158 0 0
+vertex 158 8 42
+vertex 158 0 42
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 160 60 49
+vertex 168 60 49
+vertex 168 68 49
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 160 60 49
+vertex 168 68 49
+vertex 160 68 49
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 160 60 0
+vertex 168 60 0
+vertex 168 60 49
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 160 60 0
+vertex 168 60 49
+vertex 160 60 49
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 160 68 0
+vertex 160 68 49
+vertex 168 68 49
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 160 68 0
+vertex 168 68 49
+vertex 168 68 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 160 60 0
+vertex 160 60 49
+vertex 160 68 49
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 160 60 0
+vertex 160 68 49
+vertex 160 68 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 168 60 0
+vertex 168 68 0
+vertex 168 68 49
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 168 60 0
+vertex 168 68 49
+vertex 168 60 49
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 160 50 33
+vertex 168 50 33
+vertex 168 58 33
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 160 50 33
+vertex 168 58 33
+vertex 160 58 33
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 160 50 0
+vertex 168 50 0
+vertex 168 50 33
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 160 50 0
+vertex 168 50 33
+vertex 160 50 33
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 160 58 0
+vertex 160 58 33
+vertex 168 58 33
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 160 58 0
+vertex 168 58 33
+vertex 168 58 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 160 50 0
+vertex 160 50 33
+vertex 160 58 33
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 160 50 0
+vertex 160 58 33
+vertex 160 58 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 168 50 0
+vertex 168 58 0
+vertex 168 58 33
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 168 50 0
+vertex 168 58 33
+vertex 168 50 33
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 160 40 38
+vertex 168 40 38
+vertex 168 48 38
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 160 40 38
+vertex 168 48 38
+vertex 160 48 38
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 160 40 0
+vertex 168 40 0
+vertex 168 40 38
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 160 40 0
+vertex 168 40 38
+vertex 160 40 38
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 160 48 0
+vertex 160 48 38
+vertex 168 48 38
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 160 48 0
+vertex 168 48 38
+vertex 168 48 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 160 40 0
+vertex 160 40 38
+vertex 160 48 38
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 160 40 0
+vertex 160 48 38
+vertex 160 48 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 168 40 0
+vertex 168 48 0
+vertex 168 48 38
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 168 40 0
+vertex 168 48 38
+vertex 168 40 38
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 160 30 32
+vertex 168 30 32
+vertex 168 38 32
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 160 30 32
+vertex 168 38 32
+vertex 160 38 32
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 160 30 0
+vertex 168 30 0
+vertex 168 30 32
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 160 30 0
+vertex 168 30 32
+vertex 160 30 32
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 160 38 0
+vertex 160 38 32
+vertex 168 38 32
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 160 38 0
+vertex 168 38 32
+vertex 168 38 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 160 30 0
+vertex 160 30 32
+vertex 160 38 32
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 160 30 0
+vertex 160 38 32
+vertex 160 38 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 168 30 0
+vertex 168 38 0
+vertex 168 38 32
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 168 30 0
+vertex 168 38 32
+vertex 168 30 32
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 160 20 28
+vertex 168 20 28
+vertex 168 28 28
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 160 20 28
+vertex 168 28 28
+vertex 160 28 28
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 160 20 0
+vertex 168 20 0
+vertex 168 20 28
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 160 20 0
+vertex 168 20 28
+vertex 160 20 28
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 160 28 0
+vertex 160 28 28
+vertex 168 28 28
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 160 28 0
+vertex 168 28 28
+vertex 168 28 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 160 20 0
+vertex 160 20 28
+vertex 160 28 28
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 160 20 0
+vertex 160 28 28
+vertex 160 28 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 168 20 0
+vertex 168 28 0
+vertex 168 28 28
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 168 20 0
+vertex 168 28 28
+vertex 168 20 28
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 160 10 51
+vertex 168 10 51
+vertex 168 18 51
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 160 10 51
+vertex 168 18 51
+vertex 160 18 51
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 160 10 0
+vertex 168 10 0
+vertex 168 10 51
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 160 10 0
+vertex 168 10 51
+vertex 160 10 51
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 160 18 0
+vertex 160 18 51
+vertex 168 18 51
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 160 18 0
+vertex 168 18 51
+vertex 168 18 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 160 10 0
+vertex 160 10 51
+vertex 160 18 51
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 160 10 0
+vertex 160 18 51
+vertex 160 18 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 168 10 0
+vertex 168 18 0
+vertex 168 18 51
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 168 10 0
+vertex 168 18 51
+vertex 168 10 51
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 160 0 58
+vertex 168 0 58
+vertex 168 8 58
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 160 0 58
+vertex 168 8 58
+vertex 160 8 58
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 160 0 0
+vertex 168 0 0
+vertex 168 0 58
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 160 0 0
+vertex 168 0 58
+vertex 160 0 58
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 160 8 0
+vertex 160 8 58
+vertex 168 8 58
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 160 8 0
+vertex 168 8 58
+vertex 168 8 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 160 0 0
+vertex 160 0 58
+vertex 160 8 58
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 160 0 0
+vertex 160 8 58
+vertex 160 8 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 168 0 0
+vertex 168 8 0
+vertex 168 8 58
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 168 0 0
+vertex 168 8 58
+vertex 168 0 58
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 170 60 63
+vertex 178 60 63
+vertex 178 68 63
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 170 60 63
+vertex 178 68 63
+vertex 170 68 63
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 170 60 0
+vertex 178 60 0
+vertex 178 60 63
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 170 60 0
+vertex 178 60 63
+vertex 170 60 63
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 170 68 0
+vertex 170 68 63
+vertex 178 68 63
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 170 68 0
+vertex 178 68 63
+vertex 178 68 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 170 60 0
+vertex 170 60 63
+vertex 170 68 63
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 170 60 0
+vertex 170 68 63
+vertex 170 68 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 178 60 0
+vertex 178 68 0
+vertex 178 68 63
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 178 60 0
+vertex 178 68 63
+vertex 178 60 63
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 170 50 27
+vertex 178 50 27
+vertex 178 58 27
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 170 50 27
+vertex 178 58 27
+vertex 170 58 27
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 170 50 0
+vertex 178 50 0
+vertex 178 50 27
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 170 50 0
+vertex 178 50 27
+vertex 170 50 27
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 170 58 0
+vertex 170 58 27
+vertex 178 58 27
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 170 58 0
+vertex 178 58 27
+vertex 178 58 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 170 50 0
+vertex 170 50 27
+vertex 170 58 27
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 170 50 0
+vertex 170 58 27
+vertex 170 58 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 178 50 0
+vertex 178 58 0
+vertex 178 58 27
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 178 50 0
+vertex 178 58 27
+vertex 178 50 27
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 170 40 20
+vertex 178 40 20
+vertex 178 48 20
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 170 40 20
+vertex 178 48 20
+vertex 170 48 20
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 170 40 0
+vertex 178 40 0
+vertex 178 40 20
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 170 40 0
+vertex 178 40 20
+vertex 170 40 20
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 170 48 0
+vertex 170 48 20
+vertex 178 48 20
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 170 48 0
+vertex 178 48 20
+vertex 178 48 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 170 40 0
+vertex 170 40 20
+vertex 170 48 20
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 170 40 0
+vertex 170 48 20
+vertex 170 48 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 178 40 0
+vertex 178 48 0
+vertex 178 48 20
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 178 40 0
+vertex 178 48 20
+vertex 178 40 20
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 170 30 21
+vertex 178 30 21
+vertex 178 38 21
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 170 30 21
+vertex 178 38 21
+vertex 170 38 21
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 170 30 0
+vertex 178 30 0
+vertex 178 30 21
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 170 30 0
+vertex 178 30 21
+vertex 170 30 21
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 170 38 0
+vertex 170 38 21
+vertex 178 38 21
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 170 38 0
+vertex 178 38 21
+vertex 178 38 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 170 30 0
+vertex 170 30 21
+vertex 170 38 21
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 170 30 0
+vertex 170 38 21
+vertex 170 38 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 178 30 0
+vertex 178 38 0
+vertex 178 38 21
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 178 30 0
+vertex 178 38 21
+vertex 178 30 21
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 170 20 32
+vertex 178 20 32
+vertex 178 28 32
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 170 20 32
+vertex 178 28 32
+vertex 170 28 32
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 170 20 0
+vertex 178 20 0
+vertex 178 20 32
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 170 20 0
+vertex 178 20 32
+vertex 170 20 32
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 170 28 0
+vertex 170 28 32
+vertex 178 28 32
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 170 28 0
+vertex 178 28 32
+vertex 178 28 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 170 20 0
+vertex 170 20 32
+vertex 170 28 32
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 170 20 0
+vertex 170 28 32
+vertex 170 28 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 178 20 0
+vertex 178 28 0
+vertex 178 28 32
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 178 20 0
+vertex 178 28 32
+vertex 178 20 32
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 170 10 33
+vertex 178 10 33
+vertex 178 18 33
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 170 10 33
+vertex 178 18 33
+vertex 170 18 33
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 170 10 0
+vertex 178 10 0
+vertex 178 10 33
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 170 10 0
+vertex 178 10 33
+vertex 170 10 33
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 170 18 0
+vertex 170 18 33
+vertex 178 18 33
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 170 18 0
+vertex 178 18 33
+vertex 178 18 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 170 10 0
+vertex 170 10 33
+vertex 170 18 33
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 170 10 0
+vertex 170 18 33
+vertex 170 18 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 178 10 0
+vertex 178 18 0
+vertex 178 18 33
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 178 10 0
+vertex 178 18 33
+vertex 178 10 33
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 170 0 40
+vertex 178 0 40
+vertex 178 8 40
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 170 0 40
+vertex 178 8 40
+vertex 170 8 40
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 170 0 0
+vertex 178 0 0
+vertex 178 0 40
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 170 0 0
+vertex 178 0 40
+vertex 170 0 40
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 170 8 0
+vertex 170 8 40
+vertex 178 8 40
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 170 8 0
+vertex 178 8 40
+vertex 178 8 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 170 0 0
+vertex 170 0 40
+vertex 170 8 40
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 170 0 0
+vertex 170 8 40
+vertex 170 8 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 178 0 0
+vertex 178 8 0
+vertex 178 8 40
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 178 0 0
+vertex 178 8 40
+vertex 178 0 40
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 180 60 36
+vertex 188 60 36
+vertex 188 68 36
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 180 60 36
+vertex 188 68 36
+vertex 180 68 36
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 180 60 0
+vertex 188 60 0
+vertex 188 60 36
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 180 60 0
+vertex 188 60 36
+vertex 180 60 36
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 180 68 0
+vertex 180 68 36
+vertex 188 68 36
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 180 68 0
+vertex 188 68 36
+vertex 188 68 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 180 60 0
+vertex 180 60 36
+vertex 180 68 36
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 180 60 0
+vertex 180 68 36
+vertex 180 68 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 188 60 0
+vertex 188 68 0
+vertex 188 68 36
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 188 60 0
+vertex 188 68 36
+vertex 188 60 36
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 180 50 21
+vertex 188 50 21
+vertex 188 58 21
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 180 50 21
+vertex 188 58 21
+vertex 180 58 21
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 180 50 0
+vertex 188 50 0
+vertex 188 50 21
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 180 50 0
+vertex 188 50 21
+vertex 180 50 21
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 180 58 0
+vertex 180 58 21
+vertex 188 58 21
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 180 58 0
+vertex 188 58 21
+vertex 188 58 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 180 50 0
+vertex 180 50 21
+vertex 180 58 21
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 180 50 0
+vertex 180 58 21
+vertex 180 58 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 188 50 0
+vertex 188 58 0
+vertex 188 58 21
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 188 50 0
+vertex 188 58 21
+vertex 188 50 21
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 180 40 36
+vertex 188 40 36
+vertex 188 48 36
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 180 40 36
+vertex 188 48 36
+vertex 180 48 36
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 180 40 0
+vertex 188 40 0
+vertex 188 40 36
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 180 40 0
+vertex 188 40 36
+vertex 180 40 36
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 180 48 0
+vertex 180 48 36
+vertex 188 48 36
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 180 48 0
+vertex 188 48 36
+vertex 188 48 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 180 40 0
+vertex 180 40 36
+vertex 180 48 36
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 180 40 0
+vertex 180 48 36
+vertex 180 48 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 188 40 0
+vertex 188 48 0
+vertex 188 48 36
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 188 40 0
+vertex 188 48 36
+vertex 188 40 36
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 180 30 33
+vertex 188 30 33
+vertex 188 38 33
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 180 30 33
+vertex 188 38 33
+vertex 180 38 33
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 180 30 0
+vertex 188 30 0
+vertex 188 30 33
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 180 30 0
+vertex 188 30 33
+vertex 180 30 33
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 180 38 0
+vertex 180 38 33
+vertex 188 38 33
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 180 38 0
+vertex 188 38 33
+vertex 188 38 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 180 30 0
+vertex 180 30 33
+vertex 180 38 33
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 180 30 0
+vertex 180 38 33
+vertex 180 38 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 188 30 0
+vertex 188 38 0
+vertex 188 38 33
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 188 30 0
+vertex 188 38 33
+vertex 188 30 33
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 180 20 31
+vertex 188 20 31
+vertex 188 28 31
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 180 20 31
+vertex 188 28 31
+vertex 180 28 31
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 180 20 0
+vertex 188 20 0
+vertex 188 20 31
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 180 20 0
+vertex 188 20 31
+vertex 180 20 31
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 180 28 0
+vertex 180 28 31
+vertex 188 28 31
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 180 28 0
+vertex 188 28 31
+vertex 188 28 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 180 20 0
+vertex 180 20 31
+vertex 180 28 31
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 180 20 0
+vertex 180 28 31
+vertex 180 28 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 188 20 0
+vertex 188 28 0
+vertex 188 28 31
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 188 20 0
+vertex 188 28 31
+vertex 188 20 31
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 180 10 29
+vertex 188 10 29
+vertex 188 18 29
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 180 10 29
+vertex 188 18 29
+vertex 180 18 29
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 180 10 0
+vertex 188 10 0
+vertex 188 10 29
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 180 10 0
+vertex 188 10 29
+vertex 180 10 29
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 180 18 0
+vertex 180 18 29
+vertex 188 18 29
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 180 18 0
+vertex 188 18 29
+vertex 188 18 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 180 10 0
+vertex 180 10 29
+vertex 180 18 29
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 180 10 0
+vertex 180 18 29
+vertex 180 18 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 188 10 0
+vertex 188 18 0
+vertex 188 18 29
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 188 10 0
+vertex 188 18 29
+vertex 188 10 29
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 180 0 79
+vertex 188 0 79
+vertex 188 8 79
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 180 0 79
+vertex 188 8 79
+vertex 180 8 79
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 180 0 0
+vertex 188 0 0
+vertex 188 0 79
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 180 0 0
+vertex 188 0 79
+vertex 180 0 79
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 180 8 0
+vertex 180 8 79
+vertex 188 8 79
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 180 8 0
+vertex 188 8 79
+vertex 188 8 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 180 0 0
+vertex 180 0 79
+vertex 180 8 79
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 180 0 0
+vertex 180 8 79
+vertex 180 8 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 188 0 0
+vertex 188 8 0
+vertex 188 8 79
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 188 0 0
+vertex 188 8 79
+vertex 188 0 79
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 190 60 43
+vertex 198 60 43
+vertex 198 68 43
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 190 60 43
+vertex 198 68 43
+vertex 190 68 43
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 190 60 0
+vertex 198 60 0
+vertex 198 60 43
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 190 60 0
+vertex 198 60 43
+vertex 190 60 43
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 190 68 0
+vertex 190 68 43
+vertex 198 68 43
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 190 68 0
+vertex 198 68 43
+vertex 198 68 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 190 60 0
+vertex 190 60 43
+vertex 190 68 43
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 190 60 0
+vertex 190 68 43
+vertex 190 68 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 198 60 0
+vertex 198 68 0
+vertex 198 68 43
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 198 60 0
+vertex 198 68 43
+vertex 198 60 43
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 190 50 37
+vertex 198 50 37
+vertex 198 58 37
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 190 50 37
+vertex 198 58 37
+vertex 190 58 37
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 190 50 0
+vertex 198 50 0
+vertex 198 50 37
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 190 50 0
+vertex 198 50 37
+vertex 190 50 37
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 190 58 0
+vertex 190 58 37
+vertex 198 58 37
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 190 58 0
+vertex 198 58 37
+vertex 198 58 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 190 50 0
+vertex 190 50 37
+vertex 190 58 37
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 190 50 0
+vertex 190 58 37
+vertex 190 58 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 198 50 0
+vertex 198 58 0
+vertex 198 58 37
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 198 50 0
+vertex 198 58 37
+vertex 198 50 37
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 190 40 29
+vertex 198 40 29
+vertex 198 48 29
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 190 40 29
+vertex 198 48 29
+vertex 190 48 29
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 190 40 0
+vertex 198 40 0
+vertex 198 40 29
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 190 40 0
+vertex 198 40 29
+vertex 190 40 29
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 190 48 0
+vertex 190 48 29
+vertex 198 48 29
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 190 48 0
+vertex 198 48 29
+vertex 198 48 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 190 40 0
+vertex 190 40 29
+vertex 190 48 29
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 190 40 0
+vertex 190 48 29
+vertex 190 48 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 198 40 0
+vertex 198 48 0
+vertex 198 48 29
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 198 40 0
+vertex 198 48 29
+vertex 198 40 29
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 190 30 43
+vertex 198 30 43
+vertex 198 38 43
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 190 30 43
+vertex 198 38 43
+vertex 190 38 43
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 190 30 0
+vertex 198 30 0
+vertex 198 30 43
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 190 30 0
+vertex 198 30 43
+vertex 190 30 43
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 190 38 0
+vertex 190 38 43
+vertex 198 38 43
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 190 38 0
+vertex 198 38 43
+vertex 198 38 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 190 30 0
+vertex 190 30 43
+vertex 190 38 43
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 190 30 0
+vertex 190 38 43
+vertex 190 38 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 198 30 0
+vertex 198 38 0
+vertex 198 38 43
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 198 30 0
+vertex 198 38 43
+vertex 198 30 43
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 190 20 31
+vertex 198 20 31
+vertex 198 28 31
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 190 20 31
+vertex 198 28 31
+vertex 190 28 31
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 190 20 0
+vertex 198 20 0
+vertex 198 20 31
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 190 20 0
+vertex 198 20 31
+vertex 190 20 31
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 190 28 0
+vertex 190 28 31
+vertex 198 28 31
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 190 28 0
+vertex 198 28 31
+vertex 198 28 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 190 20 0
+vertex 190 20 31
+vertex 190 28 31
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 190 20 0
+vertex 190 28 31
+vertex 190 28 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 198 20 0
+vertex 198 28 0
+vertex 198 28 31
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 198 20 0
+vertex 198 28 31
+vertex 198 20 31
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 190 10 48
+vertex 198 10 48
+vertex 198 18 48
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 190 10 48
+vertex 198 18 48
+vertex 190 18 48
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 190 10 0
+vertex 198 10 0
+vertex 198 10 48
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 190 10 0
+vertex 198 10 48
+vertex 190 10 48
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 190 18 0
+vertex 190 18 48
+vertex 198 18 48
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 190 18 0
+vertex 198 18 48
+vertex 198 18 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 190 10 0
+vertex 190 10 48
+vertex 190 18 48
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 190 10 0
+vertex 190 18 48
+vertex 190 18 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 198 10 0
+vertex 198 18 0
+vertex 198 18 48
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 198 10 0
+vertex 198 18 48
+vertex 198 10 48
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 190 0 23
+vertex 198 0 23
+vertex 198 8 23
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 190 0 23
+vertex 198 8 23
+vertex 190 8 23
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 190 0 0
+vertex 198 0 0
+vertex 198 0 23
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 190 0 0
+vertex 198 0 23
+vertex 190 0 23
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 190 8 0
+vertex 190 8 23
+vertex 198 8 23
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 190 8 0
+vertex 198 8 23
+vertex 198 8 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 190 0 0
+vertex 190 0 23
+vertex 190 8 23
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 190 0 0
+vertex 190 8 23
+vertex 190 8 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 198 0 0
+vertex 198 8 0
+vertex 198 8 23
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 198 0 0
+vertex 198 8 23
+vertex 198 0 23
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 200 60 44
+vertex 208 60 44
+vertex 208 68 44
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 200 60 44
+vertex 208 68 44
+vertex 200 68 44
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 200 60 0
+vertex 208 60 0
+vertex 208 60 44
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 200 60 0
+vertex 208 60 44
+vertex 200 60 44
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 200 68 0
+vertex 200 68 44
+vertex 208 68 44
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 200 68 0
+vertex 208 68 44
+vertex 208 68 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 200 60 0
+vertex 200 60 44
+vertex 200 68 44
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 200 60 0
+vertex 200 68 44
+vertex 200 68 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 208 60 0
+vertex 208 68 0
+vertex 208 68 44
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 208 60 0
+vertex 208 68 44
+vertex 208 60 44
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 200 50 40
+vertex 208 50 40
+vertex 208 58 40
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 200 50 40
+vertex 208 58 40
+vertex 200 58 40
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 200 50 0
+vertex 208 50 0
+vertex 208 50 40
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 200 50 0
+vertex 208 50 40
+vertex 200 50 40
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 200 58 0
+vertex 200 58 40
+vertex 208 58 40
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 200 58 0
+vertex 208 58 40
+vertex 208 58 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 200 50 0
+vertex 200 50 40
+vertex 200 58 40
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 200 50 0
+vertex 200 58 40
+vertex 200 58 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 208 50 0
+vertex 208 58 0
+vertex 208 58 40
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 208 50 0
+vertex 208 58 40
+vertex 208 50 40
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 200 40 28
+vertex 208 40 28
+vertex 208 48 28
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 200 40 28
+vertex 208 48 28
+vertex 200 48 28
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 200 40 0
+vertex 208 40 0
+vertex 208 40 28
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 200 40 0
+vertex 208 40 28
+vertex 200 40 28
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 200 48 0
+vertex 200 48 28
+vertex 208 48 28
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 200 48 0
+vertex 208 48 28
+vertex 208 48 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 200 40 0
+vertex 200 40 28
+vertex 200 48 28
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 200 40 0
+vertex 200 48 28
+vertex 200 48 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 208 40 0
+vertex 208 48 0
+vertex 208 48 28
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 208 40 0
+vertex 208 48 28
+vertex 208 40 28
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 200 30 27
+vertex 208 30 27
+vertex 208 38 27
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 200 30 27
+vertex 208 38 27
+vertex 200 38 27
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 200 30 0
+vertex 208 30 0
+vertex 208 30 27
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 200 30 0
+vertex 208 30 27
+vertex 200 30 27
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 200 38 0
+vertex 200 38 27
+vertex 208 38 27
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 200 38 0
+vertex 208 38 27
+vertex 208 38 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 200 30 0
+vertex 200 30 27
+vertex 200 38 27
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 200 30 0
+vertex 200 38 27
+vertex 200 38 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 208 30 0
+vertex 208 38 0
+vertex 208 38 27
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 208 30 0
+vertex 208 38 27
+vertex 208 30 27
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 200 20 33
+vertex 208 20 33
+vertex 208 28 33
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 200 20 33
+vertex 208 28 33
+vertex 200 28 33
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 200 20 0
+vertex 208 20 0
+vertex 208 20 33
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 200 20 0
+vertex 208 20 33
+vertex 200 20 33
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 200 28 0
+vertex 200 28 33
+vertex 208 28 33
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 200 28 0
+vertex 208 28 33
+vertex 208 28 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 200 20 0
+vertex 200 20 33
+vertex 200 28 33
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 200 20 0
+vertex 200 28 33
+vertex 200 28 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 208 20 0
+vertex 208 28 0
+vertex 208 28 33
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 208 20 0
+vertex 208 28 33
+vertex 208 20 33
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 200 10 33
+vertex 208 10 33
+vertex 208 18 33
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 200 10 33
+vertex 208 18 33
+vertex 200 18 33
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 200 10 0
+vertex 208 10 0
+vertex 208 10 33
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 200 10 0
+vertex 208 10 33
+vertex 200 10 33
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 200 18 0
+vertex 200 18 33
+vertex 208 18 33
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 200 18 0
+vertex 208 18 33
+vertex 208 18 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 200 10 0
+vertex 200 10 33
+vertex 200 18 33
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 200 10 0
+vertex 200 18 33
+vertex 200 18 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 208 10 0
+vertex 208 18 0
+vertex 208 18 33
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 208 10 0
+vertex 208 18 33
+vertex 208 10 33
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 200 0 29
+vertex 208 0 29
+vertex 208 8 29
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 200 0 29
+vertex 208 8 29
+vertex 200 8 29
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 200 0 0
+vertex 208 0 0
+vertex 208 0 29
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 200 0 0
+vertex 208 0 29
+vertex 200 0 29
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 200 8 0
+vertex 200 8 29
+vertex 208 8 29
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 200 8 0
+vertex 208 8 29
+vertex 208 8 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 200 0 0
+vertex 200 0 29
+vertex 200 8 29
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 200 0 0
+vertex 200 8 29
+vertex 200 8 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 208 0 0
+vertex 208 8 0
+vertex 208 8 29
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 208 0 0
+vertex 208 8 29
+vertex 208 0 29
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 210 60 49
+vertex 218 60 49
+vertex 218 68 49
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 210 60 49
+vertex 218 68 49
+vertex 210 68 49
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 210 60 0
+vertex 218 60 0
+vertex 218 60 49
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 210 60 0
+vertex 218 60 49
+vertex 210 60 49
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 210 68 0
+vertex 210 68 49
+vertex 218 68 49
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 210 68 0
+vertex 218 68 49
+vertex 218 68 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 210 60 0
+vertex 210 60 49
+vertex 210 68 49
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 210 60 0
+vertex 210 68 49
+vertex 210 68 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 218 60 0
+vertex 218 68 0
+vertex 218 68 49
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 218 60 0
+vertex 218 68 49
+vertex 218 60 49
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 210 50 53
+vertex 218 50 53
+vertex 218 58 53
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 210 50 53
+vertex 218 58 53
+vertex 210 58 53
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 210 50 0
+vertex 218 50 0
+vertex 218 50 53
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 210 50 0
+vertex 218 50 53
+vertex 210 50 53
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 210 58 0
+vertex 210 58 53
+vertex 218 58 53
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 210 58 0
+vertex 218 58 53
+vertex 218 58 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 210 50 0
+vertex 210 50 53
+vertex 210 58 53
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 210 50 0
+vertex 210 58 53
+vertex 210 58 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 218 50 0
+vertex 218 58 0
+vertex 218 58 53
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 218 50 0
+vertex 218 58 53
+vertex 218 50 53
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 210 40 92
+vertex 218 40 92
+vertex 218 48 92
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 210 40 92
+vertex 218 48 92
+vertex 210 48 92
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 210 40 0
+vertex 218 40 0
+vertex 218 40 92
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 210 40 0
+vertex 218 40 92
+vertex 210 40 92
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 210 48 0
+vertex 210 48 92
+vertex 218 48 92
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 210 48 0
+vertex 218 48 92
+vertex 218 48 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 210 40 0
+vertex 210 40 92
+vertex 210 48 92
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 210 40 0
+vertex 210 48 92
+vertex 210 48 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 218 40 0
+vertex 218 48 0
+vertex 218 48 92
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 218 40 0
+vertex 218 48 92
+vertex 218 40 92
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 210 30 42
+vertex 218 30 42
+vertex 218 38 42
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 210 30 42
+vertex 218 38 42
+vertex 210 38 42
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 210 30 0
+vertex 218 30 0
+vertex 218 30 42
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 210 30 0
+vertex 218 30 42
+vertex 210 30 42
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 210 38 0
+vertex 210 38 42
+vertex 218 38 42
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 210 38 0
+vertex 218 38 42
+vertex 218 38 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 210 30 0
+vertex 210 30 42
+vertex 210 38 42
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 210 30 0
+vertex 210 38 42
+vertex 210 38 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 218 30 0
+vertex 218 38 0
+vertex 218 38 42
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 218 30 0
+vertex 218 38 42
+vertex 218 30 42
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 210 20 48
+vertex 218 20 48
+vertex 218 28 48
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 210 20 48
+vertex 218 28 48
+vertex 210 28 48
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 210 20 0
+vertex 218 20 0
+vertex 218 20 48
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 210 20 0
+vertex 218 20 48
+vertex 210 20 48
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 210 28 0
+vertex 210 28 48
+vertex 218 28 48
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 210 28 0
+vertex 218 28 48
+vertex 218 28 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 210 20 0
+vertex 210 20 48
+vertex 210 28 48
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 210 20 0
+vertex 210 28 48
+vertex 210 28 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 218 20 0
+vertex 218 28 0
+vertex 218 28 48
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 218 20 0
+vertex 218 28 48
+vertex 218 20 48
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 210 10 62
+vertex 218 10 62
+vertex 218 18 62
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 210 10 62
+vertex 218 18 62
+vertex 210 18 62
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 210 10 0
+vertex 218 10 0
+vertex 218 10 62
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 210 10 0
+vertex 218 10 62
+vertex 210 10 62
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 210 18 0
+vertex 210 18 62
+vertex 218 18 62
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 210 18 0
+vertex 218 18 62
+vertex 218 18 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 210 10 0
+vertex 210 10 62
+vertex 210 18 62
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 210 10 0
+vertex 210 18 62
+vertex 210 18 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 218 10 0
+vertex 218 18 0
+vertex 218 18 62
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 218 10 0
+vertex 218 18 62
+vertex 218 10 62
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 210 0 37
+vertex 218 0 37
+vertex 218 8 37
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 210 0 37
+vertex 218 8 37
+vertex 210 8 37
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 210 0 0
+vertex 218 0 0
+vertex 218 0 37
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 210 0 0
+vertex 218 0 37
+vertex 210 0 37
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 210 8 0
+vertex 210 8 37
+vertex 218 8 37
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 210 8 0
+vertex 218 8 37
+vertex 218 8 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 210 0 0
+vertex 210 0 37
+vertex 210 8 37
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 210 0 0
+vertex 210 8 37
+vertex 210 8 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 218 0 0
+vertex 218 8 0
+vertex 218 8 37
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 218 0 0
+vertex 218 8 37
+vertex 218 0 37
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 220 60 52
+vertex 228 60 52
+vertex 228 68 52
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 220 60 52
+vertex 228 68 52
+vertex 220 68 52
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 220 60 0
+vertex 228 60 0
+vertex 228 60 52
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 220 60 0
+vertex 228 60 52
+vertex 220 60 52
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 220 68 0
+vertex 220 68 52
+vertex 228 68 52
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 220 68 0
+vertex 228 68 52
+vertex 228 68 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 220 60 0
+vertex 220 60 52
+vertex 220 68 52
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 220 60 0
+vertex 220 68 52
+vertex 220 68 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 228 60 0
+vertex 228 68 0
+vertex 228 68 52
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 228 60 0
+vertex 228 68 52
+vertex 228 60 52
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 220 50 51
+vertex 228 50 51
+vertex 228 58 51
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 220 50 51
+vertex 228 58 51
+vertex 220 58 51
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 220 50 0
+vertex 228 50 0
+vertex 228 50 51
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 220 50 0
+vertex 228 50 51
+vertex 220 50 51
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 220 58 0
+vertex 220 58 51
+vertex 228 58 51
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 220 58 0
+vertex 228 58 51
+vertex 228 58 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 220 50 0
+vertex 220 50 51
+vertex 220 58 51
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 220 50 0
+vertex 220 58 51
+vertex 220 58 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 228 50 0
+vertex 228 58 0
+vertex 228 58 51
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 228 50 0
+vertex 228 58 51
+vertex 228 50 51
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 220 40 47
+vertex 228 40 47
+vertex 228 48 47
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 220 40 47
+vertex 228 48 47
+vertex 220 48 47
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 220 40 0
+vertex 228 40 0
+vertex 228 40 47
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 220 40 0
+vertex 228 40 47
+vertex 220 40 47
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 220 48 0
+vertex 220 48 47
+vertex 228 48 47
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 220 48 0
+vertex 228 48 47
+vertex 228 48 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 220 40 0
+vertex 220 40 47
+vertex 220 48 47
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 220 40 0
+vertex 220 48 47
+vertex 220 48 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 228 40 0
+vertex 228 48 0
+vertex 228 48 47
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 228 40 0
+vertex 228 48 47
+vertex 228 40 47
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 220 30 38
+vertex 228 30 38
+vertex 228 38 38
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 220 30 38
+vertex 228 38 38
+vertex 220 38 38
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 220 30 0
+vertex 228 30 0
+vertex 228 30 38
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 220 30 0
+vertex 228 30 38
+vertex 220 30 38
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 220 38 0
+vertex 220 38 38
+vertex 228 38 38
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 220 38 0
+vertex 228 38 38
+vertex 228 38 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 220 30 0
+vertex 220 30 38
+vertex 220 38 38
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 220 30 0
+vertex 220 38 38
+vertex 220 38 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 228 30 0
+vertex 228 38 0
+vertex 228 38 38
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 228 30 0
+vertex 228 38 38
+vertex 228 30 38
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 220 20 37
+vertex 228 20 37
+vertex 228 28 37
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 220 20 37
+vertex 228 28 37
+vertex 220 28 37
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 220 20 0
+vertex 228 20 0
+vertex 228 20 37
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 220 20 0
+vertex 228 20 37
+vertex 220 20 37
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 220 28 0
+vertex 220 28 37
+vertex 228 28 37
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 220 28 0
+vertex 228 28 37
+vertex 228 28 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 220 20 0
+vertex 220 20 37
+vertex 220 28 37
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 220 20 0
+vertex 220 28 37
+vertex 220 28 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 228 20 0
+vertex 228 28 0
+vertex 228 28 37
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 228 20 0
+vertex 228 28 37
+vertex 228 20 37
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 220 10 30
+vertex 228 10 30
+vertex 228 18 30
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 220 10 30
+vertex 228 18 30
+vertex 220 18 30
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 220 10 0
+vertex 228 10 0
+vertex 228 10 30
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 220 10 0
+vertex 228 10 30
+vertex 220 10 30
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 220 18 0
+vertex 220 18 30
+vertex 228 18 30
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 220 18 0
+vertex 228 18 30
+vertex 228 18 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 220 10 0
+vertex 220 10 30
+vertex 220 18 30
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 220 10 0
+vertex 220 18 30
+vertex 220 18 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 228 10 0
+vertex 228 18 0
+vertex 228 18 30
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 228 10 0
+vertex 228 18 30
+vertex 228 10 30
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 220 0 43
+vertex 228 0 43
+vertex 228 8 43
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 220 0 43
+vertex 228 8 43
+vertex 220 8 43
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 220 0 0
+vertex 228 0 0
+vertex 228 0 43
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 220 0 0
+vertex 228 0 43
+vertex 220 0 43
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 220 8 0
+vertex 220 8 43
+vertex 228 8 43
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 220 8 0
+vertex 228 8 43
+vertex 228 8 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 220 0 0
+vertex 220 0 43
+vertex 220 8 43
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 220 0 0
+vertex 220 8 43
+vertex 220 8 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 228 0 0
+vertex 228 8 0
+vertex 228 8 43
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 228 0 0
+vertex 228 8 43
+vertex 228 0 43
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 230 60 40
+vertex 238 60 40
+vertex 238 68 40
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 230 60 40
+vertex 238 68 40
+vertex 230 68 40
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 230 60 0
+vertex 238 60 0
+vertex 238 60 40
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 230 60 0
+vertex 238 60 40
+vertex 230 60 40
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 230 68 0
+vertex 230 68 40
+vertex 238 68 40
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 230 68 0
+vertex 238 68 40
+vertex 238 68 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 230 60 0
+vertex 230 60 40
+vertex 230 68 40
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 230 60 0
+vertex 230 68 40
+vertex 230 68 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 238 60 0
+vertex 238 68 0
+vertex 238 68 40
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 238 60 0
+vertex 238 68 40
+vertex 238 60 40
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 230 50 28
+vertex 238 50 28
+vertex 238 58 28
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 230 50 28
+vertex 238 58 28
+vertex 230 58 28
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 230 50 0
+vertex 238 50 0
+vertex 238 50 28
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 230 50 0
+vertex 238 50 28
+vertex 230 50 28
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 230 58 0
+vertex 230 58 28
+vertex 238 58 28
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 230 58 0
+vertex 238 58 28
+vertex 238 58 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 230 50 0
+vertex 230 50 28
+vertex 230 58 28
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 230 50 0
+vertex 230 58 28
+vertex 230 58 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 238 50 0
+vertex 238 58 0
+vertex 238 58 28
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 238 50 0
+vertex 238 58 28
+vertex 238 50 28
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 230 40 22
+vertex 238 40 22
+vertex 238 48 22
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 230 40 22
+vertex 238 48 22
+vertex 230 48 22
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 230 40 0
+vertex 238 40 0
+vertex 238 40 22
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 230 40 0
+vertex 238 40 22
+vertex 230 40 22
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 230 48 0
+vertex 230 48 22
+vertex 238 48 22
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 230 48 0
+vertex 238 48 22
+vertex 238 48 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 230 40 0
+vertex 230 40 22
+vertex 230 48 22
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 230 40 0
+vertex 230 48 22
+vertex 230 48 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 238 40 0
+vertex 238 48 0
+vertex 238 48 22
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 238 40 0
+vertex 238 48 22
+vertex 238 40 22
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 230 30 23
+vertex 238 30 23
+vertex 238 38 23
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 230 30 23
+vertex 238 38 23
+vertex 230 38 23
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 230 30 0
+vertex 238 30 0
+vertex 238 30 23
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 230 30 0
+vertex 238 30 23
+vertex 230 30 23
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 230 38 0
+vertex 230 38 23
+vertex 238 38 23
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 230 38 0
+vertex 238 38 23
+vertex 238 38 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 230 30 0
+vertex 230 30 23
+vertex 230 38 23
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 230 30 0
+vertex 230 38 23
+vertex 230 38 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 238 30 0
+vertex 238 38 0
+vertex 238 38 23
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 238 30 0
+vertex 238 38 23
+vertex 238 30 23
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 230 20 30
+vertex 238 20 30
+vertex 238 28 30
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 230 20 30
+vertex 238 28 30
+vertex 230 28 30
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 230 20 0
+vertex 238 20 0
+vertex 238 20 30
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 230 20 0
+vertex 238 20 30
+vertex 230 20 30
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 230 28 0
+vertex 230 28 30
+vertex 238 28 30
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 230 28 0
+vertex 238 28 30
+vertex 238 28 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 230 20 0
+vertex 230 20 30
+vertex 230 28 30
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 230 20 0
+vertex 230 28 30
+vertex 230 28 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 238 20 0
+vertex 238 28 0
+vertex 238 28 30
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 238 20 0
+vertex 238 28 30
+vertex 238 20 30
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 230 10 19
+vertex 238 10 19
+vertex 238 18 19
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 230 10 19
+vertex 238 18 19
+vertex 230 18 19
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 230 10 0
+vertex 238 10 0
+vertex 238 10 19
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 230 10 0
+vertex 238 10 19
+vertex 230 10 19
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 230 18 0
+vertex 230 18 19
+vertex 238 18 19
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 230 18 0
+vertex 238 18 19
+vertex 238 18 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 230 10 0
+vertex 230 10 19
+vertex 230 18 19
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 230 10 0
+vertex 230 18 19
+vertex 230 18 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 238 10 0
+vertex 238 18 0
+vertex 238 18 19
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 238 10 0
+vertex 238 18 19
+vertex 238 10 19
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 230 0 32
+vertex 238 0 32
+vertex 238 8 32
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 230 0 32
+vertex 238 8 32
+vertex 230 8 32
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 230 0 0
+vertex 238 0 0
+vertex 238 0 32
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 230 0 0
+vertex 238 0 32
+vertex 230 0 32
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 230 8 0
+vertex 230 8 32
+vertex 238 8 32
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 230 8 0
+vertex 238 8 32
+vertex 238 8 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 230 0 0
+vertex 230 0 32
+vertex 230 8 32
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 230 0 0
+vertex 230 8 32
+vertex 230 8 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 238 0 0
+vertex 238 8 0
+vertex 238 8 32
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 238 0 0
+vertex 238 8 32
+vertex 238 0 32
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 240 60 42
+vertex 248 60 42
+vertex 248 68 42
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 240 60 42
+vertex 248 68 42
+vertex 240 68 42
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 240 60 0
+vertex 248 60 0
+vertex 248 60 42
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 240 60 0
+vertex 248 60 42
+vertex 240 60 42
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 240 68 0
+vertex 240 68 42
+vertex 248 68 42
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 240 68 0
+vertex 248 68 42
+vertex 248 68 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 240 60 0
+vertex 240 60 42
+vertex 240 68 42
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 240 60 0
+vertex 240 68 42
+vertex 240 68 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 248 60 0
+vertex 248 68 0
+vertex 248 68 42
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 248 60 0
+vertex 248 68 42
+vertex 248 60 42
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 240 50 20
+vertex 248 50 20
+vertex 248 58 20
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 240 50 20
+vertex 248 58 20
+vertex 240 58 20
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 240 50 0
+vertex 248 50 0
+vertex 248 50 20
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 240 50 0
+vertex 248 50 20
+vertex 240 50 20
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 240 58 0
+vertex 240 58 20
+vertex 248 58 20
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 240 58 0
+vertex 248 58 20
+vertex 248 58 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 240 50 0
+vertex 240 50 20
+vertex 240 58 20
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 240 50 0
+vertex 240 58 20
+vertex 240 58 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 248 50 0
+vertex 248 58 0
+vertex 248 58 20
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 248 50 0
+vertex 248 58 20
+vertex 248 50 20
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 240 40 27
+vertex 248 40 27
+vertex 248 48 27
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 240 40 27
+vertex 248 48 27
+vertex 240 48 27
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 240 40 0
+vertex 248 40 0
+vertex 248 40 27
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 240 40 0
+vertex 248 40 27
+vertex 240 40 27
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 240 48 0
+vertex 240 48 27
+vertex 248 48 27
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 240 48 0
+vertex 248 48 27
+vertex 248 48 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 240 40 0
+vertex 240 40 27
+vertex 240 48 27
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 240 40 0
+vertex 240 48 27
+vertex 240 48 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 248 40 0
+vertex 248 48 0
+vertex 248 48 27
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 248 40 0
+vertex 248 48 27
+vertex 248 40 27
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 240 30 59
+vertex 248 30 59
+vertex 248 38 59
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 240 30 59
+vertex 248 38 59
+vertex 240 38 59
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 240 30 0
+vertex 248 30 0
+vertex 248 30 59
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 240 30 0
+vertex 248 30 59
+vertex 240 30 59
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 240 38 0
+vertex 240 38 59
+vertex 248 38 59
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 240 38 0
+vertex 248 38 59
+vertex 248 38 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 240 30 0
+vertex 240 30 59
+vertex 240 38 59
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 240 30 0
+vertex 240 38 59
+vertex 240 38 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 248 30 0
+vertex 248 38 0
+vertex 248 38 59
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 248 30 0
+vertex 248 38 59
+vertex 248 30 59
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 240 20 51
+vertex 248 20 51
+vertex 248 28 51
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 240 20 51
+vertex 248 28 51
+vertex 240 28 51
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 240 20 0
+vertex 248 20 0
+vertex 248 20 51
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 240 20 0
+vertex 248 20 51
+vertex 240 20 51
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 240 28 0
+vertex 240 28 51
+vertex 248 28 51
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 240 28 0
+vertex 248 28 51
+vertex 248 28 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 240 20 0
+vertex 240 20 51
+vertex 240 28 51
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 240 20 0
+vertex 240 28 51
+vertex 240 28 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 248 20 0
+vertex 248 28 0
+vertex 248 28 51
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 248 20 0
+vertex 248 28 51
+vertex 248 20 51
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 240 10 39
+vertex 248 10 39
+vertex 248 18 39
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 240 10 39
+vertex 248 18 39
+vertex 240 18 39
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 240 10 0
+vertex 248 10 0
+vertex 248 10 39
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 240 10 0
+vertex 248 10 39
+vertex 240 10 39
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 240 18 0
+vertex 240 18 39
+vertex 248 18 39
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 240 18 0
+vertex 248 18 39
+vertex 248 18 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 240 10 0
+vertex 240 10 39
+vertex 240 18 39
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 240 10 0
+vertex 240 18 39
+vertex 240 18 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 248 10 0
+vertex 248 18 0
+vertex 248 18 39
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 248 10 0
+vertex 248 18 39
+vertex 248 10 39
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 240 0 43
+vertex 248 0 43
+vertex 248 8 43
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 240 0 43
+vertex 248 8 43
+vertex 240 8 43
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 240 0 0
+vertex 248 0 0
+vertex 248 0 43
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 240 0 0
+vertex 248 0 43
+vertex 240 0 43
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 240 8 0
+vertex 240 8 43
+vertex 248 8 43
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 240 8 0
+vertex 248 8 43
+vertex 248 8 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 240 0 0
+vertex 240 0 43
+vertex 240 8 43
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 240 0 0
+vertex 240 8 43
+vertex 240 8 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 248 0 0
+vertex 248 8 0
+vertex 248 8 43
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 248 0 0
+vertex 248 8 43
+vertex 248 0 43
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 250 60 44
+vertex 258 60 44
+vertex 258 68 44
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 250 60 44
+vertex 258 68 44
+vertex 250 68 44
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 250 60 0
+vertex 258 60 0
+vertex 258 60 44
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 250 60 0
+vertex 258 60 44
+vertex 250 60 44
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 250 68 0
+vertex 250 68 44
+vertex 258 68 44
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 250 68 0
+vertex 258 68 44
+vertex 258 68 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 250 60 0
+vertex 250 60 44
+vertex 250 68 44
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 250 60 0
+vertex 250 68 44
+vertex 250 68 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 258 60 0
+vertex 258 68 0
+vertex 258 68 44
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 258 60 0
+vertex 258 68 44
+vertex 258 60 44
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 250 50 52
+vertex 258 50 52
+vertex 258 58 52
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 250 50 52
+vertex 258 58 52
+vertex 250 58 52
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 250 50 0
+vertex 258 50 0
+vertex 258 50 52
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 250 50 0
+vertex 258 50 52
+vertex 250 50 52
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 250 58 0
+vertex 250 58 52
+vertex 258 58 52
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 250 58 0
+vertex 258 58 52
+vertex 258 58 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 250 50 0
+vertex 250 50 52
+vertex 250 58 52
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 250 50 0
+vertex 250 58 52
+vertex 250 58 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 258 50 0
+vertex 258 58 0
+vertex 258 58 52
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 258 50 0
+vertex 258 58 52
+vertex 258 50 52
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 250 40 36
+vertex 258 40 36
+vertex 258 48 36
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 250 40 36
+vertex 258 48 36
+vertex 250 48 36
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 250 40 0
+vertex 258 40 0
+vertex 258 40 36
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 250 40 0
+vertex 258 40 36
+vertex 250 40 36
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 250 48 0
+vertex 250 48 36
+vertex 258 48 36
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 250 48 0
+vertex 258 48 36
+vertex 258 48 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 250 40 0
+vertex 250 40 36
+vertex 250 48 36
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 250 40 0
+vertex 250 48 36
+vertex 250 48 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 258 40 0
+vertex 258 48 0
+vertex 258 48 36
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 258 40 0
+vertex 258 48 36
+vertex 258 40 36
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 250 30 31
+vertex 258 30 31
+vertex 258 38 31
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 250 30 31
+vertex 258 38 31
+vertex 250 38 31
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 250 30 0
+vertex 258 30 0
+vertex 258 30 31
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 250 30 0
+vertex 258 30 31
+vertex 250 30 31
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 250 38 0
+vertex 250 38 31
+vertex 258 38 31
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 250 38 0
+vertex 258 38 31
+vertex 258 38 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 250 30 0
+vertex 250 30 31
+vertex 250 38 31
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 250 30 0
+vertex 250 38 31
+vertex 250 38 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 258 30 0
+vertex 258 38 0
+vertex 258 38 31
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 258 30 0
+vertex 258 38 31
+vertex 258 30 31
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 250 20 29
+vertex 258 20 29
+vertex 258 28 29
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 250 20 29
+vertex 258 28 29
+vertex 250 28 29
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 250 20 0
+vertex 258 20 0
+vertex 258 20 29
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 250 20 0
+vertex 258 20 29
+vertex 250 20 29
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 250 28 0
+vertex 250 28 29
+vertex 258 28 29
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 250 28 0
+vertex 258 28 29
+vertex 258 28 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 250 20 0
+vertex 250 20 29
+vertex 250 28 29
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 250 20 0
+vertex 250 28 29
+vertex 250 28 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 258 20 0
+vertex 258 28 0
+vertex 258 28 29
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 258 20 0
+vertex 258 28 29
+vertex 258 20 29
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 250 10 28
+vertex 258 10 28
+vertex 258 18 28
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 250 10 28
+vertex 258 18 28
+vertex 250 18 28
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 250 10 0
+vertex 258 10 0
+vertex 258 10 28
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 250 10 0
+vertex 258 10 28
+vertex 250 10 28
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 250 18 0
+vertex 250 18 28
+vertex 258 18 28
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 250 18 0
+vertex 258 18 28
+vertex 258 18 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 250 10 0
+vertex 250 10 28
+vertex 250 18 28
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 250 10 0
+vertex 250 18 28
+vertex 250 18 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 258 10 0
+vertex 258 18 0
+vertex 258 18 28
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 258 10 0
+vertex 258 18 28
+vertex 258 10 28
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 250 0 23
+vertex 258 0 23
+vertex 258 8 23
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 250 0 23
+vertex 258 8 23
+vertex 250 8 23
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 250 0 0
+vertex 258 0 0
+vertex 258 0 23
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 250 0 0
+vertex 258 0 23
+vertex 250 0 23
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 250 8 0
+vertex 250 8 23
+vertex 258 8 23
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 250 8 0
+vertex 258 8 23
+vertex 258 8 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 250 0 0
+vertex 250 0 23
+vertex 250 8 23
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 250 0 0
+vertex 250 8 23
+vertex 250 8 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 258 0 0
+vertex 258 8 0
+vertex 258 8 23
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 258 0 0
+vertex 258 8 23
+vertex 258 0 23
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 260 60 47
+vertex 268 60 47
+vertex 268 68 47
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 260 60 47
+vertex 268 68 47
+vertex 260 68 47
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 260 60 0
+vertex 268 60 0
+vertex 268 60 47
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 260 60 0
+vertex 268 60 47
+vertex 260 60 47
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 260 68 0
+vertex 260 68 47
+vertex 268 68 47
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 260 68 0
+vertex 268 68 47
+vertex 268 68 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 260 60 0
+vertex 260 60 47
+vertex 260 68 47
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 260 60 0
+vertex 260 68 47
+vertex 260 68 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 268 60 0
+vertex 268 68 0
+vertex 268 68 47
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 268 60 0
+vertex 268 68 47
+vertex 268 60 47
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 260 50 21
+vertex 268 50 21
+vertex 268 58 21
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 260 50 21
+vertex 268 58 21
+vertex 260 58 21
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 260 50 0
+vertex 268 50 0
+vertex 268 50 21
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 260 50 0
+vertex 268 50 21
+vertex 260 50 21
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 260 58 0
+vertex 260 58 21
+vertex 268 58 21
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 260 58 0
+vertex 268 58 21
+vertex 268 58 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 260 50 0
+vertex 260 50 21
+vertex 260 58 21
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 260 50 0
+vertex 260 58 21
+vertex 260 58 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 268 50 0
+vertex 268 58 0
+vertex 268 58 21
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 268 50 0
+vertex 268 58 21
+vertex 268 50 21
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 260 40 49
+vertex 268 40 49
+vertex 268 48 49
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 260 40 49
+vertex 268 48 49
+vertex 260 48 49
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 260 40 0
+vertex 268 40 0
+vertex 268 40 49
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 260 40 0
+vertex 268 40 49
+vertex 260 40 49
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 260 48 0
+vertex 260 48 49
+vertex 268 48 49
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 260 48 0
+vertex 268 48 49
+vertex 268 48 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 260 40 0
+vertex 260 40 49
+vertex 260 48 49
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 260 40 0
+vertex 260 48 49
+vertex 260 48 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 268 40 0
+vertex 268 48 0
+vertex 268 48 49
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 268 40 0
+vertex 268 48 49
+vertex 268 40 49
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 260 30 33
+vertex 268 30 33
+vertex 268 38 33
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 260 30 33
+vertex 268 38 33
+vertex 260 38 33
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 260 30 0
+vertex 268 30 0
+vertex 268 30 33
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 260 30 0
+vertex 268 30 33
+vertex 260 30 33
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 260 38 0
+vertex 260 38 33
+vertex 268 38 33
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 260 38 0
+vertex 268 38 33
+vertex 268 38 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 260 30 0
+vertex 260 30 33
+vertex 260 38 33
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 260 30 0
+vertex 260 38 33
+vertex 260 38 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 268 30 0
+vertex 268 38 0
+vertex 268 38 33
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 268 30 0
+vertex 268 38 33
+vertex 268 30 33
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 260 20 44
+vertex 268 20 44
+vertex 268 28 44
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 260 20 44
+vertex 268 28 44
+vertex 260 28 44
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 260 20 0
+vertex 268 20 0
+vertex 268 20 44
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 260 20 0
+vertex 268 20 44
+vertex 260 20 44
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 260 28 0
+vertex 260 28 44
+vertex 268 28 44
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 260 28 0
+vertex 268 28 44
+vertex 268 28 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 260 20 0
+vertex 260 20 44
+vertex 260 28 44
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 260 20 0
+vertex 260 28 44
+vertex 260 28 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 268 20 0
+vertex 268 28 0
+vertex 268 28 44
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 268 20 0
+vertex 268 28 44
+vertex 268 20 44
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 260 10 29
+vertex 268 10 29
+vertex 268 18 29
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 260 10 29
+vertex 268 18 29
+vertex 260 18 29
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 260 10 0
+vertex 268 10 0
+vertex 268 10 29
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 260 10 0
+vertex 268 10 29
+vertex 260 10 29
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 260 18 0
+vertex 260 18 29
+vertex 268 18 29
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 260 18 0
+vertex 268 18 29
+vertex 268 18 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 260 10 0
+vertex 260 10 29
+vertex 260 18 29
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 260 10 0
+vertex 260 18 29
+vertex 260 18 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 268 10 0
+vertex 268 18 0
+vertex 268 18 29
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 268 10 0
+vertex 268 18 29
+vertex 268 10 29
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 260 0 16
+vertex 268 0 16
+vertex 268 8 16
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 260 0 16
+vertex 268 8 16
+vertex 260 8 16
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 260 0 0
+vertex 268 0 0
+vertex 268 0 16
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 260 0 0
+vertex 268 0 16
+vertex 260 0 16
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 260 8 0
+vertex 260 8 16
+vertex 268 8 16
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 260 8 0
+vertex 268 8 16
+vertex 268 8 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 260 0 0
+vertex 260 0 16
+vertex 260 8 16
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 260 0 0
+vertex 260 8 16
+vertex 260 8 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 268 0 0
+vertex 268 8 0
+vertex 268 8 16
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 268 0 0
+vertex 268 8 16
+vertex 268 0 16
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 270 60 29
+vertex 278 60 29
+vertex 278 68 29
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 270 60 29
+vertex 278 68 29
+vertex 270 68 29
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 270 60 0
+vertex 278 60 0
+vertex 278 60 29
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 270 60 0
+vertex 278 60 29
+vertex 270 60 29
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 270 68 0
+vertex 270 68 29
+vertex 278 68 29
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 270 68 0
+vertex 278 68 29
+vertex 278 68 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 270 60 0
+vertex 270 60 29
+vertex 270 68 29
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 270 60 0
+vertex 270 68 29
+vertex 270 68 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 278 60 0
+vertex 278 68 0
+vertex 278 68 29
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 278 60 0
+vertex 278 68 29
+vertex 278 60 29
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 270 50 33
+vertex 278 50 33
+vertex 278 58 33
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 270 50 33
+vertex 278 58 33
+vertex 270 58 33
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 270 50 0
+vertex 278 50 0
+vertex 278 50 33
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 270 50 0
+vertex 278 50 33
+vertex 270 50 33
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 270 58 0
+vertex 270 58 33
+vertex 278 58 33
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 270 58 0
+vertex 278 58 33
+vertex 278 58 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 270 50 0
+vertex 270 50 33
+vertex 270 58 33
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 270 50 0
+vertex 270 58 33
+vertex 270 58 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 278 50 0
+vertex 278 58 0
+vertex 278 58 33
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 278 50 0
+vertex 278 58 33
+vertex 278 50 33
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 270 40 46
+vertex 278 40 46
+vertex 278 48 46
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 270 40 46
+vertex 278 48 46
+vertex 270 48 46
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 270 40 0
+vertex 278 40 0
+vertex 278 40 46
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 270 40 0
+vertex 278 40 46
+vertex 270 40 46
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 270 48 0
+vertex 270 48 46
+vertex 278 48 46
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 270 48 0
+vertex 278 48 46
+vertex 278 48 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 270 40 0
+vertex 270 40 46
+vertex 270 48 46
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 270 40 0
+vertex 270 48 46
+vertex 270 48 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 278 40 0
+vertex 278 48 0
+vertex 278 48 46
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 278 40 0
+vertex 278 48 46
+vertex 278 40 46
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 270 30 32
+vertex 278 30 32
+vertex 278 38 32
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 270 30 32
+vertex 278 38 32
+vertex 270 38 32
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 270 30 0
+vertex 278 30 0
+vertex 278 30 32
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 270 30 0
+vertex 278 30 32
+vertex 270 30 32
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 270 38 0
+vertex 270 38 32
+vertex 278 38 32
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 270 38 0
+vertex 278 38 32
+vertex 278 38 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 270 30 0
+vertex 270 30 32
+vertex 270 38 32
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 270 30 0
+vertex 270 38 32
+vertex 270 38 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 278 30 0
+vertex 278 38 0
+vertex 278 38 32
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 278 30 0
+vertex 278 38 32
+vertex 278 30 32
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 270 20 45
+vertex 278 20 45
+vertex 278 28 45
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 270 20 45
+vertex 278 28 45
+vertex 270 28 45
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 270 20 0
+vertex 278 20 0
+vertex 278 20 45
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 270 20 0
+vertex 278 20 45
+vertex 270 20 45
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 270 28 0
+vertex 270 28 45
+vertex 278 28 45
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 270 28 0
+vertex 278 28 45
+vertex 278 28 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 270 20 0
+vertex 270 20 45
+vertex 270 28 45
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 270 20 0
+vertex 270 28 45
+vertex 270 28 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 278 20 0
+vertex 278 28 0
+vertex 278 28 45
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 278 20 0
+vertex 278 28 45
+vertex 278 20 45
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 270 10 40
+vertex 278 10 40
+vertex 278 18 40
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 270 10 40
+vertex 278 18 40
+vertex 270 18 40
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 270 10 0
+vertex 278 10 0
+vertex 278 10 40
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 270 10 0
+vertex 278 10 40
+vertex 270 10 40
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 270 18 0
+vertex 270 18 40
+vertex 278 18 40
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 270 18 0
+vertex 278 18 40
+vertex 278 18 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 270 10 0
+vertex 270 10 40
+vertex 270 18 40
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 270 10 0
+vertex 270 18 40
+vertex 270 18 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 278 10 0
+vertex 278 18 0
+vertex 278 18 40
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 278 10 0
+vertex 278 18 40
+vertex 278 10 40
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 270 0 51
+vertex 278 0 51
+vertex 278 8 51
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 270 0 51
+vertex 278 8 51
+vertex 270 8 51
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 270 0 0
+vertex 278 0 0
+vertex 278 0 51
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 270 0 0
+vertex 278 0 51
+vertex 270 0 51
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 270 8 0
+vertex 270 8 51
+vertex 278 8 51
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 270 8 0
+vertex 278 8 51
+vertex 278 8 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 270 0 0
+vertex 270 0 51
+vertex 270 8 51
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 270 0 0
+vertex 270 8 51
+vertex 270 8 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 278 0 0
+vertex 278 8 0
+vertex 278 8 51
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 278 0 0
+vertex 278 8 51
+vertex 278 0 51
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 280 60 39
+vertex 288 60 39
+vertex 288 68 39
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 280 60 39
+vertex 288 68 39
+vertex 280 68 39
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 280 60 0
+vertex 288 60 0
+vertex 288 60 39
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 280 60 0
+vertex 288 60 39
+vertex 280 60 39
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 280 68 0
+vertex 280 68 39
+vertex 288 68 39
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 280 68 0
+vertex 288 68 39
+vertex 288 68 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 280 60 0
+vertex 280 60 39
+vertex 280 68 39
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 280 60 0
+vertex 280 68 39
+vertex 280 68 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 288 60 0
+vertex 288 68 0
+vertex 288 68 39
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 288 60 0
+vertex 288 68 39
+vertex 288 60 39
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 280 50 32
+vertex 288 50 32
+vertex 288 58 32
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 280 50 32
+vertex 288 58 32
+vertex 280 58 32
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 280 50 0
+vertex 288 50 0
+vertex 288 50 32
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 280 50 0
+vertex 288 50 32
+vertex 280 50 32
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 280 58 0
+vertex 280 58 32
+vertex 288 58 32
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 280 58 0
+vertex 288 58 32
+vertex 288 58 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 280 50 0
+vertex 280 50 32
+vertex 280 58 32
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 280 50 0
+vertex 280 58 32
+vertex 280 58 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 288 50 0
+vertex 288 58 0
+vertex 288 58 32
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 288 50 0
+vertex 288 58 32
+vertex 288 50 32
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 280 40 34
+vertex 288 40 34
+vertex 288 48 34
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 280 40 34
+vertex 288 48 34
+vertex 280 48 34
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 280 40 0
+vertex 288 40 0
+vertex 288 40 34
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 280 40 0
+vertex 288 40 34
+vertex 280 40 34
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 280 48 0
+vertex 280 48 34
+vertex 288 48 34
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 280 48 0
+vertex 288 48 34
+vertex 288 48 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 280 40 0
+vertex 280 40 34
+vertex 280 48 34
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 280 40 0
+vertex 280 48 34
+vertex 280 48 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 288 40 0
+vertex 288 48 0
+vertex 288 48 34
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 288 40 0
+vertex 288 48 34
+vertex 288 40 34
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 280 30 12
+vertex 288 30 12
+vertex 288 38 12
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 280 30 12
+vertex 288 38 12
+vertex 280 38 12
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 280 30 0
+vertex 288 30 0
+vertex 288 30 12
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 280 30 0
+vertex 288 30 12
+vertex 280 30 12
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 280 38 0
+vertex 280 38 12
+vertex 288 38 12
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 280 38 0
+vertex 288 38 12
+vertex 288 38 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 280 30 0
+vertex 280 30 12
+vertex 280 38 12
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 280 30 0
+vertex 280 38 12
+vertex 280 38 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 288 30 0
+vertex 288 38 0
+vertex 288 38 12
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 288 30 0
+vertex 288 38 12
+vertex 288 30 12
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 280 20 26
+vertex 288 20 26
+vertex 288 28 26
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 280 20 26
+vertex 288 28 26
+vertex 280 28 26
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 280 20 0
+vertex 288 20 0
+vertex 288 20 26
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 280 20 0
+vertex 288 20 26
+vertex 280 20 26
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 280 28 0
+vertex 280 28 26
+vertex 288 28 26
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 280 28 0
+vertex 288 28 26
+vertex 288 28 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 280 20 0
+vertex 280 20 26
+vertex 280 28 26
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 280 20 0
+vertex 280 28 26
+vertex 280 28 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 288 20 0
+vertex 288 28 0
+vertex 288 28 26
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 288 20 0
+vertex 288 28 26
+vertex 288 20 26
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 280 10 60
+vertex 288 10 60
+vertex 288 18 60
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 280 10 60
+vertex 288 18 60
+vertex 280 18 60
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 280 10 0
+vertex 288 10 0
+vertex 288 10 60
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 280 10 0
+vertex 288 10 60
+vertex 280 10 60
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 280 18 0
+vertex 280 18 60
+vertex 288 18 60
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 280 18 0
+vertex 288 18 60
+vertex 288 18 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 280 10 0
+vertex 280 10 60
+vertex 280 18 60
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 280 10 0
+vertex 280 18 60
+vertex 280 18 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 288 10 0
+vertex 288 18 0
+vertex 288 18 60
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 288 10 0
+vertex 288 18 60
+vertex 288 10 60
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 280 0 57
+vertex 288 0 57
+vertex 288 8 57
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 280 0 57
+vertex 288 8 57
+vertex 280 8 57
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 280 0 0
+vertex 288 0 0
+vertex 288 0 57
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 280 0 0
+vertex 288 0 57
+vertex 280 0 57
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 280 8 0
+vertex 280 8 57
+vertex 288 8 57
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 280 8 0
+vertex 288 8 57
+vertex 288 8 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 280 0 0
+vertex 280 0 57
+vertex 280 8 57
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 280 0 0
+vertex 280 8 57
+vertex 280 8 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 288 0 0
+vertex 288 8 0
+vertex 288 8 57
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 288 0 0
+vertex 288 8 57
+vertex 288 0 57
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 290 60 53
+vertex 298 60 53
+vertex 298 68 53
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 290 60 53
+vertex 298 68 53
+vertex 290 68 53
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 290 60 0
+vertex 298 60 0
+vertex 298 60 53
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 290 60 0
+vertex 298 60 53
+vertex 290 60 53
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 290 68 0
+vertex 290 68 53
+vertex 298 68 53
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 290 68 0
+vertex 298 68 53
+vertex 298 68 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 290 60 0
+vertex 290 60 53
+vertex 290 68 53
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 290 60 0
+vertex 290 68 53
+vertex 290 68 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 298 60 0
+vertex 298 68 0
+vertex 298 68 53
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 298 60 0
+vertex 298 68 53
+vertex 298 60 53
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 290 50 32
+vertex 298 50 32
+vertex 298 58 32
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 290 50 32
+vertex 298 58 32
+vertex 290 58 32
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 290 50 0
+vertex 298 50 0
+vertex 298 50 32
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 290 50 0
+vertex 298 50 32
+vertex 290 50 32
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 290 58 0
+vertex 290 58 32
+vertex 298 58 32
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 290 58 0
+vertex 298 58 32
+vertex 298 58 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 290 50 0
+vertex 290 50 32
+vertex 290 58 32
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 290 50 0
+vertex 290 58 32
+vertex 290 58 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 298 50 0
+vertex 298 58 0
+vertex 298 58 32
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 298 50 0
+vertex 298 58 32
+vertex 298 50 32
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 290 40 27
+vertex 298 40 27
+vertex 298 48 27
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 290 40 27
+vertex 298 48 27
+vertex 290 48 27
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 290 40 0
+vertex 298 40 0
+vertex 298 40 27
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 290 40 0
+vertex 298 40 27
+vertex 290 40 27
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 290 48 0
+vertex 290 48 27
+vertex 298 48 27
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 290 48 0
+vertex 298 48 27
+vertex 298 48 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 290 40 0
+vertex 290 40 27
+vertex 290 48 27
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 290 40 0
+vertex 290 48 27
+vertex 290 48 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 298 40 0
+vertex 298 48 0
+vertex 298 48 27
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 298 40 0
+vertex 298 48 27
+vertex 298 40 27
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 290 30 48
+vertex 298 30 48
+vertex 298 38 48
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 290 30 48
+vertex 298 38 48
+vertex 290 38 48
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 290 30 0
+vertex 298 30 0
+vertex 298 30 48
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 290 30 0
+vertex 298 30 48
+vertex 290 30 48
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 290 38 0
+vertex 290 38 48
+vertex 298 38 48
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 290 38 0
+vertex 298 38 48
+vertex 298 38 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 290 30 0
+vertex 290 30 48
+vertex 290 38 48
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 290 30 0
+vertex 290 38 48
+vertex 290 38 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 298 30 0
+vertex 298 38 0
+vertex 298 38 48
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 298 30 0
+vertex 298 38 48
+vertex 298 30 48
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 290 20 33
+vertex 298 20 33
+vertex 298 28 33
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 290 20 33
+vertex 298 28 33
+vertex 290 28 33
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 290 20 0
+vertex 298 20 0
+vertex 298 20 33
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 290 20 0
+vertex 298 20 33
+vertex 290 20 33
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 290 28 0
+vertex 290 28 33
+vertex 298 28 33
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 290 28 0
+vertex 298 28 33
+vertex 298 28 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 290 20 0
+vertex 290 20 33
+vertex 290 28 33
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 290 20 0
+vertex 290 28 33
+vertex 290 28 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 298 20 0
+vertex 298 28 0
+vertex 298 28 33
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 298 20 0
+vertex 298 28 33
+vertex 298 20 33
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 290 10 34
+vertex 298 10 34
+vertex 298 18 34
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 290 10 34
+vertex 298 18 34
+vertex 290 18 34
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 290 10 0
+vertex 298 10 0
+vertex 298 10 34
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 290 10 0
+vertex 298 10 34
+vertex 290 10 34
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 290 18 0
+vertex 290 18 34
+vertex 298 18 34
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 290 18 0
+vertex 298 18 34
+vertex 298 18 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 290 10 0
+vertex 290 10 34
+vertex 290 18 34
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 290 10 0
+vertex 290 18 34
+vertex 290 18 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 298 10 0
+vertex 298 18 0
+vertex 298 18 34
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 298 10 0
+vertex 298 18 34
+vertex 298 10 34
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 290 0 34
+vertex 298 0 34
+vertex 298 8 34
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 290 0 34
+vertex 298 8 34
+vertex 290 8 34
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 290 0 0
+vertex 298 0 0
+vertex 298 0 34
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 290 0 0
+vertex 298 0 34
+vertex 290 0 34
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 290 8 0
+vertex 290 8 34
+vertex 298 8 34
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 290 8 0
+vertex 298 8 34
+vertex 298 8 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 290 0 0
+vertex 290 0 34
+vertex 290 8 34
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 290 0 0
+vertex 290 8 34
+vertex 290 8 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 298 0 0
+vertex 298 8 0
+vertex 298 8 34
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 298 0 0
+vertex 298 8 34
+vertex 298 0 34
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 300 60 30
+vertex 308 60 30
+vertex 308 68 30
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 300 60 30
+vertex 308 68 30
+vertex 300 68 30
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 300 60 0
+vertex 308 60 0
+vertex 308 60 30
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 300 60 0
+vertex 308 60 30
+vertex 300 60 30
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 300 68 0
+vertex 300 68 30
+vertex 308 68 30
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 300 68 0
+vertex 308 68 30
+vertex 308 68 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 300 60 0
+vertex 300 60 30
+vertex 300 68 30
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 300 60 0
+vertex 300 68 30
+vertex 300 68 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 308 60 0
+vertex 308 68 0
+vertex 308 68 30
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 308 60 0
+vertex 308 68 30
+vertex 308 60 30
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 300 50 42
+vertex 308 50 42
+vertex 308 58 42
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 300 50 42
+vertex 308 58 42
+vertex 300 58 42
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 300 50 0
+vertex 308 50 0
+vertex 308 50 42
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 300 50 0
+vertex 308 50 42
+vertex 300 50 42
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 300 58 0
+vertex 300 58 42
+vertex 308 58 42
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 300 58 0
+vertex 308 58 42
+vertex 308 58 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 300 50 0
+vertex 300 50 42
+vertex 300 58 42
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 300 50 0
+vertex 300 58 42
+vertex 300 58 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 308 50 0
+vertex 308 58 0
+vertex 308 58 42
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 308 50 0
+vertex 308 58 42
+vertex 308 50 42
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 300 40 29
+vertex 308 40 29
+vertex 308 48 29
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 300 40 29
+vertex 308 48 29
+vertex 300 48 29
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 300 40 0
+vertex 308 40 0
+vertex 308 40 29
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 300 40 0
+vertex 308 40 29
+vertex 300 40 29
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 300 48 0
+vertex 300 48 29
+vertex 308 48 29
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 300 48 0
+vertex 308 48 29
+vertex 308 48 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 300 40 0
+vertex 300 40 29
+vertex 300 48 29
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 300 40 0
+vertex 300 48 29
+vertex 300 48 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 308 40 0
+vertex 308 48 0
+vertex 308 48 29
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 308 40 0
+vertex 308 48 29
+vertex 308 40 29
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 300 30 20
+vertex 308 30 20
+vertex 308 38 20
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 300 30 20
+vertex 308 38 20
+vertex 300 38 20
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 300 30 0
+vertex 308 30 0
+vertex 308 30 20
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 300 30 0
+vertex 308 30 20
+vertex 300 30 20
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 300 38 0
+vertex 300 38 20
+vertex 308 38 20
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 300 38 0
+vertex 308 38 20
+vertex 308 38 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 300 30 0
+vertex 300 30 20
+vertex 300 38 20
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 300 30 0
+vertex 300 38 20
+vertex 300 38 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 308 30 0
+vertex 308 38 0
+vertex 308 38 20
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 308 30 0
+vertex 308 38 20
+vertex 308 30 20
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 300 20 14
+vertex 308 20 14
+vertex 308 28 14
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 300 20 14
+vertex 308 28 14
+vertex 300 28 14
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 300 20 0
+vertex 308 20 0
+vertex 308 20 14
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 300 20 0
+vertex 308 20 14
+vertex 300 20 14
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 300 28 0
+vertex 300 28 14
+vertex 308 28 14
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 300 28 0
+vertex 308 28 14
+vertex 308 28 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 300 20 0
+vertex 300 20 14
+vertex 300 28 14
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 300 20 0
+vertex 300 28 14
+vertex 300 28 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 308 20 0
+vertex 308 28 0
+vertex 308 28 14
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 308 20 0
+vertex 308 28 14
+vertex 308 20 14
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 300 10 36
+vertex 308 10 36
+vertex 308 18 36
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 300 10 36
+vertex 308 18 36
+vertex 300 18 36
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 300 10 0
+vertex 308 10 0
+vertex 308 10 36
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 300 10 0
+vertex 308 10 36
+vertex 300 10 36
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 300 18 0
+vertex 300 18 36
+vertex 308 18 36
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 300 18 0
+vertex 308 18 36
+vertex 308 18 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 300 10 0
+vertex 300 10 36
+vertex 300 18 36
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 300 10 0
+vertex 300 18 36
+vertex 300 18 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 308 10 0
+vertex 308 18 0
+vertex 308 18 36
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 308 10 0
+vertex 308 18 36
+vertex 308 10 36
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 300 0 46
+vertex 308 0 46
+vertex 308 8 46
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 300 0 46
+vertex 308 8 46
+vertex 300 8 46
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 300 0 0
+vertex 308 0 0
+vertex 308 0 46
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 300 0 0
+vertex 308 0 46
+vertex 300 0 46
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 300 8 0
+vertex 300 8 46
+vertex 308 8 46
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 300 8 0
+vertex 308 8 46
+vertex 308 8 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 300 0 0
+vertex 300 0 46
+vertex 300 8 46
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 300 0 0
+vertex 300 8 46
+vertex 300 8 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 308 0 0
+vertex 308 8 0
+vertex 308 8 46
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 308 0 0
+vertex 308 8 46
+vertex 308 0 46
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 310 60 50
+vertex 318 60 50
+vertex 318 68 50
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 310 60 50
+vertex 318 68 50
+vertex 310 68 50
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 310 60 0
+vertex 318 60 0
+vertex 318 60 50
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 310 60 0
+vertex 318 60 50
+vertex 310 60 50
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 310 68 0
+vertex 310 68 50
+vertex 318 68 50
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 310 68 0
+vertex 318 68 50
+vertex 318 68 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 310 60 0
+vertex 310 60 50
+vertex 310 68 50
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 310 60 0
+vertex 310 68 50
+vertex 310 68 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 318 60 0
+vertex 318 68 0
+vertex 318 68 50
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 318 60 0
+vertex 318 68 50
+vertex 318 60 50
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 310 50 40
+vertex 318 50 40
+vertex 318 58 40
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 310 50 40
+vertex 318 58 40
+vertex 310 58 40
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 310 50 0
+vertex 318 50 0
+vertex 318 50 40
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 310 50 0
+vertex 318 50 40
+vertex 310 50 40
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 310 58 0
+vertex 310 58 40
+vertex 318 58 40
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 310 58 0
+vertex 318 58 40
+vertex 318 58 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 310 50 0
+vertex 310 50 40
+vertex 310 58 40
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 310 50 0
+vertex 310 58 40
+vertex 310 58 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 318 50 0
+vertex 318 58 0
+vertex 318 58 40
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 318 50 0
+vertex 318 58 40
+vertex 318 50 40
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 310 40 33
+vertex 318 40 33
+vertex 318 48 33
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 310 40 33
+vertex 318 48 33
+vertex 310 48 33
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 310 40 0
+vertex 318 40 0
+vertex 318 40 33
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 310 40 0
+vertex 318 40 33
+vertex 310 40 33
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 310 48 0
+vertex 310 48 33
+vertex 318 48 33
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 310 48 0
+vertex 318 48 33
+vertex 318 48 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 310 40 0
+vertex 310 40 33
+vertex 310 48 33
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 310 40 0
+vertex 310 48 33
+vertex 310 48 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 318 40 0
+vertex 318 48 0
+vertex 318 48 33
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 318 40 0
+vertex 318 48 33
+vertex 318 40 33
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 310 30 32
+vertex 318 30 32
+vertex 318 38 32
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 310 30 32
+vertex 318 38 32
+vertex 310 38 32
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 310 30 0
+vertex 318 30 0
+vertex 318 30 32
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 310 30 0
+vertex 318 30 32
+vertex 310 30 32
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 310 38 0
+vertex 310 38 32
+vertex 318 38 32
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 310 38 0
+vertex 318 38 32
+vertex 318 38 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 310 30 0
+vertex 310 30 32
+vertex 310 38 32
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 310 30 0
+vertex 310 38 32
+vertex 310 38 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 318 30 0
+vertex 318 38 0
+vertex 318 38 32
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 318 30 0
+vertex 318 38 32
+vertex 318 30 32
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 310 20 34
+vertex 318 20 34
+vertex 318 28 34
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 310 20 34
+vertex 318 28 34
+vertex 310 28 34
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 310 20 0
+vertex 318 20 0
+vertex 318 20 34
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 310 20 0
+vertex 318 20 34
+vertex 310 20 34
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 310 28 0
+vertex 310 28 34
+vertex 318 28 34
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 310 28 0
+vertex 318 28 34
+vertex 318 28 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 310 20 0
+vertex 310 20 34
+vertex 310 28 34
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 310 20 0
+vertex 310 28 34
+vertex 310 28 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 318 20 0
+vertex 318 28 0
+vertex 318 28 34
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 318 20 0
+vertex 318 28 34
+vertex 318 20 34
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 310 10 71
+vertex 318 10 71
+vertex 318 18 71
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 310 10 71
+vertex 318 18 71
+vertex 310 18 71
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 310 10 0
+vertex 318 10 0
+vertex 318 10 71
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 310 10 0
+vertex 318 10 71
+vertex 310 10 71
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 310 18 0
+vertex 310 18 71
+vertex 318 18 71
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 310 18 0
+vertex 318 18 71
+vertex 318 18 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 310 10 0
+vertex 310 10 71
+vertex 310 18 71
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 310 10 0
+vertex 310 18 71
+vertex 310 18 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 318 10 0
+vertex 318 18 0
+vertex 318 18 71
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 318 10 0
+vertex 318 18 71
+vertex 318 10 71
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 310 0 59
+vertex 318 0 59
+vertex 318 8 59
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 310 0 59
+vertex 318 8 59
+vertex 310 8 59
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 310 0 0
+vertex 318 0 0
+vertex 318 0 59
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 310 0 0
+vertex 318 0 59
+vertex 310 0 59
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 310 8 0
+vertex 310 8 59
+vertex 318 8 59
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 310 8 0
+vertex 318 8 59
+vertex 318 8 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 310 0 0
+vertex 310 0 59
+vertex 310 8 59
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 310 0 0
+vertex 310 8 59
+vertex 310 8 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 318 0 0
+vertex 318 8 0
+vertex 318 8 59
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 318 0 0
+vertex 318 8 59
+vertex 318 0 59
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 320 60 52
+vertex 328 60 52
+vertex 328 68 52
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 320 60 52
+vertex 328 68 52
+vertex 320 68 52
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 320 60 0
+vertex 328 60 0
+vertex 328 60 52
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 320 60 0
+vertex 328 60 52
+vertex 320 60 52
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 320 68 0
+vertex 320 68 52
+vertex 328 68 52
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 320 68 0
+vertex 328 68 52
+vertex 328 68 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 320 60 0
+vertex 320 60 52
+vertex 320 68 52
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 320 60 0
+vertex 320 68 52
+vertex 320 68 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 328 60 0
+vertex 328 68 0
+vertex 328 68 52
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 328 60 0
+vertex 328 68 52
+vertex 328 60 52
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 320 50 60
+vertex 328 50 60
+vertex 328 58 60
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 320 50 60
+vertex 328 58 60
+vertex 320 58 60
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 320 50 0
+vertex 328 50 0
+vertex 328 50 60
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 320 50 0
+vertex 328 50 60
+vertex 320 50 60
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 320 58 0
+vertex 320 58 60
+vertex 328 58 60
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 320 58 0
+vertex 328 58 60
+vertex 328 58 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 320 50 0
+vertex 320 50 60
+vertex 320 58 60
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 320 50 0
+vertex 320 58 60
+vertex 320 58 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 328 50 0
+vertex 328 58 0
+vertex 328 58 60
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 328 50 0
+vertex 328 58 60
+vertex 328 50 60
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 320 40 54
+vertex 328 40 54
+vertex 328 48 54
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 320 40 54
+vertex 328 48 54
+vertex 320 48 54
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 320 40 0
+vertex 328 40 0
+vertex 328 40 54
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 320 40 0
+vertex 328 40 54
+vertex 320 40 54
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 320 48 0
+vertex 320 48 54
+vertex 328 48 54
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 320 48 0
+vertex 328 48 54
+vertex 328 48 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 320 40 0
+vertex 320 40 54
+vertex 320 48 54
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 320 40 0
+vertex 320 48 54
+vertex 320 48 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 328 40 0
+vertex 328 48 0
+vertex 328 48 54
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 328 40 0
+vertex 328 48 54
+vertex 328 40 54
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 320 30 41
+vertex 328 30 41
+vertex 328 38 41
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 320 30 41
+vertex 328 38 41
+vertex 320 38 41
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 320 30 0
+vertex 328 30 0
+vertex 328 30 41
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 320 30 0
+vertex 328 30 41
+vertex 320 30 41
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 320 38 0
+vertex 320 38 41
+vertex 328 38 41
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 320 38 0
+vertex 328 38 41
+vertex 328 38 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 320 30 0
+vertex 320 30 41
+vertex 320 38 41
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 320 30 0
+vertex 320 38 41
+vertex 320 38 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 328 30 0
+vertex 328 38 0
+vertex 328 38 41
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 328 30 0
+vertex 328 38 41
+vertex 328 30 41
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 320 20 41
+vertex 328 20 41
+vertex 328 28 41
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 320 20 41
+vertex 328 28 41
+vertex 320 28 41
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 320 20 0
+vertex 328 20 0
+vertex 328 20 41
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 320 20 0
+vertex 328 20 41
+vertex 320 20 41
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 320 28 0
+vertex 320 28 41
+vertex 328 28 41
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 320 28 0
+vertex 328 28 41
+vertex 328 28 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 320 20 0
+vertex 320 20 41
+vertex 320 28 41
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 320 20 0
+vertex 320 28 41
+vertex 320 28 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 328 20 0
+vertex 328 28 0
+vertex 328 28 41
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 328 20 0
+vertex 328 28 41
+vertex 328 20 41
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 320 10 29
+vertex 328 10 29
+vertex 328 18 29
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 320 10 29
+vertex 328 18 29
+vertex 320 18 29
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 320 10 0
+vertex 328 10 0
+vertex 328 10 29
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 320 10 0
+vertex 328 10 29
+vertex 320 10 29
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 320 18 0
+vertex 320 18 29
+vertex 328 18 29
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 320 18 0
+vertex 328 18 29
+vertex 328 18 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 320 10 0
+vertex 320 10 29
+vertex 320 18 29
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 320 10 0
+vertex 320 18 29
+vertex 320 18 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 328 10 0
+vertex 328 18 0
+vertex 328 18 29
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 328 10 0
+vertex 328 18 29
+vertex 328 10 29
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 320 0 53
+vertex 328 0 53
+vertex 328 8 53
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 320 0 53
+vertex 328 8 53
+vertex 320 8 53
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 320 0 0
+vertex 328 0 0
+vertex 328 0 53
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 320 0 0
+vertex 328 0 53
+vertex 320 0 53
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 320 8 0
+vertex 320 8 53
+vertex 328 8 53
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 320 8 0
+vertex 328 8 53
+vertex 328 8 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 320 0 0
+vertex 320 0 53
+vertex 320 8 53
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 320 0 0
+vertex 320 8 53
+vertex 320 8 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 328 0 0
+vertex 328 8 0
+vertex 328 8 53
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 328 0 0
+vertex 328 8 53
+vertex 328 0 53
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 330 60 59
+vertex 338 60 59
+vertex 338 68 59
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 330 60 59
+vertex 338 68 59
+vertex 330 68 59
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 330 60 0
+vertex 338 60 0
+vertex 338 60 59
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 330 60 0
+vertex 338 60 59
+vertex 330 60 59
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 330 68 0
+vertex 330 68 59
+vertex 338 68 59
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 330 68 0
+vertex 338 68 59
+vertex 338 68 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 330 60 0
+vertex 330 60 59
+vertex 330 68 59
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 330 60 0
+vertex 330 68 59
+vertex 330 68 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 338 60 0
+vertex 338 68 0
+vertex 338 68 59
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 338 60 0
+vertex 338 68 59
+vertex 338 60 59
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 330 50 45
+vertex 338 50 45
+vertex 338 58 45
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 330 50 45
+vertex 338 58 45
+vertex 330 58 45
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 330 50 0
+vertex 338 50 0
+vertex 338 50 45
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 330 50 0
+vertex 338 50 45
+vertex 330 50 45
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 330 58 0
+vertex 330 58 45
+vertex 338 58 45
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 330 58 0
+vertex 338 58 45
+vertex 338 58 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 330 50 0
+vertex 330 50 45
+vertex 330 58 45
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 330 50 0
+vertex 330 58 45
+vertex 330 58 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 338 50 0
+vertex 338 58 0
+vertex 338 58 45
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 338 50 0
+vertex 338 58 45
+vertex 338 50 45
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 330 40 52
+vertex 338 40 52
+vertex 338 48 52
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 330 40 52
+vertex 338 48 52
+vertex 330 48 52
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 330 40 0
+vertex 338 40 0
+vertex 338 40 52
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 330 40 0
+vertex 338 40 52
+vertex 330 40 52
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 330 48 0
+vertex 330 48 52
+vertex 338 48 52
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 330 48 0
+vertex 338 48 52
+vertex 338 48 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 330 40 0
+vertex 330 40 52
+vertex 330 48 52
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 330 40 0
+vertex 330 48 52
+vertex 330 48 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 338 40 0
+vertex 338 48 0
+vertex 338 48 52
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 338 40 0
+vertex 338 48 52
+vertex 338 40 52
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 330 30 58
+vertex 338 30 58
+vertex 338 38 58
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 330 30 58
+vertex 338 38 58
+vertex 330 38 58
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 330 30 0
+vertex 338 30 0
+vertex 338 30 58
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 330 30 0
+vertex 338 30 58
+vertex 330 30 58
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 330 38 0
+vertex 330 38 58
+vertex 338 38 58
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 330 38 0
+vertex 338 38 58
+vertex 338 38 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 330 30 0
+vertex 330 30 58
+vertex 330 38 58
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 330 30 0
+vertex 330 38 58
+vertex 330 38 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 338 30 0
+vertex 338 38 0
+vertex 338 38 58
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 338 30 0
+vertex 338 38 58
+vertex 338 30 58
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 330 20 48
+vertex 338 20 48
+vertex 338 28 48
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 330 20 48
+vertex 338 28 48
+vertex 330 28 48
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 330 20 0
+vertex 338 20 0
+vertex 338 20 48
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 330 20 0
+vertex 338 20 48
+vertex 330 20 48
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 330 28 0
+vertex 330 28 48
+vertex 338 28 48
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 330 28 0
+vertex 338 28 48
+vertex 338 28 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 330 20 0
+vertex 330 20 48
+vertex 330 28 48
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 330 20 0
+vertex 330 28 48
+vertex 330 28 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 338 20 0
+vertex 338 28 0
+vertex 338 28 48
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 338 20 0
+vertex 338 28 48
+vertex 338 20 48
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 330 10 39
+vertex 338 10 39
+vertex 338 18 39
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 330 10 39
+vertex 338 18 39
+vertex 330 18 39
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 330 10 0
+vertex 338 10 0
+vertex 338 10 39
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 330 10 0
+vertex 338 10 39
+vertex 330 10 39
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 330 18 0
+vertex 330 18 39
+vertex 338 18 39
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 330 18 0
+vertex 338 18 39
+vertex 338 18 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 330 10 0
+vertex 330 10 39
+vertex 330 18 39
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 330 10 0
+vertex 330 18 39
+vertex 330 18 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 338 10 0
+vertex 338 18 0
+vertex 338 18 39
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 338 10 0
+vertex 338 18 39
+vertex 338 10 39
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 330 0 46
+vertex 338 0 46
+vertex 338 8 46
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 330 0 46
+vertex 338 8 46
+vertex 330 8 46
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 330 0 0
+vertex 338 0 0
+vertex 338 0 46
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 330 0 0
+vertex 338 0 46
+vertex 330 0 46
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 330 8 0
+vertex 330 8 46
+vertex 338 8 46
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 330 8 0
+vertex 338 8 46
+vertex 338 8 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 330 0 0
+vertex 330 0 46
+vertex 330 8 46
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 330 0 0
+vertex 330 8 46
+vertex 330 8 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 338 0 0
+vertex 338 8 0
+vertex 338 8 46
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 338 0 0
+vertex 338 8 46
+vertex 338 0 46
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 340 60 29
+vertex 348 60 29
+vertex 348 68 29
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 340 60 29
+vertex 348 68 29
+vertex 340 68 29
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 340 60 0
+vertex 348 60 0
+vertex 348 60 29
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 340 60 0
+vertex 348 60 29
+vertex 340 60 29
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 340 68 0
+vertex 340 68 29
+vertex 348 68 29
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 340 68 0
+vertex 348 68 29
+vertex 348 68 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 340 60 0
+vertex 340 60 29
+vertex 340 68 29
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 340 60 0
+vertex 340 68 29
+vertex 340 68 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 348 60 0
+vertex 348 68 0
+vertex 348 68 29
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 348 60 0
+vertex 348 68 29
+vertex 348 60 29
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 340 50 43
+vertex 348 50 43
+vertex 348 58 43
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 340 50 43
+vertex 348 58 43
+vertex 340 58 43
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 340 50 0
+vertex 348 50 0
+vertex 348 50 43
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 340 50 0
+vertex 348 50 43
+vertex 340 50 43
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 340 58 0
+vertex 340 58 43
+vertex 348 58 43
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 340 58 0
+vertex 348 58 43
+vertex 348 58 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 340 50 0
+vertex 340 50 43
+vertex 340 58 43
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 340 50 0
+vertex 340 58 43
+vertex 340 58 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 348 50 0
+vertex 348 58 0
+vertex 348 58 43
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 348 50 0
+vertex 348 58 43
+vertex 348 50 43
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 340 40 46
+vertex 348 40 46
+vertex 348 48 46
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 340 40 46
+vertex 348 48 46
+vertex 340 48 46
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 340 40 0
+vertex 348 40 0
+vertex 348 40 46
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 340 40 0
+vertex 348 40 46
+vertex 340 40 46
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 340 48 0
+vertex 340 48 46
+vertex 348 48 46
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 340 48 0
+vertex 348 48 46
+vertex 348 48 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 340 40 0
+vertex 340 40 46
+vertex 340 48 46
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 340 40 0
+vertex 340 48 46
+vertex 340 48 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 348 40 0
+vertex 348 48 0
+vertex 348 48 46
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 348 40 0
+vertex 348 48 46
+vertex 348 40 46
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 340 30 46
+vertex 348 30 46
+vertex 348 38 46
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 340 30 46
+vertex 348 38 46
+vertex 340 38 46
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 340 30 0
+vertex 348 30 0
+vertex 348 30 46
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 340 30 0
+vertex 348 30 46
+vertex 340 30 46
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 340 38 0
+vertex 340 38 46
+vertex 348 38 46
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 340 38 0
+vertex 348 38 46
+vertex 348 38 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 340 30 0
+vertex 340 30 46
+vertex 340 38 46
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 340 30 0
+vertex 340 38 46
+vertex 340 38 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 348 30 0
+vertex 348 38 0
+vertex 348 38 46
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 348 30 0
+vertex 348 38 46
+vertex 348 30 46
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 340 20 40
+vertex 348 20 40
+vertex 348 28 40
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 340 20 40
+vertex 348 28 40
+vertex 340 28 40
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 340 20 0
+vertex 348 20 0
+vertex 348 20 40
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 340 20 0
+vertex 348 20 40
+vertex 340 20 40
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 340 28 0
+vertex 340 28 40
+vertex 348 28 40
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 340 28 0
+vertex 348 28 40
+vertex 348 28 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 340 20 0
+vertex 340 20 40
+vertex 340 28 40
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 340 20 0
+vertex 340 28 40
+vertex 340 28 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 348 20 0
+vertex 348 28 0
+vertex 348 28 40
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 348 20 0
+vertex 348 28 40
+vertex 348 20 40
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 340 10 56
+vertex 348 10 56
+vertex 348 18 56
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 340 10 56
+vertex 348 18 56
+vertex 340 18 56
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 340 10 0
+vertex 348 10 0
+vertex 348 10 56
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 340 10 0
+vertex 348 10 56
+vertex 340 10 56
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 340 18 0
+vertex 340 18 56
+vertex 348 18 56
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 340 18 0
+vertex 348 18 56
+vertex 348 18 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 340 10 0
+vertex 340 10 56
+vertex 340 18 56
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 340 10 0
+vertex 340 18 56
+vertex 340 18 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 348 10 0
+vertex 348 18 0
+vertex 348 18 56
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 348 10 0
+vertex 348 18 56
+vertex 348 10 56
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 340 0 58
+vertex 348 0 58
+vertex 348 8 58
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 340 0 58
+vertex 348 8 58
+vertex 340 8 58
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 340 0 0
+vertex 348 0 0
+vertex 348 0 58
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 340 0 0
+vertex 348 0 58
+vertex 340 0 58
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 340 8 0
+vertex 340 8 58
+vertex 348 8 58
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 340 8 0
+vertex 348 8 58
+vertex 348 8 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 340 0 0
+vertex 340 0 58
+vertex 340 8 58
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 340 0 0
+vertex 340 8 58
+vertex 340 8 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 348 0 0
+vertex 348 8 0
+vertex 348 8 58
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 348 0 0
+vertex 348 8 58
+vertex 348 0 58
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 350 60 53
+vertex 358 60 53
+vertex 358 68 53
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 350 60 53
+vertex 358 68 53
+vertex 350 68 53
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 350 60 0
+vertex 358 60 0
+vertex 358 60 53
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 350 60 0
+vertex 358 60 53
+vertex 350 60 53
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 350 68 0
+vertex 350 68 53
+vertex 358 68 53
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 350 68 0
+vertex 358 68 53
+vertex 358 68 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 350 60 0
+vertex 350 60 53
+vertex 350 68 53
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 350 60 0
+vertex 350 68 53
+vertex 350 68 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 358 60 0
+vertex 358 68 0
+vertex 358 68 53
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 358 60 0
+vertex 358 68 53
+vertex 358 60 53
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 350 50 40
+vertex 358 50 40
+vertex 358 58 40
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 350 50 40
+vertex 358 58 40
+vertex 350 58 40
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 350 50 0
+vertex 358 50 0
+vertex 358 50 40
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 350 50 0
+vertex 358 50 40
+vertex 350 50 40
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 350 58 0
+vertex 350 58 40
+vertex 358 58 40
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 350 58 0
+vertex 358 58 40
+vertex 358 58 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 350 50 0
+vertex 350 50 40
+vertex 350 58 40
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 350 50 0
+vertex 350 58 40
+vertex 350 58 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 358 50 0
+vertex 358 58 0
+vertex 358 58 40
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 358 50 0
+vertex 358 58 40
+vertex 358 50 40
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 350 40 71
+vertex 358 40 71
+vertex 358 48 71
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 350 40 71
+vertex 358 48 71
+vertex 350 48 71
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 350 40 0
+vertex 358 40 0
+vertex 358 40 71
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 350 40 0
+vertex 358 40 71
+vertex 350 40 71
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 350 48 0
+vertex 350 48 71
+vertex 358 48 71
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 350 48 0
+vertex 358 48 71
+vertex 358 48 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 350 40 0
+vertex 350 40 71
+vertex 350 48 71
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 350 40 0
+vertex 350 48 71
+vertex 350 48 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 358 40 0
+vertex 358 48 0
+vertex 358 48 71
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 358 40 0
+vertex 358 48 71
+vertex 358 40 71
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 350 30 62
+vertex 358 30 62
+vertex 358 38 62
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 350 30 62
+vertex 358 38 62
+vertex 350 38 62
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 350 30 0
+vertex 358 30 0
+vertex 358 30 62
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 350 30 0
+vertex 358 30 62
+vertex 350 30 62
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 350 38 0
+vertex 350 38 62
+vertex 358 38 62
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 350 38 0
+vertex 358 38 62
+vertex 358 38 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 350 30 0
+vertex 350 30 62
+vertex 350 38 62
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 350 30 0
+vertex 350 38 62
+vertex 350 38 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 358 30 0
+vertex 358 38 0
+vertex 358 38 62
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 358 30 0
+vertex 358 38 62
+vertex 358 30 62
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 350 20 62
+vertex 358 20 62
+vertex 358 28 62
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 350 20 62
+vertex 358 28 62
+vertex 350 28 62
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 350 20 0
+vertex 358 20 0
+vertex 358 20 62
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 350 20 0
+vertex 358 20 62
+vertex 350 20 62
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 350 28 0
+vertex 350 28 62
+vertex 358 28 62
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 350 28 0
+vertex 358 28 62
+vertex 358 28 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 350 20 0
+vertex 350 20 62
+vertex 350 28 62
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 350 20 0
+vertex 350 28 62
+vertex 350 28 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 358 20 0
+vertex 358 28 0
+vertex 358 28 62
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 358 20 0
+vertex 358 28 62
+vertex 358 20 62
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 350 10 55
+vertex 358 10 55
+vertex 358 18 55
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 350 10 55
+vertex 358 18 55
+vertex 350 18 55
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 350 10 0
+vertex 358 10 0
+vertex 358 10 55
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 350 10 0
+vertex 358 10 55
+vertex 350 10 55
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 350 18 0
+vertex 350 18 55
+vertex 358 18 55
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 350 18 0
+vertex 358 18 55
+vertex 358 18 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 350 10 0
+vertex 350 10 55
+vertex 350 18 55
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 350 10 0
+vertex 350 18 55
+vertex 350 18 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 358 10 0
+vertex 358 18 0
+vertex 358 18 55
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 358 10 0
+vertex 358 18 55
+vertex 358 10 55
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 350 0 66
+vertex 358 0 66
+vertex 358 8 66
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 350 0 66
+vertex 358 8 66
+vertex 350 8 66
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 350 0 0
+vertex 358 0 0
+vertex 358 0 66
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 350 0 0
+vertex 358 0 66
+vertex 350 0 66
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 350 8 0
+vertex 350 8 66
+vertex 358 8 66
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 350 8 0
+vertex 358 8 66
+vertex 358 8 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 350 0 0
+vertex 350 0 66
+vertex 350 8 66
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 350 0 0
+vertex 350 8 66
+vertex 350 8 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 358 0 0
+vertex 358 8 0
+vertex 358 8 66
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 358 0 0
+vertex 358 8 66
+vertex 358 0 66
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 360 60 63
+vertex 368 60 63
+vertex 368 68 63
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 360 60 63
+vertex 368 68 63
+vertex 360 68 63
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 360 60 0
+vertex 368 60 0
+vertex 368 60 63
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 360 60 0
+vertex 368 60 63
+vertex 360 60 63
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 360 68 0
+vertex 360 68 63
+vertex 368 68 63
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 360 68 0
+vertex 368 68 63
+vertex 368 68 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 360 60 0
+vertex 360 60 63
+vertex 360 68 63
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 360 60 0
+vertex 360 68 63
+vertex 360 68 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 368 60 0
+vertex 368 68 0
+vertex 368 68 63
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 368 60 0
+vertex 368 68 63
+vertex 368 60 63
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 360 50 40
+vertex 368 50 40
+vertex 368 58 40
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 360 50 40
+vertex 368 58 40
+vertex 360 58 40
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 360 50 0
+vertex 368 50 0
+vertex 368 50 40
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 360 50 0
+vertex 368 50 40
+vertex 360 50 40
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 360 58 0
+vertex 360 58 40
+vertex 368 58 40
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 360 58 0
+vertex 368 58 40
+vertex 368 58 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 360 50 0
+vertex 360 50 40
+vertex 360 58 40
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 360 50 0
+vertex 360 58 40
+vertex 360 58 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 368 50 0
+vertex 368 58 0
+vertex 368 58 40
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 368 50 0
+vertex 368 58 40
+vertex 368 50 40
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 360 40 43
+vertex 368 40 43
+vertex 368 48 43
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 360 40 43
+vertex 368 48 43
+vertex 360 48 43
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 360 40 0
+vertex 368 40 0
+vertex 368 40 43
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 360 40 0
+vertex 368 40 43
+vertex 360 40 43
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 360 48 0
+vertex 360 48 43
+vertex 368 48 43
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 360 48 0
+vertex 368 48 43
+vertex 368 48 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 360 40 0
+vertex 360 40 43
+vertex 360 48 43
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 360 40 0
+vertex 360 48 43
+vertex 360 48 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 368 40 0
+vertex 368 48 0
+vertex 368 48 43
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 368 40 0
+vertex 368 48 43
+vertex 368 40 43
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 360 30 52
+vertex 368 30 52
+vertex 368 38 52
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 360 30 52
+vertex 368 38 52
+vertex 360 38 52
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 360 30 0
+vertex 368 30 0
+vertex 368 30 52
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 360 30 0
+vertex 368 30 52
+vertex 360 30 52
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 360 38 0
+vertex 360 38 52
+vertex 368 38 52
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 360 38 0
+vertex 368 38 52
+vertex 368 38 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 360 30 0
+vertex 360 30 52
+vertex 360 38 52
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 360 30 0
+vertex 360 38 52
+vertex 360 38 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 368 30 0
+vertex 368 38 0
+vertex 368 38 52
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 368 30 0
+vertex 368 38 52
+vertex 368 30 52
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 360 20 64
+vertex 368 20 64
+vertex 368 28 64
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 360 20 64
+vertex 368 28 64
+vertex 360 28 64
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 360 20 0
+vertex 368 20 0
+vertex 368 20 64
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 360 20 0
+vertex 368 20 64
+vertex 360 20 64
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 360 28 0
+vertex 360 28 64
+vertex 368 28 64
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 360 28 0
+vertex 368 28 64
+vertex 368 28 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 360 20 0
+vertex 360 20 64
+vertex 360 28 64
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 360 20 0
+vertex 360 28 64
+vertex 360 28 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 368 20 0
+vertex 368 28 0
+vertex 368 28 64
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 368 20 0
+vertex 368 28 64
+vertex 368 20 64
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 360 10 51
+vertex 368 10 51
+vertex 368 18 51
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 360 10 51
+vertex 368 18 51
+vertex 360 18 51
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 360 10 0
+vertex 368 10 0
+vertex 368 10 51
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 360 10 0
+vertex 368 10 51
+vertex 360 10 51
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 360 18 0
+vertex 360 18 51
+vertex 368 18 51
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 360 18 0
+vertex 368 18 51
+vertex 368 18 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 360 10 0
+vertex 360 10 51
+vertex 360 18 51
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 360 10 0
+vertex 360 18 51
+vertex 360 18 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 368 10 0
+vertex 368 18 0
+vertex 368 18 51
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 368 10 0
+vertex 368 18 51
+vertex 368 10 51
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 360 0 68
+vertex 368 0 68
+vertex 368 8 68
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 360 0 68
+vertex 368 8 68
+vertex 360 8 68
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 360 0 0
+vertex 368 0 0
+vertex 368 0 68
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 360 0 0
+vertex 368 0 68
+vertex 360 0 68
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 360 8 0
+vertex 360 8 68
+vertex 368 8 68
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 360 8 0
+vertex 368 8 68
+vertex 368 8 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 360 0 0
+vertex 360 0 68
+vertex 360 8 68
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 360 0 0
+vertex 360 8 68
+vertex 360 8 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 368 0 0
+vertex 368 8 0
+vertex 368 8 68
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 368 0 0
+vertex 368 8 68
+vertex 368 0 68
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 370 60 50
+vertex 378 60 50
+vertex 378 68 50
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 370 60 50
+vertex 378 68 50
+vertex 370 68 50
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 370 60 0
+vertex 378 60 0
+vertex 378 60 50
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 370 60 0
+vertex 378 60 50
+vertex 370 60 50
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 370 68 0
+vertex 370 68 50
+vertex 378 68 50
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 370 68 0
+vertex 378 68 50
+vertex 378 68 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 370 60 0
+vertex 370 60 50
+vertex 370 68 50
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 370 60 0
+vertex 370 68 50
+vertex 370 68 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 378 60 0
+vertex 378 68 0
+vertex 378 68 50
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 378 60 0
+vertex 378 68 50
+vertex 378 60 50
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 370 50 73
+vertex 378 50 73
+vertex 378 58 73
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 370 50 73
+vertex 378 58 73
+vertex 370 58 73
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 370 50 0
+vertex 378 50 0
+vertex 378 50 73
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 370 50 0
+vertex 378 50 73
+vertex 370 50 73
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 370 58 0
+vertex 370 58 73
+vertex 378 58 73
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 370 58 0
+vertex 378 58 73
+vertex 378 58 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 370 50 0
+vertex 370 50 73
+vertex 370 58 73
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 370 50 0
+vertex 370 58 73
+vertex 370 58 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 378 50 0
+vertex 378 58 0
+vertex 378 58 73
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 378 50 0
+vertex 378 58 73
+vertex 378 50 73
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 370 40 42
+vertex 378 40 42
+vertex 378 48 42
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 370 40 42
+vertex 378 48 42
+vertex 370 48 42
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 370 40 0
+vertex 378 40 0
+vertex 378 40 42
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 370 40 0
+vertex 378 40 42
+vertex 370 40 42
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 370 48 0
+vertex 370 48 42
+vertex 378 48 42
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 370 48 0
+vertex 378 48 42
+vertex 378 48 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 370 40 0
+vertex 370 40 42
+vertex 370 48 42
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 370 40 0
+vertex 370 48 42
+vertex 370 48 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 378 40 0
+vertex 378 48 0
+vertex 378 48 42
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 378 40 0
+vertex 378 48 42
+vertex 378 40 42
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 370 30 47
+vertex 378 30 47
+vertex 378 38 47
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 370 30 47
+vertex 378 38 47
+vertex 370 38 47
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 370 30 0
+vertex 378 30 0
+vertex 378 30 47
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 370 30 0
+vertex 378 30 47
+vertex 370 30 47
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 370 38 0
+vertex 370 38 47
+vertex 378 38 47
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 370 38 0
+vertex 378 38 47
+vertex 378 38 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 370 30 0
+vertex 370 30 47
+vertex 370 38 47
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 370 30 0
+vertex 370 38 47
+vertex 370 38 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 378 30 0
+vertex 378 38 0
+vertex 378 38 47
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 378 30 0
+vertex 378 38 47
+vertex 378 30 47
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 370 20 41
+vertex 378 20 41
+vertex 378 28 41
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 370 20 41
+vertex 378 28 41
+vertex 370 28 41
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 370 20 0
+vertex 378 20 0
+vertex 378 20 41
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 370 20 0
+vertex 378 20 41
+vertex 370 20 41
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 370 28 0
+vertex 370 28 41
+vertex 378 28 41
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 370 28 0
+vertex 378 28 41
+vertex 378 28 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 370 20 0
+vertex 370 20 41
+vertex 370 28 41
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 370 20 0
+vertex 370 28 41
+vertex 370 28 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 378 20 0
+vertex 378 28 0
+vertex 378 28 41
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 378 20 0
+vertex 378 28 41
+vertex 378 20 41
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 370 10 36
+vertex 378 10 36
+vertex 378 18 36
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 370 10 36
+vertex 378 18 36
+vertex 370 18 36
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 370 10 0
+vertex 378 10 0
+vertex 378 10 36
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 370 10 0
+vertex 378 10 36
+vertex 370 10 36
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 370 18 0
+vertex 370 18 36
+vertex 378 18 36
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 370 18 0
+vertex 378 18 36
+vertex 378 18 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 370 10 0
+vertex 370 10 36
+vertex 370 18 36
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 370 10 0
+vertex 370 18 36
+vertex 370 18 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 378 10 0
+vertex 378 18 0
+vertex 378 18 36
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 378 10 0
+vertex 378 18 36
+vertex 378 10 36
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 370 0 64
+vertex 378 0 64
+vertex 378 8 64
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 370 0 64
+vertex 378 8 64
+vertex 370 8 64
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 370 0 0
+vertex 378 0 0
+vertex 378 0 64
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 370 0 0
+vertex 378 0 64
+vertex 370 0 64
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 370 8 0
+vertex 370 8 64
+vertex 378 8 64
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 370 8 0
+vertex 378 8 64
+vertex 378 8 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 370 0 0
+vertex 370 0 64
+vertex 370 8 64
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 370 0 0
+vertex 370 8 64
+vertex 370 8 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 378 0 0
+vertex 378 8 0
+vertex 378 8 64
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 378 0 0
+vertex 378 8 64
+vertex 378 0 64
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 380 60 56
+vertex 388 60 56
+vertex 388 68 56
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 380 60 56
+vertex 388 68 56
+vertex 380 68 56
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 380 60 0
+vertex 388 60 0
+vertex 388 60 56
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 380 60 0
+vertex 388 60 56
+vertex 380 60 56
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 380 68 0
+vertex 380 68 56
+vertex 388 68 56
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 380 68 0
+vertex 388 68 56
+vertex 388 68 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 380 60 0
+vertex 380 60 56
+vertex 380 68 56
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 380 60 0
+vertex 380 68 56
+vertex 380 68 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 388 60 0
+vertex 388 68 0
+vertex 388 68 56
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 388 60 0
+vertex 388 68 56
+vertex 388 60 56
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 380 50 50
+vertex 388 50 50
+vertex 388 58 50
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 380 50 50
+vertex 388 58 50
+vertex 380 58 50
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 380 50 0
+vertex 388 50 0
+vertex 388 50 50
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 380 50 0
+vertex 388 50 50
+vertex 380 50 50
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 380 58 0
+vertex 380 58 50
+vertex 388 58 50
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 380 58 0
+vertex 388 58 50
+vertex 388 58 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 380 50 0
+vertex 380 50 50
+vertex 380 58 50
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 380 50 0
+vertex 380 58 50
+vertex 380 58 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 388 50 0
+vertex 388 58 0
+vertex 388 58 50
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 388 50 0
+vertex 388 58 50
+vertex 388 50 50
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 380 40 49
+vertex 388 40 49
+vertex 388 48 49
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 380 40 49
+vertex 388 48 49
+vertex 380 48 49
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 380 40 0
+vertex 388 40 0
+vertex 388 40 49
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 380 40 0
+vertex 388 40 49
+vertex 380 40 49
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 380 48 0
+vertex 380 48 49
+vertex 388 48 49
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 380 48 0
+vertex 388 48 49
+vertex 388 48 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 380 40 0
+vertex 380 40 49
+vertex 380 48 49
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 380 40 0
+vertex 380 48 49
+vertex 380 48 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 388 40 0
+vertex 388 48 0
+vertex 388 48 49
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 388 40 0
+vertex 388 48 49
+vertex 388 40 49
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 380 30 58
+vertex 388 30 58
+vertex 388 38 58
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 380 30 58
+vertex 388 38 58
+vertex 380 38 58
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 380 30 0
+vertex 388 30 0
+vertex 388 30 58
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 380 30 0
+vertex 388 30 58
+vertex 380 30 58
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 380 38 0
+vertex 380 38 58
+vertex 388 38 58
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 380 38 0
+vertex 388 38 58
+vertex 388 38 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 380 30 0
+vertex 380 30 58
+vertex 380 38 58
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 380 30 0
+vertex 380 38 58
+vertex 380 38 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 388 30 0
+vertex 388 38 0
+vertex 388 38 58
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 388 30 0
+vertex 388 38 58
+vertex 388 30 58
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 380 20 58
+vertex 388 20 58
+vertex 388 28 58
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 380 20 58
+vertex 388 28 58
+vertex 380 28 58
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 380 20 0
+vertex 388 20 0
+vertex 388 20 58
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 380 20 0
+vertex 388 20 58
+vertex 380 20 58
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 380 28 0
+vertex 380 28 58
+vertex 388 28 58
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 380 28 0
+vertex 388 28 58
+vertex 388 28 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 380 20 0
+vertex 380 20 58
+vertex 380 28 58
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 380 20 0
+vertex 380 28 58
+vertex 380 28 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 388 20 0
+vertex 388 28 0
+vertex 388 28 58
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 388 20 0
+vertex 388 28 58
+vertex 388 20 58
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 380 10 46
+vertex 388 10 46
+vertex 388 18 46
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 380 10 46
+vertex 388 18 46
+vertex 380 18 46
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 380 10 0
+vertex 388 10 0
+vertex 388 10 46
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 380 10 0
+vertex 388 10 46
+vertex 380 10 46
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 380 18 0
+vertex 380 18 46
+vertex 388 18 46
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 380 18 0
+vertex 388 18 46
+vertex 388 18 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 380 10 0
+vertex 380 10 46
+vertex 380 18 46
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 380 10 0
+vertex 380 18 46
+vertex 380 18 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 388 10 0
+vertex 388 18 0
+vertex 388 18 46
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 388 10 0
+vertex 388 18 46
+vertex 388 10 46
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 380 0 53
+vertex 388 0 53
+vertex 388 8 53
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 380 0 53
+vertex 388 8 53
+vertex 380 8 53
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 380 0 0
+vertex 388 0 0
+vertex 388 0 53
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 380 0 0
+vertex 388 0 53
+vertex 380 0 53
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 380 8 0
+vertex 380 8 53
+vertex 388 8 53
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 380 8 0
+vertex 388 8 53
+vertex 388 8 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 380 0 0
+vertex 380 0 53
+vertex 380 8 53
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 380 0 0
+vertex 380 8 53
+vertex 380 8 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 388 0 0
+vertex 388 8 0
+vertex 388 8 53
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 388 0 0
+vertex 388 8 53
+vertex 388 0 53
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 390 60 59
+vertex 398 60 59
+vertex 398 68 59
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 390 60 59
+vertex 398 68 59
+vertex 390 68 59
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 390 60 0
+vertex 398 60 0
+vertex 398 60 59
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 390 60 0
+vertex 398 60 59
+vertex 390 60 59
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 390 68 0
+vertex 390 68 59
+vertex 398 68 59
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 390 68 0
+vertex 398 68 59
+vertex 398 68 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 390 60 0
+vertex 390 60 59
+vertex 390 68 59
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 390 60 0
+vertex 390 68 59
+vertex 390 68 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 398 60 0
+vertex 398 68 0
+vertex 398 68 59
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 398 60 0
+vertex 398 68 59
+vertex 398 60 59
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 390 50 53
+vertex 398 50 53
+vertex 398 58 53
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 390 50 53
+vertex 398 58 53
+vertex 390 58 53
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 390 50 0
+vertex 398 50 0
+vertex 398 50 53
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 390 50 0
+vertex 398 50 53
+vertex 390 50 53
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 390 58 0
+vertex 390 58 53
+vertex 398 58 53
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 390 58 0
+vertex 398 58 53
+vertex 398 58 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 390 50 0
+vertex 390 50 53
+vertex 390 58 53
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 390 50 0
+vertex 390 58 53
+vertex 390 58 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 398 50 0
+vertex 398 58 0
+vertex 398 58 53
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 398 50 0
+vertex 398 58 53
+vertex 398 50 53
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 390 40 47
+vertex 398 40 47
+vertex 398 48 47
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 390 40 47
+vertex 398 48 47
+vertex 390 48 47
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 390 40 0
+vertex 398 40 0
+vertex 398 40 47
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 390 40 0
+vertex 398 40 47
+vertex 390 40 47
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 390 48 0
+vertex 390 48 47
+vertex 398 48 47
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 390 48 0
+vertex 398 48 47
+vertex 398 48 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 390 40 0
+vertex 390 40 47
+vertex 390 48 47
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 390 40 0
+vertex 390 48 47
+vertex 390 48 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 398 40 0
+vertex 398 48 0
+vertex 398 48 47
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 398 40 0
+vertex 398 48 47
+vertex 398 40 47
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 390 30 54
+vertex 398 30 54
+vertex 398 38 54
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 390 30 54
+vertex 398 38 54
+vertex 390 38 54
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 390 30 0
+vertex 398 30 0
+vertex 398 30 54
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 390 30 0
+vertex 398 30 54
+vertex 390 30 54
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 390 38 0
+vertex 390 38 54
+vertex 398 38 54
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 390 38 0
+vertex 398 38 54
+vertex 398 38 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 390 30 0
+vertex 390 30 54
+vertex 390 38 54
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 390 30 0
+vertex 390 38 54
+vertex 390 38 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 398 30 0
+vertex 398 38 0
+vertex 398 38 54
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 398 30 0
+vertex 398 38 54
+vertex 398 30 54
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 390 20 74
+vertex 398 20 74
+vertex 398 28 74
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 390 20 74
+vertex 398 28 74
+vertex 390 28 74
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 390 20 0
+vertex 398 20 0
+vertex 398 20 74
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 390 20 0
+vertex 398 20 74
+vertex 390 20 74
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 390 28 0
+vertex 390 28 74
+vertex 398 28 74
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 390 28 0
+vertex 398 28 74
+vertex 398 28 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 390 20 0
+vertex 390 20 74
+vertex 390 28 74
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 390 20 0
+vertex 390 28 74
+vertex 390 28 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 398 20 0
+vertex 398 28 0
+vertex 398 28 74
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 398 20 0
+vertex 398 28 74
+vertex 398 20 74
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 390 10 53
+vertex 398 10 53
+vertex 398 18 53
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 390 10 53
+vertex 398 18 53
+vertex 390 18 53
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 390 10 0
+vertex 398 10 0
+vertex 398 10 53
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 390 10 0
+vertex 398 10 53
+vertex 390 10 53
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 390 18 0
+vertex 390 18 53
+vertex 398 18 53
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 390 18 0
+vertex 398 18 53
+vertex 398 18 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 390 10 0
+vertex 390 10 53
+vertex 390 18 53
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 390 10 0
+vertex 390 18 53
+vertex 390 18 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 398 10 0
+vertex 398 18 0
+vertex 398 18 53
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 398 10 0
+vertex 398 18 53
+vertex 398 10 53
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 390 0 71
+vertex 398 0 71
+vertex 398 8 71
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 390 0 71
+vertex 398 8 71
+vertex 390 8 71
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 390 0 0
+vertex 398 0 0
+vertex 398 0 71
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 390 0 0
+vertex 398 0 71
+vertex 390 0 71
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 390 8 0
+vertex 390 8 71
+vertex 398 8 71
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 390 8 0
+vertex 398 8 71
+vertex 398 8 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 390 0 0
+vertex 390 0 71
+vertex 390 8 71
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 390 0 0
+vertex 390 8 71
+vertex 390 8 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 398 0 0
+vertex 398 8 0
+vertex 398 8 71
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 398 0 0
+vertex 398 8 71
+vertex 398 0 71
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 400 60 74
+vertex 408 60 74
+vertex 408 68 74
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 400 60 74
+vertex 408 68 74
+vertex 400 68 74
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 400 60 0
+vertex 408 60 0
+vertex 408 60 74
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 400 60 0
+vertex 408 60 74
+vertex 400 60 74
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 400 68 0
+vertex 400 68 74
+vertex 408 68 74
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 400 68 0
+vertex 408 68 74
+vertex 408 68 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 400 60 0
+vertex 400 60 74
+vertex 400 68 74
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 400 60 0
+vertex 400 68 74
+vertex 400 68 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 408 60 0
+vertex 408 68 0
+vertex 408 68 74
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 408 60 0
+vertex 408 68 74
+vertex 408 60 74
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 400 50 59
+vertex 408 50 59
+vertex 408 58 59
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 400 50 59
+vertex 408 58 59
+vertex 400 58 59
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 400 50 0
+vertex 408 50 0
+vertex 408 50 59
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 400 50 0
+vertex 408 50 59
+vertex 400 50 59
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 400 58 0
+vertex 400 58 59
+vertex 408 58 59
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 400 58 0
+vertex 408 58 59
+vertex 408 58 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 400 50 0
+vertex 400 50 59
+vertex 400 58 59
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 400 50 0
+vertex 400 58 59
+vertex 400 58 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 408 50 0
+vertex 408 58 0
+vertex 408 58 59
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 408 50 0
+vertex 408 58 59
+vertex 408 50 59
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 400 40 66
+vertex 408 40 66
+vertex 408 48 66
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 400 40 66
+vertex 408 48 66
+vertex 400 48 66
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 400 40 0
+vertex 408 40 0
+vertex 408 40 66
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 400 40 0
+vertex 408 40 66
+vertex 400 40 66
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 400 48 0
+vertex 400 48 66
+vertex 408 48 66
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 400 48 0
+vertex 408 48 66
+vertex 408 48 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 400 40 0
+vertex 400 40 66
+vertex 400 48 66
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 400 40 0
+vertex 400 48 66
+vertex 400 48 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 408 40 0
+vertex 408 48 0
+vertex 408 48 66
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 408 40 0
+vertex 408 48 66
+vertex 408 40 66
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 400 30 62
+vertex 408 30 62
+vertex 408 38 62
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 400 30 62
+vertex 408 38 62
+vertex 400 38 62
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 400 30 0
+vertex 408 30 0
+vertex 408 30 62
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 400 30 0
+vertex 408 30 62
+vertex 400 30 62
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 400 38 0
+vertex 400 38 62
+vertex 408 38 62
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 400 38 0
+vertex 408 38 62
+vertex 408 38 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 400 30 0
+vertex 400 30 62
+vertex 400 38 62
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 400 30 0
+vertex 400 38 62
+vertex 400 38 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 408 30 0
+vertex 408 38 0
+vertex 408 38 62
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 408 30 0
+vertex 408 38 62
+vertex 408 30 62
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 400 20 62
+vertex 408 20 62
+vertex 408 28 62
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 400 20 62
+vertex 408 28 62
+vertex 400 28 62
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 400 20 0
+vertex 408 20 0
+vertex 408 20 62
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 400 20 0
+vertex 408 20 62
+vertex 400 20 62
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 400 28 0
+vertex 400 28 62
+vertex 408 28 62
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 400 28 0
+vertex 408 28 62
+vertex 408 28 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 400 20 0
+vertex 400 20 62
+vertex 400 28 62
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 400 20 0
+vertex 400 28 62
+vertex 400 28 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 408 20 0
+vertex 408 28 0
+vertex 408 28 62
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 408 20 0
+vertex 408 28 62
+vertex 408 20 62
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 400 10 51
+vertex 408 10 51
+vertex 408 18 51
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 400 10 51
+vertex 408 18 51
+vertex 400 18 51
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 400 10 0
+vertex 408 10 0
+vertex 408 10 51
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 400 10 0
+vertex 408 10 51
+vertex 400 10 51
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 400 18 0
+vertex 400 18 51
+vertex 408 18 51
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 400 18 0
+vertex 408 18 51
+vertex 408 18 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 400 10 0
+vertex 400 10 51
+vertex 400 18 51
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 400 10 0
+vertex 400 18 51
+vertex 400 18 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 408 10 0
+vertex 408 18 0
+vertex 408 18 51
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 408 10 0
+vertex 408 18 51
+vertex 408 10 51
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 400 0 55
+vertex 408 0 55
+vertex 408 8 55
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 400 0 55
+vertex 408 8 55
+vertex 400 8 55
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 400 0 0
+vertex 408 0 0
+vertex 408 0 55
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 400 0 0
+vertex 408 0 55
+vertex 400 0 55
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 400 8 0
+vertex 400 8 55
+vertex 408 8 55
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 400 8 0
+vertex 408 8 55
+vertex 408 8 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 400 0 0
+vertex 400 0 55
+vertex 400 8 55
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 400 0 0
+vertex 400 8 55
+vertex 400 8 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 408 0 0
+vertex 408 8 0
+vertex 408 8 55
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 408 0 0
+vertex 408 8 55
+vertex 408 0 55
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 410 60 57
+vertex 418 60 57
+vertex 418 68 57
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 410 60 57
+vertex 418 68 57
+vertex 410 68 57
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 410 60 0
+vertex 418 60 0
+vertex 418 60 57
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 410 60 0
+vertex 418 60 57
+vertex 410 60 57
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 410 68 0
+vertex 410 68 57
+vertex 418 68 57
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 410 68 0
+vertex 418 68 57
+vertex 418 68 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 410 60 0
+vertex 410 60 57
+vertex 410 68 57
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 410 60 0
+vertex 410 68 57
+vertex 410 68 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 418 60 0
+vertex 418 68 0
+vertex 418 68 57
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 418 60 0
+vertex 418 68 57
+vertex 418 60 57
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 410 50 40
+vertex 418 50 40
+vertex 418 58 40
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 410 50 40
+vertex 418 58 40
+vertex 410 58 40
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 410 50 0
+vertex 418 50 0
+vertex 418 50 40
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 410 50 0
+vertex 418 50 40
+vertex 410 50 40
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 410 58 0
+vertex 410 58 40
+vertex 418 58 40
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 410 58 0
+vertex 418 58 40
+vertex 418 58 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 410 50 0
+vertex 410 50 40
+vertex 410 58 40
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 410 50 0
+vertex 410 58 40
+vertex 410 58 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 418 50 0
+vertex 418 58 0
+vertex 418 58 40
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 418 50 0
+vertex 418 58 40
+vertex 418 50 40
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 410 40 47
+vertex 418 40 47
+vertex 418 48 47
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 410 40 47
+vertex 418 48 47
+vertex 410 48 47
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 410 40 0
+vertex 418 40 0
+vertex 418 40 47
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 410 40 0
+vertex 418 40 47
+vertex 410 40 47
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 410 48 0
+vertex 410 48 47
+vertex 418 48 47
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 410 48 0
+vertex 418 48 47
+vertex 418 48 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 410 40 0
+vertex 410 40 47
+vertex 410 48 47
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 410 40 0
+vertex 410 48 47
+vertex 410 48 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 418 40 0
+vertex 418 48 0
+vertex 418 48 47
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 418 40 0
+vertex 418 48 47
+vertex 418 40 47
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 410 30 65
+vertex 418 30 65
+vertex 418 38 65
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 410 30 65
+vertex 418 38 65
+vertex 410 38 65
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 410 30 0
+vertex 418 30 0
+vertex 418 30 65
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 410 30 0
+vertex 418 30 65
+vertex 410 30 65
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 410 38 0
+vertex 410 38 65
+vertex 418 38 65
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 410 38 0
+vertex 418 38 65
+vertex 418 38 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 410 30 0
+vertex 410 30 65
+vertex 410 38 65
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 410 30 0
+vertex 410 38 65
+vertex 410 38 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 418 30 0
+vertex 418 38 0
+vertex 418 38 65
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 418 30 0
+vertex 418 38 65
+vertex 418 30 65
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 410 20 88
+vertex 418 20 88
+vertex 418 28 88
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 410 20 88
+vertex 418 28 88
+vertex 410 28 88
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 410 20 0
+vertex 418 20 0
+vertex 418 20 88
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 410 20 0
+vertex 418 20 88
+vertex 410 20 88
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 410 28 0
+vertex 410 28 88
+vertex 418 28 88
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 410 28 0
+vertex 418 28 88
+vertex 418 28 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 410 20 0
+vertex 410 20 88
+vertex 410 28 88
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 410 20 0
+vertex 410 28 88
+vertex 410 28 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 418 20 0
+vertex 418 28 0
+vertex 418 28 88
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 418 20 0
+vertex 418 28 88
+vertex 418 20 88
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 410 10 59
+vertex 418 10 59
+vertex 418 18 59
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 410 10 59
+vertex 418 18 59
+vertex 410 18 59
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 410 10 0
+vertex 418 10 0
+vertex 418 10 59
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 410 10 0
+vertex 418 10 59
+vertex 410 10 59
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 410 18 0
+vertex 410 18 59
+vertex 418 18 59
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 410 18 0
+vertex 418 18 59
+vertex 418 18 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 410 10 0
+vertex 410 10 59
+vertex 410 18 59
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 410 10 0
+vertex 410 18 59
+vertex 410 18 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 418 10 0
+vertex 418 18 0
+vertex 418 18 59
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 418 10 0
+vertex 418 18 59
+vertex 418 10 59
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 410 0 60
+vertex 418 0 60
+vertex 418 8 60
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 410 0 60
+vertex 418 8 60
+vertex 410 8 60
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 410 0 0
+vertex 418 0 0
+vertex 418 0 60
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 410 0 0
+vertex 418 0 60
+vertex 410 0 60
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 410 8 0
+vertex 410 8 60
+vertex 418 8 60
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 410 8 0
+vertex 418 8 60
+vertex 418 8 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 410 0 0
+vertex 410 0 60
+vertex 410 8 60
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 410 0 0
+vertex 410 8 60
+vertex 410 8 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 418 0 0
+vertex 418 8 0
+vertex 418 8 60
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 418 0 0
+vertex 418 8 60
+vertex 418 0 60
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 420 60 66
+vertex 428 60 66
+vertex 428 68 66
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 420 60 66
+vertex 428 68 66
+vertex 420 68 66
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 420 60 0
+vertex 428 60 0
+vertex 428 60 66
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 420 60 0
+vertex 428 60 66
+vertex 420 60 66
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 420 68 0
+vertex 420 68 66
+vertex 428 68 66
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 420 68 0
+vertex 428 68 66
+vertex 428 68 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 420 60 0
+vertex 420 60 66
+vertex 420 68 66
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 420 60 0
+vertex 420 68 66
+vertex 420 68 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 428 60 0
+vertex 428 68 0
+vertex 428 68 66
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 428 60 0
+vertex 428 68 66
+vertex 428 60 66
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 420 50 52
+vertex 428 50 52
+vertex 428 58 52
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 420 50 52
+vertex 428 58 52
+vertex 420 58 52
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 420 50 0
+vertex 428 50 0
+vertex 428 50 52
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 420 50 0
+vertex 428 50 52
+vertex 420 50 52
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 420 58 0
+vertex 420 58 52
+vertex 428 58 52
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 420 58 0
+vertex 428 58 52
+vertex 428 58 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 420 50 0
+vertex 420 50 52
+vertex 420 58 52
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 420 50 0
+vertex 420 58 52
+vertex 420 58 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 428 50 0
+vertex 428 58 0
+vertex 428 58 52
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 428 50 0
+vertex 428 58 52
+vertex 428 50 52
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 420 40 56
+vertex 428 40 56
+vertex 428 48 56
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 420 40 56
+vertex 428 48 56
+vertex 420 48 56
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 420 40 0
+vertex 428 40 0
+vertex 428 40 56
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 420 40 0
+vertex 428 40 56
+vertex 420 40 56
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 420 48 0
+vertex 420 48 56
+vertex 428 48 56
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 420 48 0
+vertex 428 48 56
+vertex 428 48 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 420 40 0
+vertex 420 40 56
+vertex 420 48 56
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 420 40 0
+vertex 420 48 56
+vertex 420 48 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 428 40 0
+vertex 428 48 0
+vertex 428 48 56
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 428 40 0
+vertex 428 48 56
+vertex 428 40 56
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 420 30 69
+vertex 428 30 69
+vertex 428 38 69
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 420 30 69
+vertex 428 38 69
+vertex 420 38 69
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 420 30 0
+vertex 428 30 0
+vertex 428 30 69
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 420 30 0
+vertex 428 30 69
+vertex 420 30 69
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 420 38 0
+vertex 420 38 69
+vertex 428 38 69
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 420 38 0
+vertex 428 38 69
+vertex 428 38 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 420 30 0
+vertex 420 30 69
+vertex 420 38 69
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 420 30 0
+vertex 420 38 69
+vertex 420 38 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 428 30 0
+vertex 428 38 0
+vertex 428 38 69
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 428 30 0
+vertex 428 38 69
+vertex 428 30 69
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 420 20 57
+vertex 428 20 57
+vertex 428 28 57
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 420 20 57
+vertex 428 28 57
+vertex 420 28 57
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 420 20 0
+vertex 428 20 0
+vertex 428 20 57
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 420 20 0
+vertex 428 20 57
+vertex 420 20 57
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 420 28 0
+vertex 420 28 57
+vertex 428 28 57
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 420 28 0
+vertex 428 28 57
+vertex 428 28 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 420 20 0
+vertex 420 20 57
+vertex 420 28 57
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 420 20 0
+vertex 420 28 57
+vertex 420 28 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 428 20 0
+vertex 428 28 0
+vertex 428 28 57
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 428 20 0
+vertex 428 28 57
+vertex 428 20 57
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 420 10 60
+vertex 428 10 60
+vertex 428 18 60
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 420 10 60
+vertex 428 18 60
+vertex 420 18 60
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 420 10 0
+vertex 428 10 0
+vertex 428 10 60
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 420 10 0
+vertex 428 10 60
+vertex 420 10 60
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 420 18 0
+vertex 420 18 60
+vertex 428 18 60
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 420 18 0
+vertex 428 18 60
+vertex 428 18 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 420 10 0
+vertex 420 10 60
+vertex 420 18 60
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 420 10 0
+vertex 420 18 60
+vertex 420 18 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 428 10 0
+vertex 428 18 0
+vertex 428 18 60
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 428 10 0
+vertex 428 18 60
+vertex 428 10 60
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 420 0 60
+vertex 428 0 60
+vertex 428 8 60
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 420 0 60
+vertex 428 8 60
+vertex 420 8 60
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 420 0 0
+vertex 428 0 0
+vertex 428 0 60
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 420 0 0
+vertex 428 0 60
+vertex 420 0 60
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 420 8 0
+vertex 420 8 60
+vertex 428 8 60
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 420 8 0
+vertex 428 8 60
+vertex 428 8 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 420 0 0
+vertex 420 0 60
+vertex 420 8 60
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 420 0 0
+vertex 420 8 60
+vertex 420 8 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 428 0 0
+vertex 428 8 0
+vertex 428 8 60
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 428 0 0
+vertex 428 8 60
+vertex 428 0 60
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 430 60 70
+vertex 438 60 70
+vertex 438 68 70
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 430 60 70
+vertex 438 68 70
+vertex 430 68 70
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 430 60 0
+vertex 438 60 0
+vertex 438 60 70
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 430 60 0
+vertex 438 60 70
+vertex 430 60 70
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 430 68 0
+vertex 430 68 70
+vertex 438 68 70
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 430 68 0
+vertex 438 68 70
+vertex 438 68 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 430 60 0
+vertex 430 60 70
+vertex 430 68 70
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 430 60 0
+vertex 430 68 70
+vertex 430 68 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 438 60 0
+vertex 438 68 0
+vertex 438 68 70
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 438 60 0
+vertex 438 68 70
+vertex 438 60 70
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 430 50 51
+vertex 438 50 51
+vertex 438 58 51
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 430 50 51
+vertex 438 58 51
+vertex 430 58 51
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 430 50 0
+vertex 438 50 0
+vertex 438 50 51
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 430 50 0
+vertex 438 50 51
+vertex 430 50 51
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 430 58 0
+vertex 430 58 51
+vertex 438 58 51
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 430 58 0
+vertex 438 58 51
+vertex 438 58 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 430 50 0
+vertex 430 50 51
+vertex 430 58 51
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 430 50 0
+vertex 430 58 51
+vertex 430 58 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 438 50 0
+vertex 438 58 0
+vertex 438 58 51
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 438 50 0
+vertex 438 58 51
+vertex 438 50 51
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 430 40 67
+vertex 438 40 67
+vertex 438 48 67
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 430 40 67
+vertex 438 48 67
+vertex 430 48 67
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 430 40 0
+vertex 438 40 0
+vertex 438 40 67
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 430 40 0
+vertex 438 40 67
+vertex 430 40 67
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 430 48 0
+vertex 430 48 67
+vertex 438 48 67
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 430 48 0
+vertex 438 48 67
+vertex 438 48 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 430 40 0
+vertex 430 40 67
+vertex 430 48 67
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 430 40 0
+vertex 430 48 67
+vertex 430 48 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 438 40 0
+vertex 438 48 0
+vertex 438 48 67
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 438 40 0
+vertex 438 48 67
+vertex 438 40 67
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 430 30 70
+vertex 438 30 70
+vertex 438 38 70
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 430 30 70
+vertex 438 38 70
+vertex 430 38 70
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 430 30 0
+vertex 438 30 0
+vertex 438 30 70
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 430 30 0
+vertex 438 30 70
+vertex 430 30 70
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 430 38 0
+vertex 430 38 70
+vertex 438 38 70
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 430 38 0
+vertex 438 38 70
+vertex 438 38 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 430 30 0
+vertex 430 30 70
+vertex 430 38 70
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 430 30 0
+vertex 430 38 70
+vertex 430 38 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 438 30 0
+vertex 438 38 0
+vertex 438 38 70
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 438 30 0
+vertex 438 38 70
+vertex 438 30 70
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 430 20 64
+vertex 438 20 64
+vertex 438 28 64
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 430 20 64
+vertex 438 28 64
+vertex 430 28 64
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 430 20 0
+vertex 438 20 0
+vertex 438 20 64
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 430 20 0
+vertex 438 20 64
+vertex 430 20 64
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 430 28 0
+vertex 430 28 64
+vertex 438 28 64
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 430 28 0
+vertex 438 28 64
+vertex 438 28 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 430 20 0
+vertex 430 20 64
+vertex 430 28 64
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 430 20 0
+vertex 430 28 64
+vertex 430 28 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 438 20 0
+vertex 438 28 0
+vertex 438 28 64
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 438 20 0
+vertex 438 28 64
+vertex 438 20 64
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 430 10 62
+vertex 438 10 62
+vertex 438 18 62
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 430 10 62
+vertex 438 18 62
+vertex 430 18 62
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 430 10 0
+vertex 438 10 0
+vertex 438 10 62
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 430 10 0
+vertex 438 10 62
+vertex 430 10 62
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 430 18 0
+vertex 430 18 62
+vertex 438 18 62
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 430 18 0
+vertex 438 18 62
+vertex 438 18 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 430 10 0
+vertex 430 10 62
+vertex 430 18 62
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 430 10 0
+vertex 430 18 62
+vertex 430 18 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 438 10 0
+vertex 438 18 0
+vertex 438 18 62
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 438 10 0
+vertex 438 18 62
+vertex 438 10 62
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 430 0 68
+vertex 438 0 68
+vertex 438 8 68
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 430 0 68
+vertex 438 8 68
+vertex 430 8 68
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 430 0 0
+vertex 438 0 0
+vertex 438 0 68
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 430 0 0
+vertex 438 0 68
+vertex 430 0 68
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 430 8 0
+vertex 430 8 68
+vertex 438 8 68
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 430 8 0
+vertex 438 8 68
+vertex 438 8 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 430 0 0
+vertex 430 0 68
+vertex 430 8 68
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 430 0 0
+vertex 430 8 68
+vertex 430 8 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 438 0 0
+vertex 438 8 0
+vertex 438 8 68
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 438 0 0
+vertex 438 8 68
+vertex 438 0 68
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 440 60 60
+vertex 448 60 60
+vertex 448 68 60
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 440 60 60
+vertex 448 68 60
+vertex 440 68 60
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 440 60 0
+vertex 448 60 0
+vertex 448 60 60
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 440 60 0
+vertex 448 60 60
+vertex 440 60 60
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 440 68 0
+vertex 440 68 60
+vertex 448 68 60
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 440 68 0
+vertex 448 68 60
+vertex 448 68 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 440 60 0
+vertex 440 60 60
+vertex 440 68 60
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 440 60 0
+vertex 440 68 60
+vertex 440 68 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 448 60 0
+vertex 448 68 0
+vertex 448 68 60
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 448 60 0
+vertex 448 68 60
+vertex 448 60 60
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 440 50 44
+vertex 448 50 44
+vertex 448 58 44
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 440 50 44
+vertex 448 58 44
+vertex 440 58 44
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 440 50 0
+vertex 448 50 0
+vertex 448 50 44
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 440 50 0
+vertex 448 50 44
+vertex 440 50 44
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 440 58 0
+vertex 440 58 44
+vertex 448 58 44
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 440 58 0
+vertex 448 58 44
+vertex 448 58 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 440 50 0
+vertex 440 50 44
+vertex 440 58 44
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 440 50 0
+vertex 440 58 44
+vertex 440 58 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 448 50 0
+vertex 448 58 0
+vertex 448 58 44
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 448 50 0
+vertex 448 58 44
+vertex 448 50 44
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 440 40 65
+vertex 448 40 65
+vertex 448 48 65
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 440 40 65
+vertex 448 48 65
+vertex 440 48 65
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 440 40 0
+vertex 448 40 0
+vertex 448 40 65
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 440 40 0
+vertex 448 40 65
+vertex 440 40 65
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 440 48 0
+vertex 440 48 65
+vertex 448 48 65
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 440 48 0
+vertex 448 48 65
+vertex 448 48 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 440 40 0
+vertex 440 40 65
+vertex 440 48 65
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 440 40 0
+vertex 440 48 65
+vertex 440 48 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 448 40 0
+vertex 448 48 0
+vertex 448 48 65
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 448 40 0
+vertex 448 48 65
+vertex 448 40 65
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 440 30 69
+vertex 448 30 69
+vertex 448 38 69
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 440 30 69
+vertex 448 38 69
+vertex 440 38 69
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 440 30 0
+vertex 448 30 0
+vertex 448 30 69
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 440 30 0
+vertex 448 30 69
+vertex 440 30 69
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 440 38 0
+vertex 440 38 69
+vertex 448 38 69
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 440 38 0
+vertex 448 38 69
+vertex 448 38 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 440 30 0
+vertex 440 30 69
+vertex 440 38 69
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 440 30 0
+vertex 440 38 69
+vertex 440 38 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 448 30 0
+vertex 448 38 0
+vertex 448 38 69
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 448 30 0
+vertex 448 38 69
+vertex 448 30 69
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 440 20 51
+vertex 448 20 51
+vertex 448 28 51
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 440 20 51
+vertex 448 28 51
+vertex 440 28 51
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 440 20 0
+vertex 448 20 0
+vertex 448 20 51
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 440 20 0
+vertex 448 20 51
+vertex 440 20 51
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 440 28 0
+vertex 440 28 51
+vertex 448 28 51
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 440 28 0
+vertex 448 28 51
+vertex 448 28 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 440 20 0
+vertex 440 20 51
+vertex 440 28 51
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 440 20 0
+vertex 440 28 51
+vertex 440 28 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 448 20 0
+vertex 448 28 0
+vertex 448 28 51
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 448 20 0
+vertex 448 28 51
+vertex 448 20 51
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 440 10 29
+vertex 448 10 29
+vertex 448 18 29
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 440 10 29
+vertex 448 18 29
+vertex 440 18 29
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 440 10 0
+vertex 448 10 0
+vertex 448 10 29
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 440 10 0
+vertex 448 10 29
+vertex 440 10 29
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 440 18 0
+vertex 440 18 29
+vertex 448 18 29
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 440 18 0
+vertex 448 18 29
+vertex 448 18 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 440 10 0
+vertex 440 10 29
+vertex 440 18 29
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 440 10 0
+vertex 440 18 29
+vertex 440 18 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 448 10 0
+vertex 448 18 0
+vertex 448 18 29
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 448 10 0
+vertex 448 18 29
+vertex 448 10 29
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 440 0 63
+vertex 448 0 63
+vertex 448 8 63
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 440 0 63
+vertex 448 8 63
+vertex 440 8 63
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 440 0 0
+vertex 448 0 0
+vertex 448 0 63
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 440 0 0
+vertex 448 0 63
+vertex 440 0 63
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 440 8 0
+vertex 440 8 63
+vertex 448 8 63
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 440 8 0
+vertex 448 8 63
+vertex 448 8 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 440 0 0
+vertex 440 0 63
+vertex 440 8 63
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 440 0 0
+vertex 440 8 63
+vertex 440 8 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 448 0 0
+vertex 448 8 0
+vertex 448 8 63
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 448 0 0
+vertex 448 8 63
+vertex 448 0 63
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 450 60 93
+vertex 458 60 93
+vertex 458 68 93
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 450 60 93
+vertex 458 68 93
+vertex 450 68 93
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 450 60 0
+vertex 458 60 0
+vertex 458 60 93
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 450 60 0
+vertex 458 60 93
+vertex 450 60 93
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 450 68 0
+vertex 450 68 93
+vertex 458 68 93
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 450 68 0
+vertex 458 68 93
+vertex 458 68 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 450 60 0
+vertex 450 60 93
+vertex 450 68 93
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 450 60 0
+vertex 450 68 93
+vertex 450 68 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 458 60 0
+vertex 458 68 0
+vertex 458 68 93
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 458 60 0
+vertex 458 68 93
+vertex 458 60 93
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 450 50 87
+vertex 458 50 87
+vertex 458 58 87
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 450 50 87
+vertex 458 58 87
+vertex 450 58 87
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 450 50 0
+vertex 458 50 0
+vertex 458 50 87
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 450 50 0
+vertex 458 50 87
+vertex 450 50 87
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 450 58 0
+vertex 450 58 87
+vertex 458 58 87
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 450 58 0
+vertex 458 58 87
+vertex 458 58 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 450 50 0
+vertex 450 50 87
+vertex 450 58 87
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 450 50 0
+vertex 450 58 87
+vertex 450 58 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 458 50 0
+vertex 458 58 0
+vertex 458 58 87
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 458 50 0
+vertex 458 58 87
+vertex 458 50 87
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 450 40 60
+vertex 458 40 60
+vertex 458 48 60
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 450 40 60
+vertex 458 48 60
+vertex 450 48 60
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 450 40 0
+vertex 458 40 0
+vertex 458 40 60
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 450 40 0
+vertex 458 40 60
+vertex 450 40 60
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 450 48 0
+vertex 450 48 60
+vertex 458 48 60
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 450 48 0
+vertex 458 48 60
+vertex 458 48 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 450 40 0
+vertex 450 40 60
+vertex 450 48 60
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 450 40 0
+vertex 450 48 60
+vertex 450 48 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 458 40 0
+vertex 458 48 0
+vertex 458 48 60
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 458 40 0
+vertex 458 48 60
+vertex 458 40 60
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 450 30 49
+vertex 458 30 49
+vertex 458 38 49
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 450 30 49
+vertex 458 38 49
+vertex 450 38 49
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 450 30 0
+vertex 458 30 0
+vertex 458 30 49
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 450 30 0
+vertex 458 30 49
+vertex 450 30 49
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 450 38 0
+vertex 450 38 49
+vertex 458 38 49
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 450 38 0
+vertex 458 38 49
+vertex 458 38 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 450 30 0
+vertex 450 30 49
+vertex 450 38 49
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 450 30 0
+vertex 450 38 49
+vertex 450 38 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 458 30 0
+vertex 458 38 0
+vertex 458 38 49
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 458 30 0
+vertex 458 38 49
+vertex 458 30 49
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 450 20 74
+vertex 458 20 74
+vertex 458 28 74
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 450 20 74
+vertex 458 28 74
+vertex 450 28 74
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 450 20 0
+vertex 458 20 0
+vertex 458 20 74
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 450 20 0
+vertex 458 20 74
+vertex 450 20 74
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 450 28 0
+vertex 450 28 74
+vertex 458 28 74
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 450 28 0
+vertex 458 28 74
+vertex 458 28 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 450 20 0
+vertex 450 20 74
+vertex 450 28 74
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 450 20 0
+vertex 450 28 74
+vertex 450 28 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 458 20 0
+vertex 458 28 0
+vertex 458 28 74
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 458 20 0
+vertex 458 28 74
+vertex 458 20 74
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 450 10 94
+vertex 458 10 94
+vertex 458 18 94
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 450 10 94
+vertex 458 18 94
+vertex 450 18 94
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 450 10 0
+vertex 458 10 0
+vertex 458 10 94
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 450 10 0
+vertex 458 10 94
+vertex 450 10 94
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 450 18 0
+vertex 450 18 94
+vertex 458 18 94
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 450 18 0
+vertex 458 18 94
+vertex 458 18 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 450 10 0
+vertex 450 10 94
+vertex 450 18 94
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 450 10 0
+vertex 450 18 94
+vertex 450 18 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 458 10 0
+vertex 458 18 0
+vertex 458 18 94
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 458 10 0
+vertex 458 18 94
+vertex 458 10 94
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 450 0 99
+vertex 458 0 99
+vertex 458 8 99
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 450 0 99
+vertex 458 8 99
+vertex 450 8 99
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 450 0 0
+vertex 458 0 0
+vertex 458 0 99
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 450 0 0
+vertex 458 0 99
+vertex 450 0 99
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 450 8 0
+vertex 450 8 99
+vertex 458 8 99
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 450 8 0
+vertex 458 8 99
+vertex 458 8 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 450 0 0
+vertex 450 0 99
+vertex 450 8 99
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 450 0 0
+vertex 450 8 99
+vertex 450 8 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 458 0 0
+vertex 458 8 0
+vertex 458 8 99
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 458 0 0
+vertex 458 8 99
+vertex 458 0 99
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 460 60 83
+vertex 468 60 83
+vertex 468 68 83
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 460 60 83
+vertex 468 68 83
+vertex 460 68 83
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 460 60 0
+vertex 468 60 0
+vertex 468 60 83
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 460 60 0
+vertex 468 60 83
+vertex 460 60 83
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 460 68 0
+vertex 460 68 83
+vertex 468 68 83
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 460 68 0
+vertex 468 68 83
+vertex 468 68 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 460 60 0
+vertex 460 60 83
+vertex 460 68 83
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 460 60 0
+vertex 460 68 83
+vertex 460 68 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 468 60 0
+vertex 468 68 0
+vertex 468 68 83
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 468 60 0
+vertex 468 68 83
+vertex 468 60 83
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 460 50 51
+vertex 468 50 51
+vertex 468 58 51
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 460 50 51
+vertex 468 58 51
+vertex 460 58 51
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 460 50 0
+vertex 468 50 0
+vertex 468 50 51
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 460 50 0
+vertex 468 50 51
+vertex 460 50 51
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 460 58 0
+vertex 460 58 51
+vertex 468 58 51
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 460 58 0
+vertex 468 58 51
+vertex 468 58 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 460 50 0
+vertex 460 50 51
+vertex 460 58 51
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 460 50 0
+vertex 460 58 51
+vertex 460 58 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 468 50 0
+vertex 468 58 0
+vertex 468 58 51
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 468 50 0
+vertex 468 58 51
+vertex 468 50 51
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 460 40 78
+vertex 468 40 78
+vertex 468 48 78
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 460 40 78
+vertex 468 48 78
+vertex 460 48 78
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 460 40 0
+vertex 468 40 0
+vertex 468 40 78
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 460 40 0
+vertex 468 40 78
+vertex 460 40 78
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 460 48 0
+vertex 460 48 78
+vertex 468 48 78
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 460 48 0
+vertex 468 48 78
+vertex 468 48 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 460 40 0
+vertex 460 40 78
+vertex 460 48 78
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 460 40 0
+vertex 460 48 78
+vertex 460 48 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 468 40 0
+vertex 468 48 0
+vertex 468 48 78
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 468 40 0
+vertex 468 48 78
+vertex 468 40 78
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 460 30 70
+vertex 468 30 70
+vertex 468 38 70
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 460 30 70
+vertex 468 38 70
+vertex 460 38 70
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 460 30 0
+vertex 468 30 0
+vertex 468 30 70
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 460 30 0
+vertex 468 30 70
+vertex 460 30 70
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 460 38 0
+vertex 460 38 70
+vertex 468 38 70
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 460 38 0
+vertex 468 38 70
+vertex 468 38 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 460 30 0
+vertex 460 30 70
+vertex 460 38 70
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 460 30 0
+vertex 460 38 70
+vertex 460 38 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 468 30 0
+vertex 468 38 0
+vertex 468 38 70
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 468 30 0
+vertex 468 38 70
+vertex 468 30 70
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 460 20 62
+vertex 468 20 62
+vertex 468 28 62
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 460 20 62
+vertex 468 28 62
+vertex 460 28 62
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 460 20 0
+vertex 468 20 0
+vertex 468 20 62
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 460 20 0
+vertex 468 20 62
+vertex 460 20 62
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 460 28 0
+vertex 460 28 62
+vertex 468 28 62
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 460 28 0
+vertex 468 28 62
+vertex 468 28 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 460 20 0
+vertex 460 20 62
+vertex 460 28 62
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 460 20 0
+vertex 460 28 62
+vertex 460 28 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 468 20 0
+vertex 468 28 0
+vertex 468 28 62
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 468 20 0
+vertex 468 28 62
+vertex 468 20 62
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 460 10 49
+vertex 468 10 49
+vertex 468 18 49
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 460 10 49
+vertex 468 18 49
+vertex 460 18 49
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 460 10 0
+vertex 468 10 0
+vertex 468 10 49
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 460 10 0
+vertex 468 10 49
+vertex 460 10 49
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 460 18 0
+vertex 460 18 49
+vertex 468 18 49
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 460 18 0
+vertex 468 18 49
+vertex 468 18 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 460 10 0
+vertex 460 10 49
+vertex 460 18 49
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 460 10 0
+vertex 460 18 49
+vertex 460 18 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 468 10 0
+vertex 468 18 0
+vertex 468 18 49
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 468 10 0
+vertex 468 18 49
+vertex 468 10 49
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 460 0 80
+vertex 468 0 80
+vertex 468 8 80
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 460 0 80
+vertex 468 8 80
+vertex 460 8 80
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 460 0 0
+vertex 468 0 0
+vertex 468 0 80
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 460 0 0
+vertex 468 0 80
+vertex 460 0 80
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 460 8 0
+vertex 460 8 80
+vertex 468 8 80
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 460 8 0
+vertex 468 8 80
+vertex 468 8 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 460 0 0
+vertex 460 0 80
+vertex 460 8 80
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 460 0 0
+vertex 460 8 80
+vertex 460 8 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 468 0 0
+vertex 468 8 0
+vertex 468 8 80
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 468 0 0
+vertex 468 8 80
+vertex 468 0 80
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 470 60 83
+vertex 478 60 83
+vertex 478 68 83
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 470 60 83
+vertex 478 68 83
+vertex 470 68 83
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 470 60 0
+vertex 478 60 0
+vertex 478 60 83
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 470 60 0
+vertex 478 60 83
+vertex 470 60 83
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 470 68 0
+vertex 470 68 83
+vertex 478 68 83
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 470 68 0
+vertex 478 68 83
+vertex 478 68 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 470 60 0
+vertex 470 60 83
+vertex 470 68 83
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 470 60 0
+vertex 470 68 83
+vertex 470 68 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 478 60 0
+vertex 478 68 0
+vertex 478 68 83
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 478 60 0
+vertex 478 68 83
+vertex 478 60 83
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 470 50 70
+vertex 478 50 70
+vertex 478 58 70
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 470 50 70
+vertex 478 58 70
+vertex 470 58 70
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 470 50 0
+vertex 478 50 0
+vertex 478 50 70
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 470 50 0
+vertex 478 50 70
+vertex 470 50 70
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 470 58 0
+vertex 470 58 70
+vertex 478 58 70
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 470 58 0
+vertex 478 58 70
+vertex 478 58 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 470 50 0
+vertex 470 50 70
+vertex 470 58 70
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 470 50 0
+vertex 470 58 70
+vertex 470 58 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 478 50 0
+vertex 478 58 0
+vertex 478 58 70
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 478 50 0
+vertex 478 58 70
+vertex 478 50 70
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 470 40 55
+vertex 478 40 55
+vertex 478 48 55
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 470 40 55
+vertex 478 48 55
+vertex 470 48 55
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 470 40 0
+vertex 478 40 0
+vertex 478 40 55
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 470 40 0
+vertex 478 40 55
+vertex 470 40 55
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 470 48 0
+vertex 470 48 55
+vertex 478 48 55
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 470 48 0
+vertex 478 48 55
+vertex 478 48 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 470 40 0
+vertex 470 40 55
+vertex 470 48 55
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 470 40 0
+vertex 470 48 55
+vertex 470 48 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 478 40 0
+vertex 478 48 0
+vertex 478 48 55
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 478 40 0
+vertex 478 48 55
+vertex 478 40 55
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 470 30 73
+vertex 478 30 73
+vertex 478 38 73
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 470 30 73
+vertex 478 38 73
+vertex 470 38 73
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 470 30 0
+vertex 478 30 0
+vertex 478 30 73
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 470 30 0
+vertex 478 30 73
+vertex 470 30 73
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 470 38 0
+vertex 470 38 73
+vertex 478 38 73
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 470 38 0
+vertex 478 38 73
+vertex 478 38 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 470 30 0
+vertex 470 30 73
+vertex 470 38 73
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 470 30 0
+vertex 470 38 73
+vertex 470 38 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 478 30 0
+vertex 478 38 0
+vertex 478 38 73
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 478 30 0
+vertex 478 38 73
+vertex 478 30 73
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 470 20 51
+vertex 478 20 51
+vertex 478 28 51
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 470 20 51
+vertex 478 28 51
+vertex 470 28 51
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 470 20 0
+vertex 478 20 0
+vertex 478 20 51
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 470 20 0
+vertex 478 20 51
+vertex 470 20 51
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 470 28 0
+vertex 470 28 51
+vertex 478 28 51
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 470 28 0
+vertex 478 28 51
+vertex 478 28 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 470 20 0
+vertex 470 20 51
+vertex 470 28 51
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 470 20 0
+vertex 470 28 51
+vertex 470 28 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 478 20 0
+vertex 478 28 0
+vertex 478 28 51
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 478 20 0
+vertex 478 28 51
+vertex 478 20 51
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 470 10 52
+vertex 478 10 52
+vertex 478 18 52
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 470 10 52
+vertex 478 18 52
+vertex 470 18 52
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 470 10 0
+vertex 478 10 0
+vertex 478 10 52
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 470 10 0
+vertex 478 10 52
+vertex 470 10 52
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 470 18 0
+vertex 470 18 52
+vertex 478 18 52
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 470 18 0
+vertex 478 18 52
+vertex 478 18 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 470 10 0
+vertex 470 10 52
+vertex 470 18 52
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 470 10 0
+vertex 470 18 52
+vertex 470 18 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 478 10 0
+vertex 478 18 0
+vertex 478 18 52
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 478 10 0
+vertex 478 18 52
+vertex 478 10 52
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 470 0 59
+vertex 478 0 59
+vertex 478 8 59
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 470 0 59
+vertex 478 8 59
+vertex 470 8 59
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 470 0 0
+vertex 478 0 0
+vertex 478 0 59
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 470 0 0
+vertex 478 0 59
+vertex 470 0 59
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 470 8 0
+vertex 470 8 59
+vertex 478 8 59
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 470 8 0
+vertex 478 8 59
+vertex 478 8 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 470 0 0
+vertex 470 0 59
+vertex 470 8 59
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 470 0 0
+vertex 470 8 59
+vertex 470 8 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 478 0 0
+vertex 478 8 0
+vertex 478 8 59
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 478 0 0
+vertex 478 8 59
+vertex 478 0 59
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 480 60 89
+vertex 488 60 89
+vertex 488 68 89
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 480 60 89
+vertex 488 68 89
+vertex 480 68 89
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 480 60 0
+vertex 488 60 0
+vertex 488 60 89
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 480 60 0
+vertex 488 60 89
+vertex 480 60 89
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 480 68 0
+vertex 480 68 89
+vertex 488 68 89
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 480 68 0
+vertex 488 68 89
+vertex 488 68 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 480 60 0
+vertex 480 60 89
+vertex 480 68 89
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 480 60 0
+vertex 480 68 89
+vertex 480 68 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 488 60 0
+vertex 488 68 0
+vertex 488 68 89
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 488 60 0
+vertex 488 68 89
+vertex 488 60 89
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 480 50 109
+vertex 488 50 109
+vertex 488 58 109
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 480 50 109
+vertex 488 58 109
+vertex 480 58 109
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 480 50 0
+vertex 488 50 0
+vertex 488 50 109
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 480 50 0
+vertex 488 50 109
+vertex 480 50 109
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 480 58 0
+vertex 480 58 109
+vertex 488 58 109
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 480 58 0
+vertex 488 58 109
+vertex 488 58 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 480 50 0
+vertex 480 50 109
+vertex 480 58 109
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 480 50 0
+vertex 480 58 109
+vertex 480 58 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 488 50 0
+vertex 488 58 0
+vertex 488 58 109
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 488 50 0
+vertex 488 58 109
+vertex 488 50 109
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 480 40 86
+vertex 488 40 86
+vertex 488 48 86
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 480 40 86
+vertex 488 48 86
+vertex 480 48 86
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 480 40 0
+vertex 488 40 0
+vertex 488 40 86
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 480 40 0
+vertex 488 40 86
+vertex 480 40 86
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 480 48 0
+vertex 480 48 86
+vertex 488 48 86
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 480 48 0
+vertex 488 48 86
+vertex 488 48 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 480 40 0
+vertex 480 40 86
+vertex 480 48 86
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 480 40 0
+vertex 480 48 86
+vertex 480 48 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 488 40 0
+vertex 488 48 0
+vertex 488 48 86
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 488 40 0
+vertex 488 48 86
+vertex 488 40 86
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 480 30 59
+vertex 488 30 59
+vertex 488 38 59
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 480 30 59
+vertex 488 38 59
+vertex 480 38 59
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 480 30 0
+vertex 488 30 0
+vertex 488 30 59
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 480 30 0
+vertex 488 30 59
+vertex 480 30 59
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 480 38 0
+vertex 480 38 59
+vertex 488 38 59
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 480 38 0
+vertex 488 38 59
+vertex 488 38 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 480 30 0
+vertex 480 30 59
+vertex 480 38 59
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 480 30 0
+vertex 480 38 59
+vertex 480 38 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 488 30 0
+vertex 488 38 0
+vertex 488 38 59
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 488 30 0
+vertex 488 38 59
+vertex 488 30 59
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 480 20 76
+vertex 488 20 76
+vertex 488 28 76
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 480 20 76
+vertex 488 28 76
+vertex 480 28 76
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 480 20 0
+vertex 488 20 0
+vertex 488 20 76
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 480 20 0
+vertex 488 20 76
+vertex 480 20 76
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 480 28 0
+vertex 480 28 76
+vertex 488 28 76
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 480 28 0
+vertex 488 28 76
+vertex 488 28 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 480 20 0
+vertex 480 20 76
+vertex 480 28 76
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 480 20 0
+vertex 480 28 76
+vertex 480 28 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 488 20 0
+vertex 488 28 0
+vertex 488 28 76
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 488 20 0
+vertex 488 28 76
+vertex 488 20 76
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 480 10 64
+vertex 488 10 64
+vertex 488 18 64
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 480 10 64
+vertex 488 18 64
+vertex 480 18 64
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 480 10 0
+vertex 488 10 0
+vertex 488 10 64
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 480 10 0
+vertex 488 10 64
+vertex 480 10 64
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 480 18 0
+vertex 480 18 64
+vertex 488 18 64
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 480 18 0
+vertex 488 18 64
+vertex 488 18 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 480 10 0
+vertex 480 10 64
+vertex 480 18 64
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 480 10 0
+vertex 480 18 64
+vertex 480 18 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 488 10 0
+vertex 488 18 0
+vertex 488 18 64
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 488 10 0
+vertex 488 18 64
+vertex 488 10 64
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 480 0 91
+vertex 488 0 91
+vertex 488 8 91
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 480 0 91
+vertex 488 8 91
+vertex 480 8 91
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 480 0 0
+vertex 488 0 0
+vertex 488 0 91
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 480 0 0
+vertex 488 0 91
+vertex 480 0 91
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 480 8 0
+vertex 480 8 91
+vertex 488 8 91
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 480 8 0
+vertex 488 8 91
+vertex 488 8 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 480 0 0
+vertex 480 0 91
+vertex 480 8 91
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 480 0 0
+vertex 480 8 91
+vertex 480 8 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 488 0 0
+vertex 488 8 0
+vertex 488 8 91
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 488 0 0
+vertex 488 8 91
+vertex 488 0 91
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 490 60 64
+vertex 498 60 64
+vertex 498 68 64
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 490 60 64
+vertex 498 68 64
+vertex 490 68 64
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 490 60 0
+vertex 498 60 0
+vertex 498 60 64
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 490 60 0
+vertex 498 60 64
+vertex 490 60 64
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 490 68 0
+vertex 490 68 64
+vertex 498 68 64
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 490 68 0
+vertex 498 68 64
+vertex 498 68 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 490 60 0
+vertex 490 60 64
+vertex 490 68 64
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 490 60 0
+vertex 490 68 64
+vertex 490 68 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 498 60 0
+vertex 498 68 0
+vertex 498 68 64
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 498 60 0
+vertex 498 68 64
+vertex 498 60 64
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 490 50 55
+vertex 498 50 55
+vertex 498 58 55
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 490 50 55
+vertex 498 58 55
+vertex 490 58 55
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 490 50 0
+vertex 498 50 0
+vertex 498 50 55
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 490 50 0
+vertex 498 50 55
+vertex 490 50 55
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 490 58 0
+vertex 490 58 55
+vertex 498 58 55
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 490 58 0
+vertex 498 58 55
+vertex 498 58 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 490 50 0
+vertex 490 50 55
+vertex 490 58 55
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 490 50 0
+vertex 490 58 55
+vertex 490 58 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 498 50 0
+vertex 498 58 0
+vertex 498 58 55
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 498 50 0
+vertex 498 58 55
+vertex 498 50 55
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 490 40 104
+vertex 498 40 104
+vertex 498 48 104
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 490 40 104
+vertex 498 48 104
+vertex 490 48 104
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 490 40 0
+vertex 498 40 0
+vertex 498 40 104
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 490 40 0
+vertex 498 40 104
+vertex 490 40 104
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 490 48 0
+vertex 490 48 104
+vertex 498 48 104
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 490 48 0
+vertex 498 48 104
+vertex 498 48 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 490 40 0
+vertex 490 40 104
+vertex 490 48 104
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 490 40 0
+vertex 490 48 104
+vertex 490 48 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 498 40 0
+vertex 498 48 0
+vertex 498 48 104
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 498 40 0
+vertex 498 48 104
+vertex 498 40 104
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 490 30 92
+vertex 498 30 92
+vertex 498 38 92
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 490 30 92
+vertex 498 38 92
+vertex 490 38 92
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 490 30 0
+vertex 498 30 0
+vertex 498 30 92
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 490 30 0
+vertex 498 30 92
+vertex 490 30 92
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 490 38 0
+vertex 490 38 92
+vertex 498 38 92
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 490 38 0
+vertex 498 38 92
+vertex 498 38 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 490 30 0
+vertex 490 30 92
+vertex 490 38 92
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 490 30 0
+vertex 490 38 92
+vertex 490 38 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 498 30 0
+vertex 498 38 0
+vertex 498 38 92
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 498 30 0
+vertex 498 38 92
+vertex 498 30 92
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 490 20 130
+vertex 498 20 130
+vertex 498 28 130
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 490 20 130
+vertex 498 28 130
+vertex 490 28 130
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 490 20 0
+vertex 498 20 0
+vertex 498 20 130
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 490 20 0
+vertex 498 20 130
+vertex 490 20 130
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 490 28 0
+vertex 490 28 130
+vertex 498 28 130
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 490 28 0
+vertex 498 28 130
+vertex 498 28 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 490 20 0
+vertex 490 20 130
+vertex 490 28 130
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 490 20 0
+vertex 490 28 130
+vertex 490 28 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 498 20 0
+vertex 498 28 0
+vertex 498 28 130
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 498 20 0
+vertex 498 28 130
+vertex 498 20 130
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 490 10 103
+vertex 498 10 103
+vertex 498 18 103
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 490 10 103
+vertex 498 18 103
+vertex 490 18 103
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 490 10 0
+vertex 498 10 0
+vertex 498 10 103
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 490 10 0
+vertex 498 10 103
+vertex 490 10 103
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 490 18 0
+vertex 490 18 103
+vertex 498 18 103
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 490 18 0
+vertex 498 18 103
+vertex 498 18 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 490 10 0
+vertex 490 10 103
+vertex 490 18 103
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 490 10 0
+vertex 490 18 103
+vertex 490 18 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 498 10 0
+vertex 498 18 0
+vertex 498 18 103
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 498 10 0
+vertex 498 18 103
+vertex 498 10 103
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 490 0 67
+vertex 498 0 67
+vertex 498 8 67
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 490 0 67
+vertex 498 8 67
+vertex 490 8 67
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 490 0 0
+vertex 498 0 0
+vertex 498 0 67
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 490 0 0
+vertex 498 0 67
+vertex 490 0 67
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 490 8 0
+vertex 490 8 67
+vertex 498 8 67
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 490 8 0
+vertex 498 8 67
+vertex 498 8 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 490 0 0
+vertex 490 0 67
+vertex 490 8 67
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 490 0 0
+vertex 490 8 67
+vertex 490 8 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 498 0 0
+vertex 498 8 0
+vertex 498 8 67
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 498 0 0
+vertex 498 8 67
+vertex 498 0 67
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 500 60 64
+vertex 508 60 64
+vertex 508 68 64
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 500 60 64
+vertex 508 68 64
+vertex 500 68 64
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 500 60 0
+vertex 508 60 0
+vertex 508 60 64
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 500 60 0
+vertex 508 60 64
+vertex 500 60 64
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 500 68 0
+vertex 500 68 64
+vertex 508 68 64
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 500 68 0
+vertex 508 68 64
+vertex 508 68 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 500 60 0
+vertex 500 60 64
+vertex 500 68 64
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 500 60 0
+vertex 500 68 64
+vertex 500 68 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 508 60 0
+vertex 508 68 0
+vertex 508 68 64
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 508 60 0
+vertex 508 68 64
+vertex 508 60 64
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 500 50 54
+vertex 508 50 54
+vertex 508 58 54
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 500 50 54
+vertex 508 58 54
+vertex 500 58 54
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 500 50 0
+vertex 508 50 0
+vertex 508 50 54
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 500 50 0
+vertex 508 50 54
+vertex 500 50 54
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 500 58 0
+vertex 500 58 54
+vertex 508 58 54
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 500 58 0
+vertex 508 58 54
+vertex 508 58 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 500 50 0
+vertex 500 50 54
+vertex 500 58 54
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 500 50 0
+vertex 500 58 54
+vertex 500 58 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 508 50 0
+vertex 508 58 0
+vertex 508 58 54
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 508 50 0
+vertex 508 58 54
+vertex 508 50 54
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 500 40 47
+vertex 508 40 47
+vertex 508 48 47
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 500 40 47
+vertex 508 48 47
+vertex 500 48 47
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 500 40 0
+vertex 508 40 0
+vertex 508 40 47
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 500 40 0
+vertex 508 40 47
+vertex 500 40 47
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 500 48 0
+vertex 500 48 47
+vertex 508 48 47
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 500 48 0
+vertex 508 48 47
+vertex 508 48 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 500 40 0
+vertex 500 40 47
+vertex 500 48 47
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 500 40 0
+vertex 500 48 47
+vertex 500 48 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 508 40 0
+vertex 508 48 0
+vertex 508 48 47
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 508 40 0
+vertex 508 48 47
+vertex 508 40 47
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 500 30 39
+vertex 508 30 39
+vertex 508 38 39
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 500 30 39
+vertex 508 38 39
+vertex 500 38 39
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 500 30 0
+vertex 508 30 0
+vertex 508 30 39
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 500 30 0
+vertex 508 30 39
+vertex 500 30 39
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 500 38 0
+vertex 500 38 39
+vertex 508 38 39
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 500 38 0
+vertex 508 38 39
+vertex 508 38 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 500 30 0
+vertex 500 30 39
+vertex 500 38 39
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 500 30 0
+vertex 500 38 39
+vertex 500 38 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 508 30 0
+vertex 508 38 0
+vertex 508 38 39
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 508 30 0
+vertex 508 38 39
+vertex 508 30 39
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 500 20 42
+vertex 508 20 42
+vertex 508 28 42
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 500 20 42
+vertex 508 28 42
+vertex 500 28 42
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 500 20 0
+vertex 508 20 0
+vertex 508 20 42
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 500 20 0
+vertex 508 20 42
+vertex 500 20 42
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 500 28 0
+vertex 500 28 42
+vertex 508 28 42
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 500 28 0
+vertex 508 28 42
+vertex 508 28 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 500 20 0
+vertex 500 20 42
+vertex 500 28 42
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 500 20 0
+vertex 500 28 42
+vertex 500 28 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 508 20 0
+vertex 508 28 0
+vertex 508 28 42
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 508 20 0
+vertex 508 28 42
+vertex 508 20 42
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 500 10 34
+vertex 508 10 34
+vertex 508 18 34
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 500 10 34
+vertex 508 18 34
+vertex 500 18 34
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 500 10 0
+vertex 508 10 0
+vertex 508 10 34
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 500 10 0
+vertex 508 10 34
+vertex 500 10 34
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 500 18 0
+vertex 500 18 34
+vertex 508 18 34
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 500 18 0
+vertex 508 18 34
+vertex 508 18 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 500 10 0
+vertex 500 10 34
+vertex 500 18 34
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 500 10 0
+vertex 500 18 34
+vertex 500 18 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 508 10 0
+vertex 508 18 0
+vertex 508 18 34
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 508 10 0
+vertex 508 18 34
+vertex 508 10 34
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 500 0 50
+vertex 508 0 50
+vertex 508 8 50
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 500 0 50
+vertex 508 8 50
+vertex 500 8 50
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 500 0 0
+vertex 508 0 0
+vertex 508 0 50
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 500 0 0
+vertex 508 0 50
+vertex 500 0 50
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 500 8 0
+vertex 500 8 50
+vertex 508 8 50
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 500 8 0
+vertex 508 8 50
+vertex 508 8 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 500 0 0
+vertex 500 0 50
+vertex 500 8 50
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 500 0 0
+vertex 500 8 50
+vertex 500 8 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 508 0 0
+vertex 508 8 0
+vertex 508 8 50
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 508 0 0
+vertex 508 8 50
+vertex 508 0 50
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 510 60 35
+vertex 518 60 35
+vertex 518 68 35
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 510 60 35
+vertex 518 68 35
+vertex 510 68 35
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 510 60 0
+vertex 518 60 0
+vertex 518 60 35
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 510 60 0
+vertex 518 60 35
+vertex 510 60 35
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 510 68 0
+vertex 510 68 35
+vertex 518 68 35
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 510 68 0
+vertex 518 68 35
+vertex 518 68 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 510 60 0
+vertex 510 60 35
+vertex 510 68 35
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 510 60 0
+vertex 510 68 35
+vertex 510 68 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 518 60 0
+vertex 518 68 0
+vertex 518 68 35
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 518 60 0
+vertex 518 68 35
+vertex 518 60 35
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 510 50 68
+vertex 518 50 68
+vertex 518 58 68
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 510 50 68
+vertex 518 58 68
+vertex 510 58 68
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 510 50 0
+vertex 518 50 0
+vertex 518 50 68
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 510 50 0
+vertex 518 50 68
+vertex 510 50 68
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 510 58 0
+vertex 510 58 68
+vertex 518 58 68
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 510 58 0
+vertex 518 58 68
+vertex 518 58 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 510 50 0
+vertex 510 50 68
+vertex 510 58 68
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 510 50 0
+vertex 510 58 68
+vertex 510 58 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 518 50 0
+vertex 518 58 0
+vertex 518 58 68
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 518 50 0
+vertex 518 58 68
+vertex 518 50 68
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 510 40 46
+vertex 518 40 46
+vertex 518 48 46
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 510 40 46
+vertex 518 48 46
+vertex 510 48 46
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 510 40 0
+vertex 518 40 0
+vertex 518 40 46
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 510 40 0
+vertex 518 40 46
+vertex 510 40 46
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 510 48 0
+vertex 510 48 46
+vertex 518 48 46
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 510 48 0
+vertex 518 48 46
+vertex 518 48 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 510 40 0
+vertex 510 40 46
+vertex 510 48 46
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 510 40 0
+vertex 510 48 46
+vertex 510 48 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 518 40 0
+vertex 518 48 0
+vertex 518 48 46
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 518 40 0
+vertex 518 48 46
+vertex 518 40 46
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 510 30 41
+vertex 518 30 41
+vertex 518 38 41
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 510 30 41
+vertex 518 38 41
+vertex 510 38 41
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 510 30 0
+vertex 518 30 0
+vertex 518 30 41
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 510 30 0
+vertex 518 30 41
+vertex 510 30 41
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 510 38 0
+vertex 510 38 41
+vertex 518 38 41
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 510 38 0
+vertex 518 38 41
+vertex 518 38 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 510 30 0
+vertex 510 30 41
+vertex 510 38 41
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 510 30 0
+vertex 510 38 41
+vertex 510 38 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 518 30 0
+vertex 518 38 0
+vertex 518 38 41
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 518 30 0
+vertex 518 38 41
+vertex 518 30 41
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 510 20 74
+vertex 518 20 74
+vertex 518 28 74
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 510 20 74
+vertex 518 28 74
+vertex 510 28 74
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 510 20 0
+vertex 518 20 0
+vertex 518 20 74
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 510 20 0
+vertex 518 20 74
+vertex 510 20 74
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 510 28 0
+vertex 510 28 74
+vertex 518 28 74
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 510 28 0
+vertex 518 28 74
+vertex 518 28 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 510 20 0
+vertex 510 20 74
+vertex 510 28 74
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 510 20 0
+vertex 510 28 74
+vertex 510 28 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 518 20 0
+vertex 518 28 0
+vertex 518 28 74
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 518 20 0
+vertex 518 28 74
+vertex 518 20 74
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 510 10 63
+vertex 518 10 63
+vertex 518 18 63
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 510 10 63
+vertex 518 18 63
+vertex 510 18 63
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 510 10 0
+vertex 518 10 0
+vertex 518 10 63
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 510 10 0
+vertex 518 10 63
+vertex 510 10 63
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 510 18 0
+vertex 510 18 63
+vertex 518 18 63
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 510 18 0
+vertex 518 18 63
+vertex 518 18 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 510 10 0
+vertex 510 10 63
+vertex 510 18 63
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 510 10 0
+vertex 510 18 63
+vertex 510 18 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 518 10 0
+vertex 518 18 0
+vertex 518 18 63
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 518 10 0
+vertex 518 18 63
+vertex 518 10 63
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 510 0 60
+vertex 518 0 60
+vertex 518 8 60
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 510 0 60
+vertex 518 8 60
+vertex 510 8 60
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 510 0 0
+vertex 518 0 0
+vertex 518 0 60
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 510 0 0
+vertex 518 0 60
+vertex 510 0 60
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 510 8 0
+vertex 510 8 60
+vertex 518 8 60
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 510 8 0
+vertex 518 8 60
+vertex 518 8 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 510 0 0
+vertex 510 0 60
+vertex 510 8 60
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 510 0 0
+vertex 510 8 60
+vertex 510 8 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 518 0 0
+vertex 518 8 0
+vertex 518 8 60
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 518 0 0
+vertex 518 8 60
+vertex 518 0 60
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 520 60 68
+vertex 528 60 68
+vertex 528 68 68
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 520 60 68
+vertex 528 68 68
+vertex 520 68 68
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 520 60 0
+vertex 528 60 0
+vertex 528 60 68
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 520 60 0
+vertex 528 60 68
+vertex 520 60 68
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 520 68 0
+vertex 520 68 68
+vertex 528 68 68
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 520 68 0
+vertex 528 68 68
+vertex 528 68 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 520 60 0
+vertex 520 60 68
+vertex 520 68 68
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 520 60 0
+vertex 520 68 68
+vertex 520 68 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 528 60 0
+vertex 528 68 0
+vertex 528 68 68
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 528 60 0
+vertex 528 68 68
+vertex 528 60 68
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 520 50 78
+vertex 528 50 78
+vertex 528 58 78
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 520 50 78
+vertex 528 58 78
+vertex 520 58 78
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 520 50 0
+vertex 528 50 0
+vertex 528 50 78
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 520 50 0
+vertex 528 50 78
+vertex 520 50 78
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 520 58 0
+vertex 520 58 78
+vertex 528 58 78
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 520 58 0
+vertex 528 58 78
+vertex 528 58 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 520 50 0
+vertex 520 50 78
+vertex 520 58 78
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 520 50 0
+vertex 520 58 78
+vertex 520 58 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 528 50 0
+vertex 528 58 0
+vertex 528 58 78
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 528 50 0
+vertex 528 58 78
+vertex 528 50 78
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 520 40 113
+vertex 528 40 113
+vertex 528 48 113
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 520 40 113
+vertex 528 48 113
+vertex 520 48 113
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 520 40 0
+vertex 528 40 0
+vertex 528 40 113
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 520 40 0
+vertex 528 40 113
+vertex 520 40 113
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 520 48 0
+vertex 520 48 113
+vertex 528 48 113
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 520 48 0
+vertex 528 48 113
+vertex 528 48 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 520 40 0
+vertex 520 40 113
+vertex 520 48 113
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 520 40 0
+vertex 520 48 113
+vertex 520 48 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 528 40 0
+vertex 528 48 0
+vertex 528 48 113
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 528 40 0
+vertex 528 48 113
+vertex 528 40 113
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 520 30 76
+vertex 528 30 76
+vertex 528 38 76
+endloop
+endfacet
+facet normal 0 0 1
+outer loop
+vertex 520 30 76
+vertex 528 38 76
+vertex 520 38 76
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 520 30 0
+vertex 528 30 0
+vertex 528 30 76
+endloop
+endfacet
+facet normal 0 -1 0
+outer loop
+vertex 520 30 0
+vertex 528 30 76
+vertex 520 30 76
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 520 38 0
+vertex 520 38 76
+vertex 528 38 76
+endloop
+endfacet
+facet normal 0 1 0
+outer loop
+vertex 520 38 0
+vertex 528 38 76
+vertex 528 38 0
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 520 30 0
+vertex 520 30 76
+vertex 520 38 76
+endloop
+endfacet
+facet normal -1 0 0
+outer loop
+vertex 520 30 0
+vertex 520 38 76
+vertex 520 38 0
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 528 30 0
+vertex 528 38 0
+vertex 528 38 76
+endloop
+endfacet
+facet normal 1 0 0
+outer loop
+vertex 528 30 0
+vertex 528 38 76
+vertex 528 30 76
+endloop
+endfacet
+endsolid skyline
+```
+
+<!-- SKYLINE_STL_END -->
+
+<sub>[Open the model on its own page](https://github.com/yasumorishima/yasumorishima/blob/main/assets/skyline.stl), or 3D-print it</sub>
 
 **Jump to** — [Civic tech](#️-civic-tech) · [Robotics](#-robotics--embedded) · [3D cities](#️-3d-cities) · [Baseball websites](#-baseball-websites) · [Baseball analytics](#-baseball-analytics) · [Realtime open data](#-realtime-open-data) · [Document OCR](#-document-ocr) · [Open source](#-open-source-contributions) · [Competitions](#-data--competitions) · [Mobile and web apps](#-mobile--web-apps) · [PyPI](#-pypi-packages) · [Learning projects](#-learning-projects) · [Tech stack](#️-tech-stack) · [Career](#-career) · [Patents](#-patents) · [Contact](#-contact--blog)
 
