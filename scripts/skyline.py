@@ -188,13 +188,13 @@ def inline_stl(cal: dict) -> str:
 
     weeks = cal["weeks"]
     peak = max(d["contributionCount"] for w in weeks for d in w["contributionDays"])
-    box(-8, -8, -10, len(weeks) * 10 + 6, 76, 0)
+    box(-3, -3, -4, len(weeks) * 4 + 2, 30, 0)
     for wi, week in enumerate(weeks):
         for d in week["contributionDays"]:
             if d["contributionCount"]:
-                x, y = wi * 10, (6 - d["weekday"]) * 10
-                top = max(4, round(_level(d["contributionCount"], peak) * 130))
-                box(x, y, 0, x + 8, y + 8, top)
+                x, y = wi * 4, (6 - d["weekday"]) * 4
+                top = max(2, round(_level(d["contributionCount"], peak) * 52))
+                box(x, y, 0, x + 3, y + 3, top)
     return "\n".join(out + ["endsolid skyline"])
 
 
