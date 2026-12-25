@@ -24188,7 +24188,7 @@ Also in baseball-cv: [comparison with professional players](https://github.com/y
 <td><a href="https://github.com/yasumorishima/hormuz-ship-tracker"><img src="https://raw.githubusercontent.com/yasumorishima/hormuz-ship-tracker/master/docs/screenshot.png" width="420"></a></td>
 </tr>
 <tr>
-<td>Forecasting the first (isolated) mainshock: honest AUC 0.778, goal 0.90 + monitoring dashboard</td>
+<td>Telling Japan's first (isolated) mainshocks from quiet days: AUC 0.781, goal 0.90 + monitoring dashboard</td>
 <td>Vessel tracking via AIS + Sentinel-1 radar, all on GitHub Actions · <a href="https://yasumorishima.github.io/hormuz-ship-tracker/">map</a></td>
 </tr>
 </table>
@@ -24204,14 +24204,14 @@ Also in baseball-cv: [comparison with professional players](https://github.com/y
 <details>
 <summary>Evaluation and the Kumamoto InSAR result</summary>
 
-| Sudden (isolated) mainshocks, 2,280 cells | AUC |
+| Japan's first (isolated) M5+ mainshocks against quiet days | AUC |
 | --- | --- |
-| honest axis (headline; dropped rows as negatives) | **0.778** |
-| main SUDDEN-ALL axis (verdicts read here) | 0.787 |
-| climatology alone (main axis) | 0.753 |
+| 2003-2024, every quiet day counted | **0.781** |
+| 2025-2026, two years that played no part in building the model | 0.790 (0.746-0.829) |
+| map of where quakes happened before, alone (1998-2024) | 0.759 |
 
-- **Target**: the first earthquake, an isolated M≥6 with nothing larger before it; goal AUC 0.90 (0.122 to go). Older 0.90-0.92 figures were pooled with aftershocks and are not sudden-mainshock skill
-- **Evaluation**: walk-forward, 37 windows, 1989–2026, plus a pre-1990 arena; 68 non-catalogue pilot groups read since round 960, none at the gate yet; prospective tests on 2027+ windows
+- **Target**: the first earthquake, an isolated M5+ with nothing as large before it nearby; goal AUC 0.90. Until 2026-12 the test ran worldwide on M6+ (0.778); that is a past record. Older 0.90-0.92 figures were pooled with aftershocks and are not sudden-mainshock skill
+- **Evaluation**: tested year by year with only the years before each test, on the Japan Meteorological Agency catalogue. Research, not a warning service
 - **Rules**: pre-registered, frozen scripts, compared against permutation floors — [RESEARCH-LOG.md](https://github.com/yasumorishima/japan-geohazard-monitor/blob/master/RESEARCH-LOG.md)
 - **Data**: public HF dataset, weekly CI; licensed inputs in [geohazard-restricted-inputs](https://github.com/yasumorishima/geohazard-restricted-inputs) 🔒 *(private, licensed inputs)*
 - **InSAR**: 2026 Kumamoto M7.1 displacement from Sentinel-1 ([details](https://github.com/yasumorishima/japan-geohazard-monitor/tree/master/research/kumamoto2026_insar))
@@ -24223,8 +24223,8 @@ Also in baseball-cv: [comparison with professional players](https://github.com/y
 <details>
 <summary>What is collected, and what is withheld</summary>
 
-- **27 sources, 79,394 records** in one schema, rebuilt daily
-- **Only what licences allow is published** (40,241 records) — [docs/licenses.md](https://github.com/yasumorishima/japan-wildlife-sightings/blob/main/docs/licenses.md)
+- **40 sources, about 103,000 records** in one schema (2026-12), rebuilt daily
+- **Only what licences allow is published** (about 56,800 records, 2026-12) — [docs/licenses.md](https://github.com/yasumorishima/japan-wildlife-sightings/blob/main/docs/licenses.md)
 - **Map**: MapLibre GL JS over GSI tiles, no external CDN
 
 </details>
@@ -24458,7 +24458,9 @@ PR review: CodeRabbit ([coderabbit](https://github.com/yasumorishima/coderabbit)
 
 🔗 **[signate-comp](https://github.com/yasumorishima/signate-comp)** 🔒 *(private, competition code)* · **Tooling:** [signate-deploy](https://github.com/yasumorishima/signate-deploy) (submit via GitHub Actions) · [signate-wandb-sync](https://github.com/yasumorishima/signate-wandb-sync) (scores to W&B)
 
-**Active:** 5th Air Combat AI Challenge (to 2026-12-04) · 3rd MLIT Geospatial Data Challenge — foot-traffic forecasting for new stores (to 2027-01-12)
+**Active:** 3rd MLIT Geospatial Data Challenge — foot-traffic forecasting for new stores (to 2027-01-12)
+
+**Finished 2026:** 5th Air Combat AI Challenge
 
 </details>
 
