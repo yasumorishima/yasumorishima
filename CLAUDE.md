@@ -18,7 +18,8 @@ GitHub profile repository. `README.md` is what appears on https://github.com/yas
 
 - `.github/workflows/update-profile.yml` runs `scripts/update_readme.py` daily and whenever `config.json` or `scripts/skyline.py` is pushed. It updates the stats in `README.md` and commits them to `main`.
 - `scripts/dashboard.py` generates `assets/dashboard-{light,dark}.svg`.
-- `scripts/skyline.py` generates `assets/skyline-{light,dark}.svg` daily and, on Mondays, `assets/skyline.stl` and the ```` ```stl ```` block between the `SKYLINE_STL` markers of `README.md` (the model GitHub lets visitors turn; about 300 KB of text, so search the README instead of reading it whole; GitHub cuts a README off at 500 KiB), from the contribution calendar. `scripts/pitch3d.py` makes `assets/cards/pitch3d.gif` and is run by hand.
+- `scripts/skyline.py` generates `assets/skyline-{light,dark}.svg` daily from the contribution calendar. `scripts/pitch3d.py` makes `assets/cards/pitch3d.gif` and is run by hand.
+- Do not put the skyline back as a rotatable STL model: the owner rejected how it looks in the GitHub viewer (2026-12-25).
 - Competition ranks: add an entry to `competition_ranks` in `config.json`, and put the matching `RANK_*` marker in the README.
 
 ## Workflow
