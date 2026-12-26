@@ -485,7 +485,7 @@ Getting data out of documents (PDFs, scans, images), one topic per folder. Self-
 
 | Topic | Status |
 | --- | --- |
-| [glyph-table](https://github.com/yasumorishima/document-extraction-lab/tree/main/topics/glyph-table): PDFs whose text cannot be copied | evaluated against OCR, 4 Claude models and two related OSS tools on self-made samples and a real monthly report: **0 silent errors**, unknown shapes flagged with "?" |
+| [glyph-table](https://github.com/yasumorishima/document-extraction-lab/tree/main/topics/glyph-table): PDFs whose text cannot be copied | evaluated against OCR, 4 Claude models and two related OSS tools on self-made samples and a real monthly report, then read more than ten public statistics reports. On 404 unread pages: **0 silent errors, 2.4% left as "?"**. Later reports with other layouts did show misreads; the causes were fixed ([details, Japanese](https://github.com/yasumorishima/document-extraction-lab/blob/main/topics/glyph-table/results/font-2026-12.md)) |
 
 Reported upstream (2026-11): [pdf-glyph-mapping #10](https://github.com/shreevatsa/pdf-glyph-mapping/issues/10#issuecomment-7093906215) · [CUNY pdf-accessibility-app #92](https://github.com/CUNY-AI-Lab/pdf-accessibility-app/issues/92) and [#93](https://github.com/CUNY-AI-Lab/pdf-accessibility-app/issues/93) (both addressed by the maintainers) · [docling #2963](https://github.com/docling-project/docling/issues/2963#issuecomment-7120958919) ([follow-up](https://github.com/docling-project/docling/issues/2963#issuecomment-7247746464))
 
@@ -502,7 +502,7 @@ Characters drawn as vector outlines, so there is no text to copy. The usual answ
 | Hallucination | **none**: only characters in the table come out; an unknown shape stays unassigned |
 | Not "no errors" | a wrong table entry repeats every run (one unchecked entry: 200 silent errors in 11 months), so drafts from 4 models are compared and a person checks only where they disagree (11% of entries) |
 | Thin data | characters seen only a few times are named, so they get checked by eye |
-| Measured | self-made samples (17 conditions, English/Japanese) and a real government monthly report: **0 silent errors**; full-page OCR misread thousands ([results](https://github.com/yasumorishima/document-extraction-lab/tree/main/topics/glyph-table/results)) |
+| Measured | self-made samples (17 conditions, English/Japanese) and a real government monthly report: **0 silent errors**; full-page OCR misread thousands. Not a promise for every report: later ones had 1,859 misreads on 215 pages (a comma, a chart marker); after the fix, 1,437 → 0 on 118 other unread pages of the same kinds of reports ([results](https://github.com/yasumorishima/document-extraction-lab/tree/main/topics/glyph-table/results)) |
 | vs. generative AI | top models also read the real report without errors; the difference is cost per page and the same answer every run |
 
 </details>
