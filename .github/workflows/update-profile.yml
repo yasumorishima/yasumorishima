@@ -44,21 +44,26 @@ jobs:
           echo '{"username":"'"$KAGGLE_USERNAME"'","key":"'"$KAGGLE_KEY"'"}' > ~/.kaggle/kaggle.json
           chmod 600 ~/.kaggle/kaggle.json
 
-      - name: Update README stats
+      # The numbers are rebuilt on the newest commit every time: rebasing a stats commit
+      # over another one always conflicts, because both change the same lines.
+      - name: Update README stats, commit and push
         env:
           GH_TOKEN: ${{ github.token }}
           CROSS_REPO_PAT: ${{ secrets.CROSS_REPO_PAT }}
-        run: python scripts/update_readme.py
-
-      - name: Commit and push if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add README.md assets
-          if git diff --cached --quiet; then
-            echo "No changes to commit"
-          else
+          for try in 1 2 3; do
+            git fetch origin "$GITHUB_REF_NAME"
+            git reset --hard FETCH_HEAD
+            python scripts/update_readme.py
+            git add README.md assets
+            if git diff --cached --quiet; then
+              echo "No changes to commit"
+              exit 0
+            fi
             git commit -m "docs: update profile stats $(date -u +%Y-%m-%d)"
-            git pull --rebase
-            git push
-          fi
+            if git push origin "HEAD:$GITHUB_REF_NAME"; then exit 0; fi
+            echo "The branch moved during try $try; rebuilding on the new commit"
+          done
+          exit 1
