@@ -262,8 +262,10 @@ Organised like a club's data-science group. MLB Statcast and public NPB stats, f
 |--------|-----------|----------|
 | **NPB 2026** | Final 2026 check: closer than each player's last season; not distinguishable from Marcel | [JP](https://zenn.dev/shogaku/articles/npb-bayes-integration-production) / [EN](https://dev.to/yasumorishima/adding-bayesian-ensemble-monte-carlo-to-an-npb-prediction-app-58po) |
 | **NPB 2026 Teams** | Median-wins MAE 5.83; win ranges too narrow | [Result](https://github.com/yasumorishima/npb-prediction/blob/main/data/backtest/2026_team_result.md) |
+| **NPB 2026 Foreign Arrivals** | Fixed in advance, scored once: Statcast process stats closer for the 6 hitters, not for the 9 pitchers; too few players to confirm | [Result](https://github.com/yasumorishima/npb-foreign-statcast#readme) |
 | **NPB 2021 Backtest** | MAE **10.90W** | [Repo](https://github.com/yasumorishima/npb-prediction/tree/main/research/2021-backtest) |
 | **MLB WP Engine** | Held-out 2026 Brier 0.158 | [Live](https://yasumorishima.github.io/mlb-win-probability/) |
+| **MLB Aging Curve** | 2026 test: better than the same model without aging; not distinguishable from Marcel (2025: neither) | [Result](https://github.com/yasumorishima/baseball-bayes/blob/main/aging/RESULTS_2026.md) |
 | **Baseball MLOps** | 2026 out-of-sample: wOBA MAE .0270 (Marcel .0285) / xFIP MAE 0.449 (Marcel 0.483) | [Live](https://yasumorishima.github.io/baseball-mlops/) |
 
 </details>
