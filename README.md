@@ -658,7 +658,7 @@ PR review: CodeRabbit ([coderabbit](https://github.com/yasumorishima/coderabbit)
 <details>
 <summary>Pipeline and latest competition</summary>
 
-**[DrivenData Competitions](https://github.com/yasumorishima/drivendata-comp)** — GitHub Actions + GPU pipeline · latest: [On Top of Pasketti](https://www.drivendata.org/competitions/309/) · [drivendata-private](https://github.com/yasumorishima/drivendata-private) 🔒 *(private, working notes)*
+**[DrivenData Competitions](https://github.com/yasumorishima/drivendata-comp)** — GitHub Actions + GPU pipeline · now: Where the Wild Features Are · [drivendata-private](https://github.com/yasumorishima/drivendata-private) 🔒 *(private, working notes)*
 
 </details>
 
