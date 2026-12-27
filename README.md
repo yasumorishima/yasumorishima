@@ -539,7 +539,7 @@ Characters drawn as vector outlines, so there is no text to copy. The usual answ
 | **hotosm/openaerialmap** | [#289](https://github.com/hotosm/openaerialmap/pull/289) | STAC ingester dropping the wrong record |
 | **apache/fineract-backoffice-ui** | [#321](https://github.com/apache/fineract-backoffice-ui/pull/321) | Accounting screen translations |
 | **daisy/MathCAT** | [#665](https://github.com/daisy/MathCAT/pull/665) | Chemistry assertions that could never fail |
-| **daisy/MathCAT** | <!-- MATHCAT_JA_START -->[#720-1410](https://github.com/daisy/MathCAT/pull/1410) | Japanese speech rules, 126 merged PRs<!-- MATHCAT_JA_END -->, now in main ([#936](https://github.com/daisy/MathCAT/pull/936)) |
+| **daisy/MathCAT** | <!-- MATHCAT_JA_START -->[#720-1459](https://github.com/daisy/MathCAT/pull/1459) | Japanese speech rules, 127 merged PRs<!-- MATHCAT_JA_END -->, now in main ([#936](https://github.com/daisy/MathCAT/pull/936)) |
 | **daisy/MathCAT** | [#746](https://github.com/daisy/MathCAT/pull/746) | Japanese navigation announcements for blind readers |
 | **PHPOffice/PHPPresentation** | [#897](https://github.com/PHPOffice/PHPPresentation/pull/897) | PHP 8.4/8.5 static analysis, 144 findings fixed |
 | **project-inclusive/OpenFisca-Japan** | [#479-484](https://github.com/project-inclusive/OpenFisca-Japan/pull/479) | Six welfare benefits added |
@@ -586,7 +586,7 @@ PR review: CodeRabbit ([coderabbit](https://github.com/yasumorishima/coderabbit)
 
 **Kaggle:** <!-- KAGGLE_COMP_STATS_START -->Notebooks Expert | 🥉 15 Bronze Notebook Medals<!-- KAGGLE_COMP_STATS_END -->
 
-**Active:** [Santa 2026](https://www.kaggle.com/competitions/santa-2026) ([search](https://github.com/yasumorishima/kaggle-competitions/tree/main/santa-2026), <!-- RANK_SANTA2026_START -->672/7722<!-- RANK_SANTA2026_END -->) · [Generalist Gaming Agent](https://www.kaggle.com/competitions/generalist-gaming-agent) ([agent](https://github.com/yasumorishima/kaggle-competitions/tree/main/gga), <!-- RANK_GGA_START -->1177/3733<!-- RANK_GGA_END -->)
+**Active:** [Santa 2026](https://www.kaggle.com/competitions/santa-2026) ([search](https://github.com/yasumorishima/kaggle-competitions/tree/main/santa-2026), <!-- RANK_SANTA2026_START -->660/7761<!-- RANK_SANTA2026_END -->) · [Generalist Gaming Agent](https://www.kaggle.com/competitions/generalist-gaming-agent) ([agent](https://github.com/yasumorishima/kaggle-competitions/tree/main/gga), <!-- RANK_GGA_START -->1190/3758<!-- RANK_GGA_END -->)
 
 **Finished 2026:** [Kaggriculture](https://www.kaggle.com/competitions/kaggriculture) ([agent](https://github.com/yasumorishima/kaggle-competitions/tree/main/kaggriculture), <!-- RANK_KAGGRICULTURE_START -->6047/10148<!-- RANK_KAGGRICULTURE_END -->) · [ROGII Wellbore Geology](https://www.kaggle.com/competitions/rogii-wellbore-geology-prediction) (<!-- RANK_ROGII_START -->2545/6125<!-- RANK_ROGII_END -->) · [PS S6E6](https://www.kaggle.com/competitions/playground-series-s6e6) (F1 0.95939) · [Stanford RNA 3D Folding 2](https://www.kaggle.com/competitions/stanford-rna-3d-folding-2) · [BirdCLEF+ 2026](https://www.kaggle.com/competitions/birdclef-2026)
 
@@ -752,17 +752,17 @@ Demo passed on a real phone (2026-09-14) · passkey issue [dfinity/internet-iden
 
 ## 🔬 Learning Projects
 
-<a href="https://iqjbc-7aaaa-aaaaj-qnnsa-cai.icp0.io/"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/sansuu-shogi-sora.gif" width="360" alt="Sansuu, Shogi &amp; Sora: an arithmetic drill, a box unfolding into its net and filling with cubes, tonight's sky and a shogi game, running on three phones"></a>
+<a href="https://iqjbc-7aaaa-aaaaj-qnnsa-cai.icp0.io/"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/sansuu-shogi-sora.gif" width="360" alt="Learning Site: an arithmetic drill, a block program where a cat catches apples, a box unfolding into its net and filling with cubes, tonight's sky and a shogi game, running on three phones"></a>
 
-**[Sansuu, Shogi & Sora](https://iqjbc-7aaaa-aaaaj-qnnsa-cai.icp0.io/)** — a free learning site for kids on the Internet Computer: arithmetic drills, 3D shapes to turn and unfold, shogi and tonight's real sky. No ads, no sign-up, records stay on the device.<br>
-<sub>こども向けの無料の学習サイト。算数ドリル・回して開ける立体・将棋・今の星空。広告なし・登録なし・記録は端末の中だけ。</sub>
+**[Learning Site](https://iqjbc-7aaaa-aaaaj-qnnsa-cai.icp0.io/)** — a free learning site for kids on the Internet Computer: arithmetic drills, block programming with step-by-step guidance, 3D shapes to turn and unfold, shogi and tonight's real sky. No ads, no sign-up, records stay on the device.<br>
+<sub>こども向けの無料の「学習サイト」。算数ドリル・ブロックをつなぐプログラミング・回して開ける立体・将棋・今の星空。広告なし・登録なし・記録は端末の中だけ。</sub>
 
 <details>
-<summary>4 projects — Sansuu, Shogi & Sora · OpenClaw Bot · alexa-rpi5 · Slide Decks</summary>
+<summary>4 projects — Learning Site · OpenClaw Bot · alexa-rpi5 · Slide Decks</summary>
 
 | Project | Description |
 |---|---|
-| **[Sansuu, Shogi & Sora](https://github.com/yasumorishima/icp-counter-learning)** | Arithmetic, 3D shapes, shogi, planetarium, toddler games · usable without sight · [Live](https://iqjbc-7aaaa-aaaaj-qnnsa-cai.icp0.io/) |
+| **[Learning Site](https://github.com/yasumorishima/icp-counter-learning)** | Arithmetic, block programming in 3 grade levels, 3D shapes, shogi, planetarium, toddler games · usable without sight · [Live](https://iqjbc-7aaaa-aaaaj-qnnsa-cai.icp0.io/) |
 | **[OpenClaw Twitter Bot](https://github.com/yasumorishima/raspi-baseball-bot)** | Pi 5 + Gemini auto-tweet bot (stopped) · [Article (JP)](https://zenn.dev/shogaku/articles/raspi-baseball-bot-openclaw-gemini) |
 | **[alexa-rpi5](https://github.com/yasumorishima/alexa-rpi5)** 🔒 | Pi 5 → Fire TV Cube control hub |
 | **[Slide Decks with Claude Code](https://github.com/yasumorishima/slide-deck-with-claude-code)** 🔒 | Notes on HTML / PDF slides with Claude Code |
