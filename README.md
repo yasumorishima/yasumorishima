@@ -13,12 +13,10 @@ Manufacturing Engineer & Data Analyst with <!-- CAREER_YEARS_START -->18<!-- CAR
   <img alt="At a glance: open-source, GitHub Actions automation, Kaggle and package metrics" src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/dashboard-light.svg">
 </picture>
 
-<a href="https://github.com/yasumorishima/yasumorishima/blob/main/assets/skyline.stl"><picture>
+<a href="https://github.com/yasumorishima?tab=repositories"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/skyline-dark.svg">
   <img alt="3D skyline of my GitHub contributions over the last year, one bar per day" src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/skyline-light.svg">
 </picture></a>
-
-<sub>🧊 [Open the 3D model](https://github.com/yasumorishima/yasumorishima/blob/main/assets/skyline.stl) — drag to rotate, or 3D-print it</sub>
 
 **Jump to** — [Civic tech](#️-civic-tech) · [Robotics](#-robotics--embedded) · [3D cities](#️-3d-cities) · [Baseball websites](#-baseball-websites) · [Baseball analytics](#-baseball-analytics) · [Realtime open data](#-realtime-open-data) · [Document OCR](#-document-ocr) · [Open source](#-open-source-contributions) · [Competitions](#-data--competitions) · [Mobile and web apps](#-mobile--web-apps) · [PyPI](#-pypi-packages) · [Learning projects](#-learning-projects) · [Tech stack](#️-tech-stack) · [Career](#-career) · [Patents](#-patents) · [Contact](#-contact--blog)
 
@@ -194,7 +192,7 @@ Write-up: [stackchan-lab](https://github.com/yasumorishima/stackchan-lab#readme)
 </tr>
 <tr>
 <td align="center" width="33%" valign="top"><a href="https://github.com/yasumorishima/mlb-bat-tracking-dashboard"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/bat.jpg" height="120" alt="Bat speed leaderboard"></a><br><b><a href="https://github.com/yasumorishima/mlb-bat-tracking-dashboard">Bat Tracking</a></b> · <a href="https://yasumorishima.github.io/mlb-bat-tracking-dashboard/">▶ App</a><br><sub>Who swings the fastest</sub></td>
-<td align="center" width="33%" valign="top"><a href="https://github.com/yasumorishima/baseball-mlops"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/mlops.jpg" height="120" alt="Baseball MLOps app"></a><br><b><a href="https://github.com/yasumorishima/baseball-mlops">Baseball MLOps</a></b> · <a href="https://yasumorishima.github.io/baseball-mlops/">▶ App</a><br><sub>Next-season forecasts, retrained automatically</sub></td>
+<td align="center" width="33%" valign="top"><a href="https://github.com/yasumorishima/baseball-mlops"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/mlops.jpg" height="120" alt="Baseball MLOps app"></a><br><b><a href="https://github.com/yasumorishima/baseball-mlops">Baseball MLOps</a></b> · <a href="https://yasumorishima.github.io/baseball-mlops/">▶ App</a><br><sub>Next-season forecasts, checked against 2026</sub></td>
 <td align="center" width="33%" valign="top"><a href="https://github.com/yasumorishima/pitching-pose-one-camera"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/pose.gif" height="120" alt="Pitching skeleton from one camera"></a><br><b><a href="https://github.com/yasumorishima/pitching-pose-one-camera">Pitching Pose</a></b><br><sub>Pitching form from one video</sub></td>
 </tr>
 </table>
@@ -262,11 +260,13 @@ Organised like a club's data-science group. MLB Statcast and public NPB stats, f
 
 | System | Key Metric | Articles |
 |--------|-----------|----------|
-| **NPB 2026** | Out-of-sample: beats both floors, ≈ Marcel alone | [JP](https://zenn.dev/shogaku/articles/npb-bayes-integration-production) / [EN](https://dev.to/yasumorishima/adding-bayesian-ensemble-monte-carlo-to-an-npb-prediction-app-58po) |
+| **NPB 2026** | Final 2026 check: closer than each player's last season; not distinguishable from Marcel | [JP](https://zenn.dev/shogaku/articles/npb-bayes-integration-production) / [EN](https://dev.to/yasumorishima/adding-bayesian-ensemble-monte-carlo-to-an-npb-prediction-app-58po) |
 | **NPB 2026 Teams** | Median-wins MAE 5.83; win ranges too narrow | [Result](https://github.com/yasumorishima/npb-prediction/blob/main/data/backtest/2026_team_result.md) |
+| **NPB 2026 Foreign Arrivals** | Fixed in advance, scored once: Statcast process stats closer for the 6 hitters, not for the 9 pitchers; too few players to confirm | [Result](https://github.com/yasumorishima/npb-foreign-statcast#readme) |
 | **NPB 2021 Backtest** | MAE **10.90W** | [Repo](https://github.com/yasumorishima/npb-prediction/tree/main/research/2021-backtest) |
 | **MLB WP Engine** | Held-out 2026 Brier 0.158 | [Live](https://yasumorishima.github.io/mlb-win-probability/) |
-| **Baseball MLOps** | wOBA MAE .0287 (Marcel .0326) / xFIP MAE 0.483 (Marcel 0.558) | [Live](https://yasumorishima.github.io/baseball-mlops/) |
+| **MLB Aging Curve** | 2026 test: better than the same model without aging; not distinguishable from Marcel (2025: neither) | [Result](https://github.com/yasumorishima/baseball-bayes/blob/main/aging/RESULTS_2026.md) |
+| **Baseball MLOps** | 2026 out-of-sample: wOBA MAE .0270 (Marcel .0285) / xFIP MAE 0.449 (Marcel 0.483) | [Live](https://yasumorishima.github.io/baseball-mlops/) |
 
 </details>
 
@@ -293,7 +293,7 @@ Organised like a club's data-science group. MLB Statcast and public NPB stats, f
 |---|---|---|
 | **[MLB Data Pipeline](https://github.com/yasumorishima/mlb-data-pipeline)** | Public HF dataset, refreshed weekly + dbt / DuckDB marts | [HF Dataset](https://huggingface.co/datasets/yasumorishima/mlb-stats) |
 | **[Next-Pitch Forecast API](https://github.com/yasumorishima/mlb-pitch-forecast#api)** | Free JSON API, refreshed daily in season | [API](https://mlb-pitch-forecast.vercel.app/api/predict) |
-| **[Baseball MLOps Pipeline](https://github.com/yasumorishima/baseball-mlops)** | 5-model ensemble from the W&B registry | [Live](https://yasumorishima.github.io/baseball-mlops/) |
+| **[Baseball MLOps Pipeline](https://github.com/yasumorishima/baseball-mlops)** | Forecasts fixed before 2026, scored once, shown in 3D | [Live](https://yasumorishima.github.io/baseball-mlops/) |
 | **[savant-extras](https://github.com/yasumorishima/savant-extras)** | PyPI package for Baseball Savant leaderboards | [PyPI](https://pypi.org/project/savant-extras/) |
 | **Gated Kaggle datasets** | Statcast + bat tracking (2.14M pitches), published only when checks pass | [Statcast](https://www.kaggle.com/datasets/yasunorim/mlb-statcast-bat-tracking-2024-2025) |
 
@@ -313,6 +313,10 @@ Organised like a club's data-science group. MLB Statcast and public NPB stats, f
 <td><img src="https://raw.githubusercontent.com/yasumorishima/baseball-cv/master/data/output/skeleton_hitting_anim.gif" width="400"></td>
 </tr>
 </table>
+
+<img src="https://raw.githubusercontent.com/yasumorishima/baseball-cv/master/data/output/published/bat_path.gif" width="600" alt="3D bat path of one professional hitter's swing, coloured by bat speed">
+
+[3D bat path](https://github.com/yasumorishima/baseball-cv#バットの軌道-3d--3d-bat-path-bat_path-2026-12-24) of one professional hitter's swing, from motion-capture markers on the bat (not estimated from video). Just before contact: bat speed 117 km/h, attack angle +3°, bat tilt −36°.
 
 <details>
 <summary>Finding & articles</summary>
@@ -373,7 +377,7 @@ Also in baseball-cv: [comparison with professional players](https://github.com/y
 <td><a href="https://github.com/yasumorishima/hormuz-ship-tracker"><img src="https://raw.githubusercontent.com/yasumorishima/hormuz-ship-tracker/master/docs/screenshot.png" width="420"></a></td>
 </tr>
 <tr>
-<td>Forecasting the first (isolated) mainshock: honest AUC 0.778, goal 0.90 + monitoring dashboard</td>
+<td>Telling Japan's first (isolated) mainshocks from quiet days: AUC 0.781, goal 0.90 + monitoring dashboard</td>
 <td>Vessel tracking via AIS + Sentinel-1 radar, all on GitHub Actions · <a href="https://yasumorishima.github.io/hormuz-ship-tracker/">map</a></td>
 </tr>
 </table>
@@ -389,14 +393,14 @@ Also in baseball-cv: [comparison with professional players](https://github.com/y
 <details>
 <summary>Evaluation and the Kumamoto InSAR result</summary>
 
-| Sudden (isolated) mainshocks, 2,280 cells | AUC |
+| Japan's first (isolated) M5+ mainshocks against quiet days | AUC |
 | --- | --- |
-| honest axis (headline; dropped rows as negatives) | **0.778** |
-| main SUDDEN-ALL axis (verdicts read here) | 0.787 |
-| climatology alone (main axis) | 0.753 |
+| 2003-2024, every quiet day counted | **0.781** |
+| 2025-2026, two years that played no part in building the model | 0.790 (0.746-0.829) |
+| map of where quakes happened before, alone (1998-2024) | 0.759 |
 
-- **Target**: the first earthquake, an isolated M≥6 with nothing larger before it; goal AUC 0.90 (0.122 to go). Older 0.90-0.92 figures were pooled with aftershocks and are not sudden-mainshock skill
-- **Evaluation**: walk-forward, 37 windows, 1989–2026, plus a pre-1990 arena; 68 non-catalogue pilot groups read since round 960, none at the gate yet; prospective tests on 2027+ windows
+- **Target**: the first earthquake, an isolated M5+ with nothing as large before it nearby; goal AUC 0.90. Until 2026-12 the test ran worldwide on M6+ (0.778); that is a past record. Older 0.90-0.92 figures were pooled with aftershocks and are not sudden-mainshock skill
+- **Evaluation**: tested year by year with only the years before each test, on the Japan Meteorological Agency catalogue. Research, not a warning service
 - **Rules**: pre-registered, frozen scripts, compared against permutation floors — [RESEARCH-LOG.md](https://github.com/yasumorishima/japan-geohazard-monitor/blob/master/RESEARCH-LOG.md)
 - **Data**: public HF dataset, weekly CI; licensed inputs in [geohazard-restricted-inputs](https://github.com/yasumorishima/geohazard-restricted-inputs) 🔒 *(private, licensed inputs)*
 - **InSAR**: 2026 Kumamoto M7.1 displacement from Sentinel-1 ([details](https://github.com/yasumorishima/japan-geohazard-monitor/tree/master/research/kumamoto2026_insar))
@@ -408,8 +412,8 @@ Also in baseball-cv: [comparison with professional players](https://github.com/y
 <details>
 <summary>What is collected, and what is withheld</summary>
 
-- **27 sources, 79,394 records** in one schema, rebuilt daily
-- **Only what licences allow is published** (40,241 records) — [docs/licenses.md](https://github.com/yasumorishima/japan-wildlife-sightings/blob/main/docs/licenses.md)
+- **40 sources, about 103,000 records** in one schema (2026-12), rebuilt daily
+- **Only what licences allow is published** (about 56,800 records, 2026-12) — [docs/licenses.md](https://github.com/yasumorishima/japan-wildlife-sightings/blob/main/docs/licenses.md)
 - **Map**: MapLibre GL JS over GSI tiles, no external CDN
 
 </details>
@@ -483,7 +487,7 @@ Getting data out of documents (PDFs, scans, images), one topic per folder. Self-
 
 | Topic | Status |
 | --- | --- |
-| [glyph-table](https://github.com/yasumorishima/document-extraction-lab/tree/main/topics/glyph-table): PDFs whose text cannot be copied | evaluated against OCR, 4 Claude models and two related OSS tools on self-made samples and a real monthly report: **0 silent errors**, unknown shapes flagged with "?" |
+| [glyph-table](https://github.com/yasumorishima/document-extraction-lab/tree/main/topics/glyph-table): PDFs whose text cannot be copied | evaluated against OCR, 4 Claude models and two related OSS tools on self-made samples and a real monthly report, then read more than ten public statistics reports. On 404 unread pages: **0 silent errors, 2.4% left as "?"**. Later reports with other layouts did show misreads; the causes were fixed ([details, Japanese](https://github.com/yasumorishima/document-extraction-lab/blob/main/topics/glyph-table/results/font-2026-12.md)) |
 
 Reported upstream (2026-11): [pdf-glyph-mapping #10](https://github.com/shreevatsa/pdf-glyph-mapping/issues/10#issuecomment-7093906215) · [CUNY pdf-accessibility-app #92](https://github.com/CUNY-AI-Lab/pdf-accessibility-app/issues/92) and [#93](https://github.com/CUNY-AI-Lab/pdf-accessibility-app/issues/93) (both addressed by the maintainers) · [docling #2963](https://github.com/docling-project/docling/issues/2963#issuecomment-7120958919) ([follow-up](https://github.com/docling-project/docling/issues/2963#issuecomment-7247746464))
 
@@ -500,7 +504,7 @@ Characters drawn as vector outlines, so there is no text to copy. The usual answ
 | Hallucination | **none**: only characters in the table come out; an unknown shape stays unassigned |
 | Not "no errors" | a wrong table entry repeats every run (one unchecked entry: 200 silent errors in 11 months), so drafts from 4 models are compared and a person checks only where they disagree (11% of entries) |
 | Thin data | characters seen only a few times are named, so they get checked by eye |
-| Measured | self-made samples (17 conditions, English/Japanese) and a real government monthly report: **0 silent errors**; full-page OCR misread thousands ([results](https://github.com/yasumorishima/document-extraction-lab/tree/main/topics/glyph-table/results)) |
+| Measured | self-made samples (17 conditions, English/Japanese) and a real government monthly report: **0 silent errors**; full-page OCR misread thousands. Not a promise for every report: later ones had 1,859 misreads on 215 pages (a comma, a chart marker); after the fix, 1,437 → 0 on 118 other unread pages of the same kinds of reports ([results](https://github.com/yasumorishima/document-extraction-lab/tree/main/topics/glyph-table/results)) |
 | vs. generative AI | top models also read the real report without errors; the difference is cost per page and the same answer every run |
 
 </details>
@@ -511,7 +515,7 @@ Characters drawn as vector outlines, so there is no text to copy. The usual answ
 
 ## 🌐 Open Source Contributions
 
-**Open source:** <!-- OSS_STATS_START -->(243 PRs / 196 Merged)<!-- OSS_STATS_END --> across 49 repositories. See [oss-contributions](https://github.com/yasumorishima/oss-contributions) for full details.
+**Open source:** <!-- OSS_STATS_START -->(244 PRs / 198 Merged)<!-- OSS_STATS_END --> across 49 repositories. See [oss-contributions](https://github.com/yasumorishima/oss-contributions) for full details.
 
 <a href="https://github.com/dfinity/icp-js-core/pull/1270"><img src="https://github.com/dfinity.png?size=96" width="44" height="44" alt="dfinity" title="dfinity"></a> <a href="https://github.com/line/line-bot-mcp-server/pull/369"><img src="https://github.com/line.png?size=96" width="44" height="44" alt="line" title="line"></a> <a href="https://github.com/daisy/MathCAT/pull/936"><img src="https://github.com/daisy.png?size=96" width="44" height="44" alt="daisy" title="daisy"></a> <a href="https://github.com/codeforjapan/mapprint/pull/563"><img src="https://github.com/codeforjapan.png?size=96" width="44" height="44" alt="codeforjapan" title="codeforjapan"></a> <a href="https://github.com/team-mirai"><img src="https://github.com/team-mirai.png?size=96" width="44" height="44" alt="team-mirai" title="team-mirai"></a> <a href="https://github.com/pyomeca/ezc3d/pull/384"><img src="https://github.com/pyomeca.png?size=96" width="44" height="44" alt="pyomeca" title="pyomeca"></a> <a href="https://github.com/hotosm/openaerialmap/pull/289"><img src="https://github.com/hotosm.png?size=96" width="44" height="44" alt="hotosm" title="hotosm"></a> <a href="https://github.com/apache/fineract-backoffice-ui/pull/321"><img src="https://github.com/apache.png?size=96" width="44" height="44" alt="apache" title="apache"></a> <a href="https://github.com/MobilityData/gtfs-validator/pull/2177"><img src="https://github.com/MobilityData.png?size=96" width="44" height="44" alt="MobilityData" title="MobilityData"></a> <a href="https://github.com/PHPOffice/PHPPresentation/pull/897"><img src="https://github.com/PHPOffice.png?size=96" width="44" height="44" alt="PHPOffice" title="PHPOffice"></a> <a href="https://github.com/sugarlabs/musicblocks-v4/pull/774"><img src="https://github.com/sugarlabs.png?size=96" width="44" height="44" alt="sugarlabs" title="sugarlabs"></a>
 
@@ -582,7 +586,7 @@ PR review: CodeRabbit ([coderabbit](https://github.com/yasumorishima/coderabbit)
 
 **Kaggle:** <!-- KAGGLE_COMP_STATS_START -->Notebooks Expert | 🥉 15 Bronze Notebook Medals<!-- KAGGLE_COMP_STATS_END -->
 
-**Active:** [Santa 2026](https://www.kaggle.com/competitions/santa-2026) ([search](https://github.com/yasumorishima/kaggle-competitions/tree/main/santa-2026), <!-- RANK_SANTA2026_START -->584/7285<!-- RANK_SANTA2026_END -->) · [Generalist Gaming Agent](https://www.kaggle.com/competitions/generalist-gaming-agent) ([agent](https://github.com/yasumorishima/kaggle-competitions/tree/main/gga), <!-- RANK_GGA_START -->1071/3497<!-- RANK_GGA_END -->)
+**Active:** [Santa 2026](https://www.kaggle.com/competitions/santa-2026) ([search](https://github.com/yasumorishima/kaggle-competitions/tree/main/santa-2026), <!-- RANK_SANTA2026_START -->672/7722<!-- RANK_SANTA2026_END -->) · [Generalist Gaming Agent](https://www.kaggle.com/competitions/generalist-gaming-agent) ([agent](https://github.com/yasumorishima/kaggle-competitions/tree/main/gga), <!-- RANK_GGA_START -->1177/3733<!-- RANK_GGA_END -->)
 
 **Finished 2026:** [Kaggriculture](https://www.kaggle.com/competitions/kaggriculture) ([agent](https://github.com/yasumorishima/kaggle-competitions/tree/main/kaggriculture), <!-- RANK_KAGGRICULTURE_START -->6047/10148<!-- RANK_KAGGRICULTURE_END -->) · [ROGII Wellbore Geology](https://www.kaggle.com/competitions/rogii-wellbore-geology-prediction) (<!-- RANK_ROGII_START -->2545/6125<!-- RANK_ROGII_END -->) · [PS S6E6](https://www.kaggle.com/competitions/playground-series-s6e6) (F1 0.95939) · [Stanford RNA 3D Folding 2](https://www.kaggle.com/competitions/stanford-rna-3d-folding-2) · [BirdCLEF+ 2026](https://www.kaggle.com/competitions/birdclef-2026)
 
@@ -643,7 +647,9 @@ PR review: CodeRabbit ([coderabbit](https://github.com/yasumorishima/coderabbit)
 
 🔗 **[signate-comp](https://github.com/yasumorishima/signate-comp)** 🔒 *(private, competition code)* · **Tooling:** [signate-deploy](https://github.com/yasumorishima/signate-deploy) (submit via GitHub Actions) · [signate-wandb-sync](https://github.com/yasumorishima/signate-wandb-sync) (scores to W&B)
 
-**Active:** 5th Air Combat AI Challenge (to 2026-12-04) · 3rd MLIT Geospatial Data Challenge — foot-traffic forecasting for new stores (to 2027-01-12)
+**Active:** 3rd MLIT Geospatial Data Challenge — foot-traffic forecasting for new stores (to 2027-01-12)
+
+**Finished 2026:** 5th Air Combat AI Challenge
 
 </details>
 
@@ -652,7 +658,7 @@ PR review: CodeRabbit ([coderabbit](https://github.com/yasumorishima/coderabbit)
 <details>
 <summary>Pipeline and latest competition</summary>
 
-**[DrivenData Competitions](https://github.com/yasumorishima/drivendata-comp)** — GitHub Actions + GPU pipeline · latest: [On Top of Pasketti](https://www.drivendata.org/competitions/309/) · [drivendata-private](https://github.com/yasumorishima/drivendata-private) 🔒 *(private, working notes)*
+**[DrivenData Competitions](https://github.com/yasumorishima/drivendata-comp)** — GitHub Actions + GPU pipeline · now: Where the Wild Features Are · [drivendata-private](https://github.com/yasumorishima/drivendata-private) 🔒 *(private, working notes)*
 
 </details>
 
@@ -673,7 +679,7 @@ PR review: CodeRabbit ([coderabbit](https://github.com/yasumorishima/coderabbit)
 
 | App | Description | Link |
 |---|---|---|
-| **[Daily Diary](https://github.com/yasumorishima/diary-app-flutter)** | Flutter, 10 languages, offline-first, screen-reader checked in CI, Play Age Signals for age-appropriate ads, released to Google Play from CI on a version bump | [Google Play](https://play.google.com/store/apps/details?id=com.diary.daily) |
+| **[Daily Diary](https://github.com/yasumorishima/diary-app-flutter)** | Flutter, 10 languages, offline-first, screen-reader checked in CI, text contrast checked in tests, no ads, released to Google Play from CI on a version bump | [Google Play](https://play.google.com/store/apps/details?id=com.diary.daily) |
 | **[Fire Tablet Google Play Helper](https://github.com/yasumorishima/yasumorishima.github.io/tree/main/fire-gapps)** | Step-by-step APK install guide for Fire OS | [Live](https://yasumorishima.github.io/fire-gapps/) |
 
 </details>

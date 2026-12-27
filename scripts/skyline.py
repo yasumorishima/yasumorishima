@@ -1,14 +1,12 @@
 # -*- coding: utf-8 -*-
 """Render the last year of GitHub contributions as a 3D skyline.
 
-Writes assets/skyline-{light,dark}.svg (shown in the README) and
-assets/skyline.stl (GitHub opens it in a viewer that can be rotated).
+Writes assets/skyline-{light,dark}.svg, shown in the README.
 Standard library only. update_readme.py calls this daily, and pushing a change to
 this file starts the same workflow, so a new look is rendered with real data.
 """
 
 import json
-import struct
 import subprocess
 from datetime import date
 from pathlib import Path
@@ -138,36 +136,6 @@ def render(cal: dict, theme: str) -> str:
     return "\n".join(out) + "\n"
 
 
-def stl(cal: dict) -> bytes:
-    """The same skyline as a solid on a base plate, in millimetres."""
-    tris = []
-
-    def box(x0, y0, z0, x1, y1, z1):
-        p = [(x, y, z) for z in (z0, z1) for y in (y0, y1) for x in (x0, x1)]
-        for normal, (a, b, c, d) in (
-            ((0, 0, -1), (0, 2, 3, 1)), ((0, 0, 1), (4, 5, 7, 6)),
-            ((0, -1, 0), (0, 1, 5, 4)), ((0, 1, 0), (2, 6, 7, 3)),
-            ((-1, 0, 0), (0, 4, 6, 2)), ((1, 0, 0), (1, 3, 7, 5)),
-        ):
-            tris.append((normal, p[a], p[b], p[c]))
-            tris.append((normal, p[a], p[c], p[d]))
-
-    weeks = cal["weeks"]
-    peak = max(d["contributionCount"] for w in weeks for d in w["contributionDays"])
-    box(-2, -2, 0, len(weeks) * 2.5 + 2, 7 * 2.5 + 2, 3)
-    for wi, week in enumerate(weeks):
-        for d in week["contributionDays"]:
-            if d["contributionCount"]:
-                x, y = wi * 2.5, (6 - d["weekday"]) * 2.5
-                top = 3 + max(0.8, _level(d["contributionCount"], peak) * 22)
-                # Sunk into the plate so that a slicer sees one body.
-                box(x, y, 2, x + 2.3, y + 2.3, top)
-    body = b"".join(
-        struct.pack("<12fH", *n, *a, *b, *c, 0) for n, a, b, c in tris
-    )
-    return b"contribution skyline".ljust(80) + struct.pack("<I", len(tris)) + body
-
-
 def write(login: str) -> list[Path]:
     """Refresh the skyline files. Old files stay when the calendar is unreachable."""
     cal = fetch(login)
@@ -177,11 +145,6 @@ def write(login: str) -> list[Path]:
     for theme in THEMES:
         path = ASSETS / f"skyline-{theme}.svg"
         path.write_text(render(cal, theme), encoding="utf-8")
-        written.append(path)
-    # Binary, so refreshed weekly to keep the repository small.
-    path = ASSETS / "skyline.stl"
-    if not path.exists() or date.today().weekday() == 0:
-        path.write_bytes(stl(cal))
         written.append(path)
     return written
 
