@@ -752,17 +752,17 @@ Demo passed on a real phone (2026-09-14) · passkey issue [dfinity/internet-iden
 
 ## 🔬 Learning Projects
 
-<a href="https://iqjbc-7aaaa-aaaaj-qnnsa-cai.icp0.io/"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/sansuu-shogi-sora.gif" width="360" alt="Learning Site: an arithmetic drill, a block program where a cat catches apples, a box unfolding into its net and filling with cubes, tonight's sky and a shogi game, running on three phones"></a>
+<a href="https://iqjbc-7aaaa-aaaaj-qnnsa-cai.icp0.io/"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/sansuu-shogi-sora.gif" width="360" alt="Learning Site: an arithmetic drill, a block program where a cat catches apples, a box unfolding into its net and filling with cubes, tonight's sky and a shogi game, running on three phones"></a> <a href="https://iqjbc-7aaaa-aaaaj-qnnsa-cai.icp0.io/#/program"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/robot-baseball.gif" width="360" alt="Two games played with blocks instead of buttons: a robot runs past electricity and boxes and beats a boss, and a baseball batter is put out, then hits a home run. The block in use lights up"></a>
 
-**[Learning Site](https://iqjbc-7aaaa-aaaaj-qnnsa-cai.icp0.io/)** — a free learning site for kids on the Internet Computer: arithmetic drills, block programming with step-by-step guidance, 3D shapes to turn and unfold, shogi and tonight's real sky. No ads, no sign-up, records stay on the device.<br>
-<sub>こども向けの無料の「学習サイト」。算数ドリル・ブロックをつなぐプログラミング・回して開ける立体・将棋・今の星空。広告なし・登録なし・記録は端末の中だけ。</sub>
+**[Learning Site](https://iqjbc-7aaaa-aaaaj-qnnsa-cai.icp0.io/)** — a free learning site for kids on the Internet Computer: arithmetic drills, block programming with step-by-step guidance, two games played by arranging “if … then …” blocks (a robot adventure and baseball), 3D shapes to turn and unfold, shogi and tonight's real sky. No ads, no sign-up, records stay on the device.<br>
+<sub>こども向けの無料の「学習サイト」。算数ドリル・ブロックをつなぐプログラミング・「もし穴ならジャンプ」のようなブロックで遊ぶロボの冒険と野球・回して開ける立体・将棋・今の星空。広告なし・登録なし・記録は端末の中だけ。</sub>
 
 <details>
 <summary>4 projects — Learning Site · OpenClaw Bot · alexa-rpi5 · Slide Decks</summary>
 
 | Project | Description |
 |---|---|
-| **[Learning Site](https://github.com/yasumorishima/icp-counter-learning)** | Arithmetic, block programming in 3 grade levels, 3D shapes, shogi, planetarium, toddler games · usable without sight · [Live](https://iqjbc-7aaaa-aaaaj-qnnsa-cai.icp0.io/) |
+| **[Learning Site](https://github.com/yasumorishima/icp-counter-learning)** | Arithmetic, block programming in 3 grade levels, a robot adventure and baseball played with blocks, 3D shapes, shogi, planetarium, toddler games · usable without sight · [Live](https://iqjbc-7aaaa-aaaaj-qnnsa-cai.icp0.io/) |
 | **[OpenClaw Twitter Bot](https://github.com/yasumorishima/raspi-baseball-bot)** | Pi 5 + Gemini auto-tweet bot (stopped) · [Article (JP)](https://zenn.dev/shogaku/articles/raspi-baseball-bot-openclaw-gemini) |
 | **[alexa-rpi5](https://github.com/yasumorishima/alexa-rpi5)** 🔒 | Pi 5 → Fire TV Cube control hub |
 | **[Slide Decks with Claude Code](https://github.com/yasumorishima/slide-deck-with-claude-code)** 🔒 | Notes on HTML / PDF slides with Claude Code |
