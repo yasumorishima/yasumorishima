@@ -148,7 +148,7 @@ Write-up: [stackchan-lab](https://github.com/yasumorishima/stackchan-lab#readme)
 
 **[Minami Baseball OB](https://minami-baseball-ob.vercel.app/)** (in production) — <!--ob:active_users-->11<!--/ob--> active users · <!--ob:pages-->47<!--/ob--> pages · <!--ob:db_tables-->23<!--/ob--> DB tables · <!--ob:e2e_tests-->19<!--/ob--> e2e tests · <!--ob:cost-->¥0<!--/ob-->/mo (<!--ob:ts_files-->169<!--/ob--> files, <!--ob:loc-->~23300<!--/ob--> LOC)
 
-- **5-tier RBAC**: Next.js Middleware + Supabase RLS
+- **5-tier RBAC**: Next.js Proxy + Supabase RLS
 - **Member pipeline**: Google Form → Apps Script → GitHub Actions → Supabase; no names in Git
 - **Custom CMS**: editors, soft delete, change history, audit logs
 - **<!--ob:senseki-->686<!--/ob--> match records** (1955–present)
@@ -157,7 +157,7 @@ Write-up: [stackchan-lab](https://github.com/yasumorishima/stackchan-lab#readme)
 
 **[Technical Documentation](https://github.com/yasumorishima/minami-baseball-ob-docs)**
 
-`Next.js 15 / TypeScript 5.8 / Tailwind CSS 4 / Supabase / Vercel / GitHub Actions / Google Apps Script / GA4`
+<!-- STACK_MINAMI_START -->`Next.js 16 / TypeScript 5.9 / Tailwind CSS 4 / Supabase / Vercel / GitHub Actions / Google Apps Script / GA4`<!-- STACK_MINAMI_END -->
 
 **[Yokohama Funnies](https://yokohama-funnies.vercel.app/)** (in production) — forked from Minami Baseball OB — <!--fn:players-->23<!--/fn-->-player roster · <!--fn:pages-->48<!--/fn--> pages · <!--fn:db_tables-->32<!--/fn--> DB tables · <!--fn:e2e_tests-->19<!--/fn--> e2e tests · <!--fn:cost-->¥0<!--/fn-->/mo (<!--fn:ts_files-->175<!--/fn--> files, <!--fn:loc-->~24700<!--/fn--> LOC)
 
@@ -169,7 +169,7 @@ Write-up: [stackchan-lab](https://github.com/yasumorishima/stackchan-lab#readme)
 
 **[Technical Documentation](https://github.com/yasumorishima/yokohama-funnies-docs)** · **[Scorebook → stats how-to (JP)](https://github.com/yasumorishima/baseball-scorebook-ocr-docs/blob/main/stats-from-scorebook.md)** · [Runbook](https://github.com/yasumorishima/yokohama-funnies/blob/main/docs/scorebook-to-stats.md) 🔒
 
-`Next.js 15 / TypeScript 5.8 / Tailwind CSS 4 / Supabase / Vercel / GitHub Actions / Google Apps Script`
+<!-- STACK_FUNNIES_START -->`Next.js 16 / TypeScript 5.9 / Tailwind CSS 4 / Supabase / Vercel / GitHub Actions / Google Apps Script`<!-- STACK_FUNNIES_END -->
 
 </details>
 
@@ -539,8 +539,8 @@ Characters drawn as vector outlines, so there is no text to copy. The usual answ
 | **hotosm/openaerialmap** | [#289](https://github.com/hotosm/openaerialmap/pull/289) | STAC ingester dropping the wrong record |
 | **apache/fineract-backoffice-ui** | [#321](https://github.com/apache/fineract-backoffice-ui/pull/321) | Accounting screen translations |
 | **daisy/MathCAT** | [#665](https://github.com/daisy/MathCAT/pull/665) | Chemistry assertions that could never fail |
-| **daisy/MathCAT** | <!-- MATHCAT_JA_START -->[#720-1485](https://github.com/daisy/MathCAT/pull/1485) | Japanese speech rules, 128 merged PRs<!-- MATHCAT_JA_END -->, now in main ([#936](https://github.com/daisy/MathCAT/pull/936)) |
-| **daisy/MathCAT** | [#746](https://github.com/daisy/MathCAT/pull/746) | Japanese navigation announcements for blind readers |
+| **daisy/MathCAT** | <!-- MATHCAT_JA_START -->[#720-1485](https://github.com/daisy/MathCAT/pull/1485) | Japanese speech rules, 128 merged PRs<!-- MATHCAT_JA_END --> and math braille, now in main ([#936](https://github.com/daisy/MathCAT/pull/936)) |
+| **daisy/MathCAT** | [#746](https://github.com/daisy/MathCAT/pull/746) | Japanese navigation announcements |
 | **PHPOffice/PHPPresentation** | [#897](https://github.com/PHPOffice/PHPPresentation/pull/897) | PHP 8.4/8.5 static analysis, 144 findings fixed |
 | **project-inclusive/OpenFisca-Japan** | [#479-484](https://github.com/project-inclusive/OpenFisca-Japan/pull/479) | Six welfare benefits added |
 | **MobilityData/gtfs-validator** | [#2177](https://github.com/MobilityData/gtfs-validator/pull/2177) | Require stop IDs on transfers |
@@ -754,7 +754,7 @@ Demo passed on a real phone (2026-09-14) · passkey issue [dfinity/internet-iden
 
 <a href="https://iqjbc-7aaaa-aaaaj-qnnsa-cai.icp0.io/"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/sansuu-shogi-sora.gif" width="360" alt="Learning Site: an arithmetic drill, a block program where a cat catches apples, a box unfolding into its net and filling with cubes, tonight's sky and a shogi game, running on three phones"></a> <a href="https://iqjbc-7aaaa-aaaaj-qnnsa-cai.icp0.io/#/program"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/robot-baseball.gif" width="360" alt="Left: a child draws a room, programs the robot vacuum to clean it, and gets a QR code for a friend. Right: a baseball robot programmed with blocks turns a double play. The block in use lights up"></a> <a href="https://iqjbc-7aaaa-aaaaj-qnnsa-cai.icp0.io/#/program/craft"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/craft.gif" width="360" alt="A step-by-step guide for building contraptions in Minecraft: a child walks through an automatic door, a hidden door slides open, a button harvests sugar cane, one command builds a house, a sheep changes colour, and a firework goes up"></a>
 
-**[Learning Site](https://iqjbc-7aaaa-aaaaj-qnnsa-cai.icp0.io/)** — a free learning site for kids on the Internet Computer: arithmetic drills, block programming with step-by-step guidance, a robot vacuum and a baseball robot (fielding and batting) to program with sequences, loops and sensors (50 puzzles each, plus rooms and plays you make and share by QR code), a one-step-at-a-time guide to 24 Minecraft contraptions (unofficial), 3D shapes to turn and unfold, shogi and tonight's real sky. No ads, no sign-up, records stay on the device.<br>
+**[Learning Site](https://iqjbc-7aaaa-aaaaj-qnnsa-cai.icp0.io/)** — a free learning site for kids on the Internet Computer: arithmetic, block programming, robots to program (vacuum, baseball), Minecraft contraptions (unofficial), 3D shapes, shogi and tonight's sky. No ads, no sign-up, records stay on the device.<br>
 <sub>こども向けの無料の「学習サイト」。算数ドリル・ブロックをつなぐプログラミング・順番・くり返し・センサーで動かす掃除ロボットと野球ロボット（守備とバッティング。50問ずつ、自分で作って友だちにも出せる）・回して開ける立体・将棋・今の星空。広告なし・登録なし・記録は端末の中だけ。</sub>
 
 <details>
