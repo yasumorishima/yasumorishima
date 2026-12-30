@@ -550,6 +550,50 @@ def update_mathcat_ja(readme: str, prs: tuple[int, int] | None) -> str:
     return replace_marker(readme, MATHCAT_MARKER, mathcat_ja_text(count, newest))
 
 
+# ---------- Versions in the tech stack lines ----------
+
+# (marker, repository, [(name in the README, npm package, parts of the version shown)])
+STACKS = [
+    (marker, repo, [("Next.js", "next", 1), ("TypeScript", "typescript", 2),
+                    ("Tailwind CSS", "tailwindcss", 1)])
+    for marker, repo in (("STACK_MINAMI", "minami-baseball-ob"),
+                         ("STACK_FUNNIES", "yokohama-funnies"))
+]
+
+
+def get_locked_versions(repo: str) -> dict[str, str]:
+    """Installed npm versions from package-lock.json; empty when it cannot be read."""
+    output = run_env([
+        "gh", "api", f"repos/yasumorishima/{repo}/contents/package-lock.json",
+        "-H", "Accept: application/vnd.github.raw",
+    ], gh_env())
+    try:
+        packages = json.loads(output or "")["packages"]
+        return {name.removeprefix("node_modules/"): str(entry["version"])
+                for name, entry in packages.items()
+                if name.startswith("node_modules/") and "version" in entry}
+    except (ValueError, KeyError, TypeError, AttributeError, RecursionError):
+        return {}
+
+
+def update_stack(readme: str, marker: str, items: list[tuple[str, str, int]],
+                 versions: dict[str, str]) -> str:
+    """Rewrite only the numbers inside the marker. An unreadable version keeps the old one."""
+    m = re.search(rf"<!-- {marker}_START -->(.*?)<!-- {marker}_END -->", readme, re.DOTALL)
+    if m is None:
+        print(f"  WARNING: {marker} marker not found, skipping", file=sys.stderr)
+        return readme
+    text = m.group(1)
+    for label, package, parts in items:
+        found = re.match(r"\d{1,4}(?:\.\d{1,4})*", versions.get(package, ""))
+        if found is None:
+            print(f"  WARNING: no version for {package}, keeping the old one", file=sys.stderr)
+            continue
+        shown = ".".join(found.group(0).split(".")[:parts])
+        text = re.sub(rf"{re.escape(label)} \d+(?:\.\d+)*", f"{label} {shown}", text)
+    return replace_marker(readme, marker, text)
+
+
 def replace_marker(text: str, marker: str, replacement: str) -> str:
     pattern = rf"(<!-- {marker}_START -->).*?(<!-- {marker}_END -->)"
     return re.sub(
@@ -668,6 +712,11 @@ def main():
     mathcat = get_mathcat_ja_prs()
     print(f"  MathCAT ja PRs: {mathcat}")
     readme = update_mathcat_ja(readme, mathcat)
+
+    # Versions in the tech stack lines
+    print("Fetching installed versions...")
+    for marker, repo, items in STACKS:
+        readme = update_stack(readme, marker, items, get_locked_versions(repo))
 
     # Career years (started 2008)
     career_years = date.today().year - 2008
