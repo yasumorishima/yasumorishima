@@ -318,6 +318,8 @@ Organised like a club's data-science group. MLB Statcast and public NPB stats, f
 
 [3D bat path](https://github.com/yasumorishima/baseball-cv#バットの軌道-3d--3d-bat-path-bat_path-2026-12-24) of one professional hitter's swing, from motion-capture markers on the bat (not estimated from video). Just before contact: bat speed 117 km/h, attack angle +3°, bat tilt −36°.
 
+**Try it with your own phone clip:** one pitching video → a 3D replay you can turn in the browser. [How to film and use it (JP)](https://github.com/yasumorishima/baseball-cv/blob/master/docs/phone-guide.md), nothing to install.
+
 <details>
 <summary>Finding & articles</summary>
 
@@ -586,7 +588,11 @@ PR review: CodeRabbit ([coderabbit](https://github.com/yasumorishima/coderabbit)
 
 **Kaggle:** <!-- KAGGLE_COMP_STATS_START -->Notebooks Expert | 🥉 15 Bronze Notebook Medals<!-- KAGGLE_COMP_STATS_END -->
 
+<<<<<<< HEAD
 **Active:** [Santa 2026](https://www.kaggle.com/competitions/santa-2026) ([search](https://github.com/yasumorishima/kaggle-competitions/tree/main/santa-2026), <!-- RANK_SANTA2026_START -->1068/8207<!-- RANK_SANTA2026_END -->) · [Generalist Gaming Agent](https://www.kaggle.com/competitions/generalist-gaming-agent) ([agent](https://github.com/yasumorishima/kaggle-competitions/tree/main/gga), <!-- RANK_GGA_START -->1299/4021<!-- RANK_GGA_END -->)
+=======
+**Active:** [Santa 2026](https://www.kaggle.com/competitions/santa-2026) ([search](https://github.com/yasumorishima/kaggle-competitions/tree/main/santa-2026), <!-- RANK_SANTA2026_START -->670/7403<!-- RANK_SANTA2026_END -->) · [Generalist Gaming Agent](https://www.kaggle.com/competitions/generalist-gaming-agent) ([agent](https://github.com/yasumorishima/kaggle-competitions/tree/main/gga), <!-- RANK_GGA_START -->1101/3555<!-- RANK_GGA_END -->)
+>>>>>>> origin/ccr-b1eae716-6mi8i9
 
 **Finished 2026:** [Kaggriculture](https://www.kaggle.com/competitions/kaggriculture) ([agent](https://github.com/yasumorishima/kaggle-competitions/tree/main/kaggriculture), <!-- RANK_KAGGRICULTURE_START -->6047/10148<!-- RANK_KAGGRICULTURE_END -->) · [ROGII Wellbore Geology](https://www.kaggle.com/competitions/rogii-wellbore-geology-prediction) (<!-- RANK_ROGII_START -->2545/6125<!-- RANK_ROGII_END -->) · [PS S6E6](https://www.kaggle.com/competitions/playground-series-s6e6) (F1 0.95939) · [Stanford RNA 3D Folding 2](https://www.kaggle.com/competitions/stanford-rna-3d-folding-2) · [BirdCLEF+ 2026](https://www.kaggle.com/competitions/birdclef-2026)
 
