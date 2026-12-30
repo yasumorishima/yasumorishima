@@ -539,7 +539,7 @@ Characters drawn as vector outlines, so there is no text to copy. The usual answ
 | **hotosm/openaerialmap** | [#289](https://github.com/hotosm/openaerialmap/pull/289) | STAC ingester dropping the wrong record |
 | **apache/fineract-backoffice-ui** | [#321](https://github.com/apache/fineract-backoffice-ui/pull/321) | Accounting screen translations |
 | **daisy/MathCAT** | [#665](https://github.com/daisy/MathCAT/pull/665) | Chemistry assertions that could never fail |
-| **daisy/MathCAT** | <!-- MATHCAT_JA_START -->[#720-1459](https://github.com/daisy/MathCAT/pull/1459) | Japanese speech rules, 127 merged PRs<!-- MATHCAT_JA_END -->, now in main ([#936](https://github.com/daisy/MathCAT/pull/936)) |
+| **daisy/MathCAT** | <!-- MATHCAT_JA_START -->[#720-1485](https://github.com/daisy/MathCAT/pull/1485) | Japanese speech rules, 128 merged PRs<!-- MATHCAT_JA_END -->, now in main ([#936](https://github.com/daisy/MathCAT/pull/936)) |
 | **daisy/MathCAT** | [#746](https://github.com/daisy/MathCAT/pull/746) | Japanese navigation announcements for blind readers |
 | **PHPOffice/PHPPresentation** | [#897](https://github.com/PHPOffice/PHPPresentation/pull/897) | PHP 8.4/8.5 static analysis, 144 findings fixed |
 | **project-inclusive/OpenFisca-Japan** | [#479-484](https://github.com/project-inclusive/OpenFisca-Japan/pull/479) | Six welfare benefits added |
@@ -586,7 +586,7 @@ PR review: CodeRabbit ([coderabbit](https://github.com/yasumorishima/coderabbit)
 
 **Kaggle:** <!-- KAGGLE_COMP_STATS_START -->Notebooks Expert | 🥉 15 Bronze Notebook Medals<!-- KAGGLE_COMP_STATS_END -->
 
-**Active:** [Santa 2026](https://www.kaggle.com/competitions/santa-2026) ([search](https://github.com/yasumorishima/kaggle-competitions/tree/main/santa-2026), <!-- RANK_SANTA2026_START -->818/7998<!-- RANK_SANTA2026_END -->) · [Generalist Gaming Agent](https://www.kaggle.com/competitions/generalist-gaming-agent) ([agent](https://github.com/yasumorishima/kaggle-competitions/tree/main/gga), <!-- RANK_GGA_START -->1248/3903<!-- RANK_GGA_END -->)
+**Active:** [Santa 2026](https://www.kaggle.com/competitions/santa-2026) ([search](https://github.com/yasumorishima/kaggle-competitions/tree/main/santa-2026), <!-- RANK_SANTA2026_START -->839/8135<!-- RANK_SANTA2026_END -->) · [Generalist Gaming Agent](https://www.kaggle.com/competitions/generalist-gaming-agent) ([agent](https://github.com/yasumorishima/kaggle-competitions/tree/main/gga), <!-- RANK_GGA_START -->1284/3996<!-- RANK_GGA_END -->)
 
 **Finished 2026:** [Kaggriculture](https://www.kaggle.com/competitions/kaggriculture) ([agent](https://github.com/yasumorishima/kaggle-competitions/tree/main/kaggriculture), <!-- RANK_KAGGRICULTURE_START -->6047/10148<!-- RANK_KAGGRICULTURE_END -->) · [ROGII Wellbore Geology](https://www.kaggle.com/competitions/rogii-wellbore-geology-prediction) (<!-- RANK_ROGII_START -->2545/6125<!-- RANK_ROGII_END -->) · [PS S6E6](https://www.kaggle.com/competitions/playground-series-s6e6) (F1 0.95939) · [Stanford RNA 3D Folding 2](https://www.kaggle.com/competitions/stanford-rna-3d-folding-2) · [BirdCLEF+ 2026](https://www.kaggle.com/competitions/birdclef-2026)
 
