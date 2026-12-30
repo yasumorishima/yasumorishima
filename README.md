@@ -805,7 +805,7 @@ Demo passed on a real phone (2026-09-14) · passkey issue [dfinity/internet-iden
 ---
 
 ## 📈 Career
-* **2024 - Present:** Quality Management @ a semiconductor distributor
+* **2024 - Present:** Business automation with generative AI @ a semiconductor distributor
 * **2008 - 2024:** Semiconductor Manufacturing Process Engineer
   * **2008 - 2014:** Toppan Printing
   * **2014 - 2017:** Toshiba → Toshiba Memory (now Kioxia)
