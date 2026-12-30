@@ -572,7 +572,7 @@ def get_locked_versions(repo: str) -> dict[str, str]:
         return {name.removeprefix("node_modules/"): str(entry["version"])
                 for name, entry in packages.items()
                 if name.startswith("node_modules/") and "version" in entry}
-    except (ValueError, KeyError, TypeError, AttributeError):
+    except (ValueError, KeyError, TypeError, AttributeError, RecursionError):
         return {}
 
 
@@ -585,7 +585,7 @@ def update_stack(readme: str, marker: str, items: list[tuple[str, str, int]],
         return readme
     text = m.group(1)
     for label, package, parts in items:
-        found = re.match(r"\d+(?:\.\d+)*", versions.get(package, ""))
+        found = re.match(r"\d{1,4}(?:\.\d{1,4})*", versions.get(package, ""))
         if found is None:
             print(f"  WARNING: no version for {package}, keeping the old one", file=sys.stderr)
             continue
