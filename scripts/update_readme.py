@@ -31,7 +31,6 @@ TEAM_MIRAI_REPOS = {
     "team-mirai-volunteer/post-checker": "post-checker",
 }
 
-COMPETITIONS_REPO = "yasumorishima/kaggle-competitions"
 
 # Filled in by sync_oss_stats() so the dashboard reuses the same numbers.
 OSS_TOTALS: dict[str, int] = {}
@@ -552,31 +551,28 @@ def update_mathcat_ja(readme: str, prs: tuple[int, int] | None) -> str:
 
 # ---------- Versions in the tech stack lines ----------
 
-# (marker, repository, [(name in the README, npm package, parts of the version shown)])
+# The sites are private, so the versions come from their public docs READMEs. The
+# public-cron repositories refresh those <!--stat:KEY--> markers every month.
+# (marker, docs repository, [(name in this README, stat key)])
 STACKS = [
-    (marker, repo, [("Next.js", "next", 1), ("TypeScript", "typescript", 2),
-                    ("Tailwind CSS", "tailwindcss", 1)])
-    for marker, repo in (("STACK_MINAMI", "minami-baseball-ob"),
-                         ("STACK_FUNNIES", "yokohama-funnies"))
+    (marker, repo, [("Next.js", "next"), ("TypeScript", "typescript"),
+                    ("Tailwind CSS", "tailwind")])
+    for marker, repo in (("STACK_MINAMI", "minami-baseball-ob-docs"),
+                         ("STACK_FUNNIES", "yokohama-funnies-docs"))
 ]
 
 
-def get_locked_versions(repo: str) -> dict[str, str]:
-    """Installed npm versions from package-lock.json; empty when it cannot be read."""
-    output = run_env([
-        "gh", "api", f"repos/yasumorishima/{repo}/contents/package-lock.json",
+def get_site_versions(repo: str) -> dict[str, str]:
+    """Versions from the docs README markers; empty when it cannot be read."""
+    output = run([
+        "gh", "api", f"repos/yasumorishima/{repo}/readme",
         "-H", "Accept: application/vnd.github.raw",
-    ], gh_env())
-    try:
-        packages = json.loads(output or "")["packages"]
-        return {name.removeprefix("node_modules/"): str(entry["version"])
-                for name, entry in packages.items()
-                if name.startswith("node_modules/") and "version" in entry}
-    except (ValueError, KeyError, TypeError, AttributeError, RecursionError):
-        return {}
+    ])
+    return dict(re.findall(
+        r"<!--stat:([a-z_]+)-->(\d{1,4}(?:\.\d{1,4})?)<!--/stat-->", output))
 
 
-def update_stack(readme: str, marker: str, items: list[tuple[str, str, int]],
+def update_stack(readme: str, marker: str, items: list[tuple[str, str]],
                  versions: dict[str, str]) -> str:
     """Rewrite only the numbers inside the marker. An unreadable version keeps the old one."""
     m = re.search(rf"<!-- {marker}_START -->(.*?)<!-- {marker}_END -->", readme, re.DOTALL)
@@ -584,13 +580,11 @@ def update_stack(readme: str, marker: str, items: list[tuple[str, str, int]],
         print(f"  WARNING: {marker} marker not found, skipping", file=sys.stderr)
         return readme
     text = m.group(1)
-    for label, package, parts in items:
-        found = re.match(r"\d{1,4}(?:\.\d{1,4})*", versions.get(package, ""))
-        if found is None:
-            print(f"  WARNING: no version for {package}, keeping the old one", file=sys.stderr)
+    for label, key in items:
+        if key not in versions:
+            print(f"  WARNING: no version for {label}, keeping the old one", file=sys.stderr)
             continue
-        shown = ".".join(found.group(0).split(".")[:parts])
-        text = re.sub(rf"{re.escape(label)} \d+(?:\.\d+)*", f"{label} {shown}", text)
+        text = re.sub(rf"{re.escape(label)} \d+(?:\.\d+)*", f"{label} {versions[key]}", text)
     return replace_marker(readme, marker, text)
 
 
@@ -608,50 +602,6 @@ def update_bronze_in_text(text: str, bronze: int) -> str:
     )
     text = re.sub(r"All \d+ notebooks", f"All {bronze} notebooks", text)
     return text
-
-
-def update_competitions_readme(bronze: int) -> None:
-    token = os.environ.get("CROSS_REPO_PAT", "")
-    if not token:
-        print("  CROSS_REPO_PAT not set, skipping kaggle-competitions update")
-        return
-
-    tmpdir = tempfile.mkdtemp()
-    repo_url = f"https://x-access-token:{token}@github.com/{COMPETITIONS_REPO}.git"
-
-    print(f"  Cloning {COMPETITIONS_REPO}...")
-    result = subprocess.run(
-        ["git", "clone", "--depth=1", repo_url, tmpdir],
-        capture_output=True, text=True, timeout=60,
-    )
-    if result.returncode != 0:
-        print(f"  Clone failed: {result.stderr}", file=sys.stderr)
-        return
-
-    readme_path = Path(tmpdir) / "README.md"
-    original = readme_path.read_text(encoding="utf-8")
-    updated = update_bronze_in_text(original, bronze)
-
-    if updated == original:
-        print("  No change in kaggle-competitions README")
-        return
-
-    readme_path.write_text(updated, encoding="utf-8")
-
-    subprocess.run(
-        ["git", "config", "user.name", "github-actions[bot]"], cwd=tmpdir, check=True
-    )
-    subprocess.run(
-        ["git", "config", "user.email", "github-actions[bot]@users.noreply.github.com"],
-        cwd=tmpdir, check=True,
-    )
-    subprocess.run(["git", "add", "README.md"], cwd=tmpdir, check=True)
-    subprocess.run(
-        ["git", "commit", "-m", f"docs: update bronze medal count to {bronze}"],
-        cwd=tmpdir, check=True,
-    )
-    subprocess.run(["git", "push"], cwd=tmpdir, check=True)
-    print(f"  Pushed kaggle-competitions README (bronze={bronze})")
 
 
 # ---------- Main ----------
@@ -716,7 +666,7 @@ def main():
     # Versions in the tech stack lines
     print("Fetching installed versions...")
     for marker, repo, items in STACKS:
-        readme = update_stack(readme, marker, items, get_locked_versions(repo))
+        readme = update_stack(readme, marker, items, get_site_versions(repo))
 
     # Career years (started 2008)
     career_years = date.today().year - 2008
@@ -762,14 +712,6 @@ def main():
     ]
     for path in dashboard.write(tiles, date.today().isoformat()):
         print(f"  Wrote {path.name}")
-
-    # Cross-repo: kaggle-competitions
-    print("\nUpdating kaggle-competitions README...")
-    try:
-        update_competitions_readme(medals["notebook_bronze"])
-    except Exception as e:
-        print(f"  WARNING: kaggle-competitions update failed: {e}", file=sys.stderr)
-        print("  Continuing without kaggle-competitions update.")
 
 
 if __name__ == "__main__":
