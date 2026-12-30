@@ -146,7 +146,7 @@ Write-up: [stackchan-lab](https://github.com/yasumorishima/stackchan-lab#readme)
 <details>
 <summary>🔧 Technical details</summary>
 
-**[Minami Baseball OB](https://minami-baseball-ob.vercel.app/)** (in production) — <!--ob:active_users-->11<!--/ob--> active users · <!--ob:pages-->47<!--/ob--> pages · <!--ob:db_tables-->23<!--/ob--> DB tables · <!--ob:e2e_tests-->19<!--/ob--> e2e tests · <!--ob:cost-->¥0<!--/ob-->/mo (<!--ob:ts_files-->169<!--/ob--> files, <!--ob:loc-->~23300<!--/ob--> LOC)
+**[Minami Baseball OB](https://minami-baseball-ob.vercel.app/)** (in production) — <!--ob:active_users-->11<!--/ob--> active users · <!--ob:pages-->50<!--/ob--> pages · <!--ob:db_tables-->23<!--/ob--> DB tables · <!--ob:e2e_tests-->19<!--/ob--> e2e tests · <!--ob:cost-->¥0<!--/ob-->/mo (<!--ob:ts_files-->180<!--/ob--> files, <!--ob:loc-->~24500<!--/ob--> LOC)
 
 - **5-tier RBAC**: Next.js Proxy + Supabase RLS
 - **Member pipeline**: Google Form → Apps Script → GitHub Actions → Supabase; no names in Git
@@ -159,7 +159,7 @@ Write-up: [stackchan-lab](https://github.com/yasumorishima/stackchan-lab#readme)
 
 <!-- STACK_MINAMI_START -->`Next.js 16 / TypeScript 5.9 / Tailwind CSS 4 / Supabase / Vercel / GitHub Actions / Google Apps Script / GA4`<!-- STACK_MINAMI_END -->
 
-**[Yokohama Funnies](https://yokohama-funnies.vercel.app/)** (in production) — forked from Minami Baseball OB — <!--fn:players-->23<!--/fn-->-player roster · <!--fn:pages-->48<!--/fn--> pages · <!--fn:db_tables-->32<!--/fn--> DB tables · <!--fn:e2e_tests-->19<!--/fn--> e2e tests · <!--fn:cost-->¥0<!--/fn-->/mo (<!--fn:ts_files-->175<!--/fn--> files, <!--fn:loc-->~24700<!--/fn--> LOC)
+**[Yokohama Funnies](https://yokohama-funnies.vercel.app/)** (in production) — forked from Minami Baseball OB — <!--fn:players-->23<!--/fn-->-player roster · <!--fn:pages-->55<!--/fn--> pages · <!--fn:db_tables-->41<!--/fn--> DB tables · <!--fn:e2e_tests-->19<!--/fn--> e2e tests · <!--fn:cost-->¥0<!--/fn-->/mo (<!--fn:ts_files-->191<!--/fn--> files, <!--fn:loc-->~28200<!--/fn--> LOC)
 
 - **5-tier RBAC** with Google OAuth
 - **Approve by merge**: a form request becomes a PR; merging grants the role
