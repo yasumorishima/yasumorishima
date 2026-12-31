@@ -57,14 +57,14 @@ Manufacturing Engineer & Data Analyst with <!-- CAREER_YEARS_START -->18<!-- CAR
 <details>
 <summary>🔧 Technical details</summary>
 
-**Voice loop** — Stack-chan (`M5STACK-K151`) on a self-hosted Raspberry Pi 5 server — 19 server tools · 11 device tools over MCP · sings 16 cheer songs · stock firmware
+**Voice loop** — Stack-chan (`M5STACK-K151`) on a self-hosted Raspberry Pi 5 server — 22 server tools · 11 device tools over MCP · sings 14 team cheer songs and 14 for players · stock firmware
 
 | Stage | |
 | --- | --- |
 | Speech in | sherpa-onnx / ReazonSpeech, on the Pi |
 | Reply | hosted 120B model, free tier |
 | Speech out | Open JTalk on the Pi (0.27s / sentence), tuned for a small speaker |
-| Tools | weather, markets, news, quake / typhoon, trains, baseball, cheer songs, … |
+| Tools | weather, markets, single stocks, news, Wikipedia, quake / typhoon, trains, baseball, cheer songs, … |
 | Device tools | camera, head, LED, volume, screen, battery |
 | Interrupting | server stops audio and listens at a silent point |
 | Latency | spoken sentence by sentence while the reply streams |
@@ -104,7 +104,7 @@ Write-up: [stackchan-lab](https://github.com/yasumorishima/stackchan-lab#readme)
 
 <table>
 <tr>
-<td align="center" width="50%" valign="top"><a href="https://github.com/yasumorishima/3d-prints"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/3d-prints.svg" height="150" alt="A 3D printer: things I printed"></a><br><b><a href="https://github.com/yasumorishima/3d-prints">3d-prints</a></b><br><sub>What I printed, with links to the original models</sub></td>
+<td align="center" width="50%" valign="top"><a href="https://github.com/yasumorishima/3d-prints"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/prints.webp" height="150" alt="3D models of a Yokohama high school and Yokohama Stadium, and a printed bookend"></a><br><b><a href="https://github.com/yasumorishima/3d-prints">3d-prints</a></b><br><sub>What I designed and printed, with links to the original models</sub></td>
 <td align="center" width="50%" valign="top"><a href="https://github.com/yasumorishima/3d-prints-private"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/3d-prints-private.svg" height="150" alt="Private 3D models"></a><br><b><a href="https://github.com/yasumorishima/3d-prints-private">3d-prints-private</a></b> 🔒 <i>(private, models I can't share)</i><br><sub>Downloaded models and personal measurements</sub></td>
 </tr>
 </table>
@@ -117,9 +117,12 @@ Write-up: [stackchan-lab](https://github.com/yasumorishima/stackchan-lab#readme)
 
 <table>
 <tr>
-<td align="center" width="50%" valign="top"><a href="https://github.com/yasumorishima/plateau-3d"><img src="https://raw.githubusercontent.com/yasumorishima/plateau-3d/main/docs/images/minatomirai.jpg" height="150" alt="Minato Mirai, Yokohama in 3D, seen from the sea"></a><br><b><a href="https://github.com/yasumorishima/plateau-3d">plateau-3d</a></b> · <a href="https://yasumorishima.github.io/plateau-3d/">▶ App</a><br><sub>Drawing Japanese cities in 3D from open city models, starting with Yokohama</sub></td>
+<td align="center" width="50%" valign="top"><a href="https://github.com/yasumorishima/plateau-3d"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/plateau-fly.webp" width="400" alt="Flying over Minato Mirai at sunset, Asakusa by day and Tokyo Tower at night, all in 3D"></a><br><b><a href="https://github.com/yasumorishima/plateau-3d">plateau-3d</a></b> · <a href="https://yasumorishima.github.io/plateau-3d/">▶ Fly</a><br><sub>Fly over 64 places in 51 Japanese cities, by day, at sunset or at night</sub></td>
+<td align="center" width="50%" valign="top"><a href="https://github.com/yasumorishima/plateau-3d#街を歩く横浜関内"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/plateau-walk.webp" width="400" alt="A seagull walks through Kannai, Yokohama, then the water of the assumed tsunami rises around it"></a><br><b><a href="https://github.com/yasumorishima/plateau-3d#街を歩く横浜関内">Walk in Yokohama</a></b> · <a href="https://yasumorishima.github.io/plateau-3d/walk.html">▶ Walk</a><br><sub>Walk as a seagull and see assumed flood depths and shelters (for reference only)</sub></td>
 </tr>
 </table>
+
+<sub>Made from 3D city models (Project PLATEAU, MLIT) and GSI tiles.</sub>
 
 `Project PLATEAU / 3D Tiles / three.js`
 
@@ -177,13 +180,18 @@ Write-up: [stackchan-lab](https://github.com/yasumorishima/stackchan-lab#readme)
 
 ## ⚾ Baseball Analytics
 
-<p align="center"><a href="https://github.com/yasumorishima/mlb-statcast-visualization"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/pitch3d.gif" width="640" alt="Rotating 3D view of Yoshinobu Yamamoto's four-seam, splitter and curveball paths in 2026"></a><br><sub>Real pitch paths from Statcast: they leave the hand together and arrive about a foot apart</sub></p>
+<table>
+<tr>
+<td align="center" width="55%" valign="top"><a href="https://github.com/yasumorishima/mlb-statcast-visualization"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/pitch3d.gif" height="220" alt="Rotating 3D view of Yoshinobu Yamamoto's four-seam, splitter and curveball paths in 2026"></a><br><sub>Real pitch paths from Statcast: they leave the hand together and arrive about a foot apart</sub></td>
+<td align="center" width="45%" valign="top"><a href="https://github.com/yasumorishima/baseball-cv"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/cv.webp" height="220" alt="3D replay of a pitch made from one phone video, with the elbow angle and stride length"></a><br><b><a href="https://github.com/yasumorishima/baseball-cv">Phone video → 3D replay</a></b> · <a href="https://yasumorishima.github.io/baseball-cv/replay.html">▶ Turn it</a><br><sub>One phone clip of a pitch, turned into 3D</sub></td>
+</tr>
+</table>
 
 <table>
 <tr>
-<td align="center" width="33%" valign="top"><a href="https://github.com/yasumorishima/mlb-win-probability"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/winprob.jpg" height="120" alt="MLB win probability site"></a><br><b><a href="https://github.com/yasumorishima/mlb-win-probability">MLB Win Probability</a></b> · <a href="https://yasumorishima.github.io/mlb-win-probability/">▶ App</a><br><sub>Win chances, play by play</sub></td>
-<td align="center" width="33%" valign="top"><a href="https://github.com/yasumorishima/npb-prediction"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/npb.jpg" height="120" alt="NPB 2026 prediction app"></a><br><b><a href="https://github.com/yasumorishima/npb-prediction">NPB Prediction</a></b> · <a href="https://yasumorishima.github.io/npb-prediction/">▶ App</a><br><sub>Japanese pro baseball season forecasts</sub></td>
-<td align="center" width="33%" valign="top"><a href="https://github.com/yasumorishima/wbc-scouting"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/wbc.gif" height="120" alt="WBC 2026 scouting reports"></a><br><b><a href="https://github.com/yasumorishima/wbc-scouting">WBC 2026 Scouting</a></b> · <a href="https://yasumorishima.github.io/wbc-scouting/">▶ App</a><br><sub>All 47 games, and each player's MLB data</sub></td>
+<td align="center" width="33%" valign="top"><a href="https://github.com/yasumorishima/mlb-win-probability"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/winprob.webp" height="120" alt="A walk-off home run replayed in a 3D ballpark while the win probability goes from 29% to 100%"></a><br><b><a href="https://github.com/yasumorishima/mlb-win-probability">MLB Win Probability</a></b> · <a href="https://yasumorishima.github.io/mlb-win-probability/">▶ App</a><br><sub>Games replayed in 3D, with win chances play by play</sub></td>
+<td align="center" width="33%" valign="top"><a href="https://github.com/yasumorishima/npb-prediction"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/npb.webp" height="120" alt="Predicted and real wins of the 12 NPB teams as columns in 3D ballparks"></a><br><b><a href="https://github.com/yasumorishima/npb-prediction">NPB Prediction</a></b> · <a href="https://yasumorishima.github.io/npb-prediction/">▶ App</a><br><sub>Season forecasts, checked against the real 2026 results</sub></td>
+<td align="center" width="33%" valign="top"><a href="https://github.com/yasumorishima/wbc-scouting"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/wbc.webp" height="120" alt="The go-ahead double of the WBC 2026 final replayed in 3D"></a><br><b><a href="https://github.com/yasumorishima/wbc-scouting">WBC 2026 Scouting</a></b> · <a href="https://yasumorishima.github.io/wbc-scouting/">▶ App</a><br><sub>All 47 games replayed in 3D</sub></td>
 </tr>
 <tr>
 <td align="center" width="33%" valign="top"><a href="https://github.com/yasumorishima/mlb-statcast-visualization"><img src="https://raw.githubusercontent.com/yasumorishima/mlb-statcast-visualization/main/update-2026/kikuchi_2026.gif" height="120" alt="Yusei Kikuchi pitch mix by year"></a><br><b><a href="https://github.com/yasumorishima/mlb-statcast-visualization">Statcast Analyses</a></b><br><sub>How Japanese MLB pitchers changed</sub></td>
@@ -191,8 +199,8 @@ Write-up: [stackchan-lab](https://github.com/yasumorishima/stackchan-lab#readme)
 <td align="center" width="33%" valign="top"><a href="https://github.com/yasumorishima/mlb-pitch-forecast"><img src="https://raw.githubusercontent.com/yasumorishima/mlb-pitch-forecast/main/docs/images/example_prediction.png" height="120" alt="Next pitch prediction chart"></a><br><b><a href="https://github.com/yasumorishima/mlb-pitch-forecast">Next-Pitch Forecast</a></b><br><sub>Guessing the next pitch type</sub></td>
 </tr>
 <tr>
-<td align="center" width="33%" valign="top"><a href="https://github.com/yasumorishima/mlb-bat-tracking-dashboard"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/bat.jpg" height="120" alt="Bat speed leaderboard"></a><br><b><a href="https://github.com/yasumorishima/mlb-bat-tracking-dashboard">Bat Tracking</a></b> · <a href="https://yasumorishima.github.io/mlb-bat-tracking-dashboard/">▶ App</a><br><sub>Who swings the fastest</sub></td>
-<td align="center" width="33%" valign="top"><a href="https://github.com/yasumorishima/baseball-mlops"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/mlops.jpg" height="120" alt="Baseball MLOps app"></a><br><b><a href="https://github.com/yasumorishima/baseball-mlops">Baseball MLOps</a></b> · <a href="https://yasumorishima.github.io/baseball-mlops/">▶ App</a><br><sub>Next-season forecasts, checked against 2026</sub></td>
+<td align="center" width="33%" valign="top"><a href="https://github.com/yasumorishima/mlb-bat-tracking-dashboard"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/bat.webp" height="120" alt="Ohtani, Judge and an average hitter swinging side by side in 3D"></a><br><b><a href="https://github.com/yasumorishima/mlb-bat-tracking-dashboard">Bat Tracking</a></b> · <a href="https://yasumorishima.github.io/mlb-bat-tracking-dashboard/">▶ App</a><br><sub>Swings compared side by side in 3D</sub></td>
+<td align="center" width="33%" valign="top"><a href="https://github.com/yasumorishima/baseball-mlops"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/mlops.webp" height="120" alt="Player forecasts for 2026 dropping as balls where the real result landed"></a><br><b><a href="https://github.com/yasumorishima/baseball-mlops">Baseball MLOps</a></b> · <a href="https://yasumorishima.github.io/baseball-mlops/">▶ App</a><br><sub>Next-season forecasts, checked against 2026</sub></td>
 <td align="center" width="33%" valign="top"><a href="https://github.com/yasumorishima/pitching-pose-one-camera"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/pose.gif" height="120" alt="Pitching skeleton from one camera"></a><br><b><a href="https://github.com/yasumorishima/pitching-pose-one-camera">Pitching Pose</a></b><br><sub>Pitching form from one video</sub></td>
 </tr>
 </table>
@@ -355,13 +363,13 @@ Also in baseball-cv: [comparison with professional players](https://github.com/y
 
 <table>
 <tr>
-<td align="center" width="33%" valign="top"><a href="https://github.com/yasumorishima/japan-geohazard-monitor"><img src="https://raw.githubusercontent.com/yasumorishima/japan-geohazard-monitor/master/docs/screenshot.png" height="120" alt="Earthquake monitoring dashboard"></a><br><b><a href="https://github.com/yasumorishima/japan-geohazard-monitor">Japan Geohazard Monitor</a></b><br><sub>Research on forecasting big earthquakes</sub></td>
-<td align="center" width="33%" valign="top"><a href="https://github.com/yasumorishima/hormuz-ship-tracker"><img src="https://raw.githubusercontent.com/yasumorishima/hormuz-ship-tracker/master/docs/screenshot.png" height="120" alt="Ship tracker map"></a><br><b><a href="https://github.com/yasumorishima/hormuz-ship-tracker">Persian Gulf Ship Tracker</a></b> · <a href="https://yasumorishima.github.io/hormuz-ship-tracker/">▶ App</a><br><sub>Ships seen by radio and satellite radar</sub></td>
-<td align="center" width="33%" valign="top"><a href="https://github.com/yasumorishima/japan-wildlife-sightings"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/wildlife.jpg" height="120" alt="Wildlife sightings map"></a><br><b><a href="https://github.com/yasumorishima/japan-wildlife-sightings">Wildlife Sightings</a></b> · <a href="https://yasumorishima.github.io/japan-wildlife-sightings/">▶ App</a><br><sub>Bear sightings across Japan on one map</sub></td>
+<td align="center" width="33%" valign="top"><a href="https://github.com/yasumorishima/japan-geohazard-monitor"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/geohazard.webp" height="120" alt="Turning 3D map of earthquakes under Japan"></a><br><b><a href="https://github.com/yasumorishima/japan-geohazard-monitor">Japan Geohazard Monitor</a></b><br><sub>Research on forecasting big earthquakes</sub></td>
+<td align="center" width="33%" valign="top"><a href="https://github.com/yasumorishima/hormuz-ship-tracker"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/ship.webp" height="120" alt="3D map of radar detections in the Strait of Hormuz"></a><br><b><a href="https://github.com/yasumorishima/hormuz-ship-tracker">Persian Gulf Ship Tracker</a></b> · <a href="https://yasumorishima.github.io/hormuz-ship-tracker/">▶ App</a><br><sub>Ships seen by radio and satellite radar</sub></td>
+<td align="center" width="33%" valign="top"><a href="https://github.com/yasumorishima/japan-wildlife-sightings"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/wildlife.webp" height="120" alt="Turning 3D map of wildlife sightings around Akita, taller columns where there were more"></a><br><b><a href="https://github.com/yasumorishima/japan-wildlife-sightings">Wildlife Sightings</a></b> · <a href="https://yasumorishima.github.io/japan-wildlife-sightings/">▶ App</a><br><sub>Bear sightings across Japan on one map</sub></td>
 </tr>
 <tr>
-<td align="center" width="33%" valign="top"><a href="https://github.com/yasumorishima/earth-vital-signs"><img src="https://raw.githubusercontent.com/yasumorishima/earth-vital-signs/main/kaggle/cover.jpg" height="120" alt="Earth with a rising temperature line"></a><br><b><a href="https://github.com/yasumorishima/earth-vital-signs">Earth Vital Signs</a></b><br><sub>Sea ice, CO2 and temperature, daily</sub></td>
-<td align="center" width="33%" valign="top"><a href="https://github.com/yasumorishima/japan-road-traffic"><img src="https://raw.githubusercontent.com/yasumorishima/japan-road-traffic/main/docs/figures/day_japan.gif" height="120" alt="Animated map of traffic across Japan"></a><br><b><a href="https://github.com/yasumorishima/japan-road-traffic">Japan Road Traffic</a></b><br><sub>A day of highway traffic, animated</sub></td>
+<td align="center" width="33%" valign="top"><a href="https://github.com/yasumorishima/earth-vital-signs"><img src="https://raw.githubusercontent.com/yasumorishima/earth-vital-signs/charts/globe.gif" height="120" alt="Turning globe showing where the sea is warmer or colder than normal"></a><br><b><a href="https://github.com/yasumorishima/earth-vital-signs">Earth Vital Signs</a></b> · <a href="https://yasumorishima.github.io/earth-vital-signs/globe.html">▶ App</a><br><sub>Sea ice, CO2 and temperature, daily</sub></td>
+<td align="center" width="33%" valign="top"><a href="https://github.com/yasumorishima/japan-road-traffic"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/road.webp" height="120" alt="Turning 3D map of traffic across Japan through a workday"></a><br><b><a href="https://github.com/yasumorishima/japan-road-traffic">Japan Road Traffic</a></b> · <a href="https://yasumorishima.github.io/japan-road-traffic/">▶ App</a><br><sub>A day of highway traffic, animated</sub></td>
 <td align="center" width="33%" valign="top"><a href="https://github.com/yasumorishima/realtime-open-data"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/cards/geo.png" height="120" alt="Japan earthquake map"></a><br><b><a href="https://github.com/yasumorishima/realtime-open-data">All open-data projects</a></b><br><sub>Index of every realtime project</sub></td>
 </tr>
 </table>
@@ -446,7 +454,7 @@ Also in baseball-cv: [comparison with professional players](https://github.com/y
 <details>
 <summary>Approach</summary>
 
-No cloud OCR, no generative model; the same page always reads the same.
+Scorebooks: Claude reads each column and the rules of baseball check the result. PDFs: a glyph table, no generative model at run time, so the same page always reads the same.
 
 </details>
 
@@ -455,11 +463,19 @@ No cloud OCR, no generative model; the same page always reads the same.
 <details>
 <summary>Where it stands</summary>
 
-Paper scorebook photos → at-bat data · OpenCV on a Raspberry Pi 5 · constraint solver · 33 graded sheets
+Paper scorebook photos → line score and batting stats · Claude reads one inning column at a time · a person checks the marked cells
+
+| 33 sheets, one team, one printed form (2026-10-21) | Match |
+| --- | --- |
+| Plate-appearance results, cell by cell | 859 / 941 = **91%** |
+| Runs scored, cell by cell | 913 / 923 = 99% |
+| Whole line score, every inning right | 25 / 33 sheets |
+
+Before 2026-10 the reader was my own OpenCV + constraint solver, on a Raspberry Pi 5:
 
 | Configuration | Score |
 | --- | --- |
-| Shipped default | 366 / 396 = **92%** |
+| Default at the time | 366 / 396 = **92%** |
 | No grid facts handed over | 363 / 396 = 92% |
 | Every recognition in-house | 321 / 396 = 81% (with ledger), **283 / 396 = 71%** (none) |
 | Hardest mark class: template → + solver | 76% → **93%** |
@@ -470,7 +486,7 @@ Paper scorebook photos → at-bat data · OpenCV on a Raspberry Pi 5 · constrai
 </details>
 
 <details>
-<summary>What the last rounds changed</summary>
+<summary>What the last rounds of the old reader changed</summary>
 
 | Change | Result |
 | --- | --- |
@@ -741,7 +757,7 @@ Demo passed on a real phone (2026-09-14) · passkey issue [dfinity/internet-iden
 
 | Package | Description |
 |---------|-------------|
-| [savant-extras](https://github.com/yasumorishima/savant-extras) | 17 Baseball Savant leaderboards · [PyPI](https://pypi.org/project/savant-extras/) |
+| [savant-extras](https://github.com/yasumorishima/savant-extras) | 20+ Baseball Savant leaderboards · [PyPI](https://pypi.org/project/savant-extras/) |
 | [baseball-field-viz](https://github.com/yasumorishima/baseball-field-viz) | Field drawing, spray and zone charts · [PyPI](https://pypi.org/project/baseball-field-viz/) |
 | [kaggle-notebook-deploy](https://github.com/yasumorishima/kaggle-notebook-deploy) | Deploy Kaggle Notebooks via `git push` · [PyPI](https://pypi.org/project/kaggle-notebook-deploy/) |
 | [kaggle-wandb-sync](https://github.com/yasumorishima/kaggle-wandb-sync) | Sync W&B offline runs from Kaggle · [PyPI](https://pypi.org/project/kaggle-wandb-sync/) |
