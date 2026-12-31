@@ -16,6 +16,18 @@
       "user": "yasunorim"
     },
     {
+      "marker": "RANK_NAMETHATLLM",
+      "source": "kaggle",
+      "slug": "name-that-llm",
+      "user": "yasunorim"
+    },
+    {
+      "marker": "RANK_QCC",
+      "source": "kaggle",
+      "slug": "google-verifiable-quantum-circuit-compilation",
+      "user": "yasunorim"
+    },
+    {
       "marker": "RANK_KAGGRICULTURE",
       "source": "kaggle",
       "slug": "kaggriculture",
