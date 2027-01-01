@@ -1,5 +1,5 @@
 # Yasunori Morishima (盛島康徳)
-Manufacturing Engineer & Data Analyst with <!-- CAREER_YEARS_START -->18<!-- CAREER_YEARS_END --> years of experience, specializing in data analysis, open source contribution, and business automation.
+Manufacturing Engineer & Data Analyst with <!-- CAREER_YEARS_START -->19<!-- CAREER_YEARS_END --> years of experience, specializing in data analysis, open source contribution, and business automation.
 
 [![Findy Skill Deviation](https://img.shields.io/badge/Findy_Skill_Deviation-73.0-blue)](https://findy-code.io/skills-share/f6fUT0vdoVeI4) <sub>2026-06-01時点: 73.0</sub>
 
@@ -557,7 +557,7 @@ Characters drawn as vector outlines, so there is no text to copy. The usual answ
 | **hotosm/openaerialmap** | [#289](https://github.com/hotosm/openaerialmap/pull/289) | STAC ingester dropping the wrong record |
 | **apache/fineract-backoffice-ui** | [#321](https://github.com/apache/fineract-backoffice-ui/pull/321) | Accounting screen translations |
 | **daisy/MathCAT** | [#665](https://github.com/daisy/MathCAT/pull/665) | Chemistry assertions that could never fail |
-| **daisy/MathCAT** | <!-- MATHCAT_JA_START -->[#720-1485](https://github.com/daisy/MathCAT/pull/1485) | Japanese speech rules, 128 merged PRs<!-- MATHCAT_JA_END -->, now in main ([#936](https://github.com/daisy/MathCAT/pull/936)), plus math braille |
+| **daisy/MathCAT** | <!-- MATHCAT_JA_START -->[#720-1509](https://github.com/daisy/MathCAT/pull/1509) | Japanese speech rules, 132 merged PRs<!-- MATHCAT_JA_END -->, now in main ([#936](https://github.com/daisy/MathCAT/pull/936)), plus math braille |
 | **daisy/MathCAT** | [#746](https://github.com/daisy/MathCAT/pull/746) | Japanese navigation announcements |
 | **PHPOffice/PHPPresentation** | [#897](https://github.com/PHPOffice/PHPPresentation/pull/897) | PHP 8.4/8.5 static analysis, 144 findings fixed |
 | **project-inclusive/OpenFisca-Japan** | [#479-484](https://github.com/project-inclusive/OpenFisca-Japan/pull/479), [#508](https://github.com/project-inclusive/OpenFisca-Japan/pull/508) | Seven welfare benefits added |
@@ -603,7 +603,7 @@ PR review: CodeRabbit ([coderabbit](https://github.com/yasumorishima/coderabbit)
 
 **Kaggle:** <!-- KAGGLE_COMP_STATS_START -->Notebooks Expert | 🥉 15 Bronze Notebook Medals<!-- KAGGLE_COMP_STATS_END -->
 
-**Active:** [Santa 2026](https://www.kaggle.com/competitions/santa-2026) ([search](https://github.com/yasumorishima/kaggle-competitions/tree/main/santa-2026), <!-- RANK_SANTA2026_START -->798/8267<!-- RANK_SANTA2026_END -->) · [Generalist Gaming Agent](https://www.kaggle.com/competitions/generalist-gaming-agent) ([agent](https://github.com/yasumorishima/kaggle-competitions/tree/main/gga), <!-- RANK_GGA_START -->1316/4088<!-- RANK_GGA_END -->) · [Name That LLM](https://www.kaggle.com/competitions/name-that-llm) ([code](https://github.com/yasumorishima/kaggle-competitions/tree/main/name-that-llm), <!-- RANK_NAMETHATLLM_START -->5348/12340<!-- RANK_NAMETHATLLM_END -->) · [Google Quantum Circuit Compilation](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation) ([code](https://github.com/yasumorishima/kaggle-competitions/tree/main/qcc), <!-- RANK_QCC_START -->2702/6127<!-- RANK_QCC_END -->)
+**Active:** [Santa 2026](https://www.kaggle.com/competitions/santa-2026) ([search](https://github.com/yasumorishima/kaggle-competitions/tree/main/santa-2026), <!-- RANK_SANTA2026_START -->949/8360<!-- RANK_SANTA2026_END -->) · [Generalist Gaming Agent](https://www.kaggle.com/competitions/generalist-gaming-agent) ([agent](https://github.com/yasumorishima/kaggle-competitions/tree/main/gga), <!-- RANK_GGA_START -->1350/4171<!-- RANK_GGA_END -->) · [Name That LLM](https://www.kaggle.com/competitions/name-that-llm) ([code](https://github.com/yasumorishima/kaggle-competitions/tree/main/name-that-llm), <!-- RANK_NAMETHATLLM_START -->5506/12496<!-- RANK_NAMETHATLLM_END -->) · [Google Quantum Circuit Compilation](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation) ([code](https://github.com/yasumorishima/kaggle-competitions/tree/main/qcc), <!-- RANK_QCC_START -->2767/6190<!-- RANK_QCC_END -->)
 
 **Finished 2026:** [Kaggriculture](https://www.kaggle.com/competitions/kaggriculture) ([agent](https://github.com/yasumorishima/kaggle-competitions/tree/main/kaggriculture), <!-- RANK_KAGGRICULTURE_START -->6047/10148<!-- RANK_KAGGRICULTURE_END -->) · [ROGII Wellbore Geology](https://www.kaggle.com/competitions/rogii-wellbore-geology-prediction) (<!-- RANK_ROGII_START -->2545/6125<!-- RANK_ROGII_END -->) · [PS S6E6](https://www.kaggle.com/competitions/playground-series-s6e6) (F1 0.95939) · [Stanford RNA 3D Folding 2](https://www.kaggle.com/competitions/stanford-rna-3d-folding-2) · [BirdCLEF+ 2026](https://www.kaggle.com/competitions/birdclef-2026)
 
