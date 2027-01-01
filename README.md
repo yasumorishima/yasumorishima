@@ -1,5 +1,5 @@
 # Yasunori Morishima (盛島康徳)
-Manufacturing Engineer & Data Analyst with <!-- CAREER_YEARS_START -->18<!-- CAREER_YEARS_END --> years of experience, specializing in data analysis, open source contribution, and business automation.
+Manufacturing Engineer & Data Analyst with <!-- CAREER_YEARS_START -->19<!-- CAREER_YEARS_END --> years of experience, specializing in data analysis, open source contribution, and business automation.
 
 [![Findy Skill Deviation](https://img.shields.io/badge/Findy_Skill_Deviation-73.0-blue)](https://findy-code.io/skills-share/f6fUT0vdoVeI4) <sub>2026-06-01時点: 73.0</sub>
 
@@ -533,7 +533,7 @@ Characters drawn as vector outlines, so there is no text to copy. The usual answ
 
 ## 🌐 Open Source Contributions
 
-**Open source:** <!-- OSS_STATS_START -->(248 PRs / 202 Merged)<!-- OSS_STATS_END --> across 49 repositories. See [oss-contributions](https://github.com/yasumorishima/oss-contributions) for full details.
+**Open source:** <!-- OSS_STATS_START -->(251 PRs / 204 Merged)<!-- OSS_STATS_END --> across 49 repositories. See [oss-contributions](https://github.com/yasumorishima/oss-contributions) for full details.
 
 <a href="https://github.com/dfinity/icp-js-core/pull/1270"><img src="https://github.com/dfinity.png?size=96" width="44" height="44" alt="dfinity" title="dfinity"></a> <a href="https://github.com/line/line-bot-mcp-server/pull/369"><img src="https://github.com/line.png?size=96" width="44" height="44" alt="line" title="line"></a> <a href="https://github.com/daisy/MathCAT/pull/936"><img src="https://github.com/daisy.png?size=96" width="44" height="44" alt="daisy" title="daisy"></a> <a href="https://github.com/codeforjapan/mapprint/pull/563"><img src="https://github.com/codeforjapan.png?size=96" width="44" height="44" alt="codeforjapan" title="codeforjapan"></a> <a href="https://github.com/team-mirai"><img src="https://github.com/team-mirai.png?size=96" width="44" height="44" alt="team-mirai" title="team-mirai"></a> <a href="https://github.com/pyomeca/ezc3d/pull/384"><img src="https://github.com/pyomeca.png?size=96" width="44" height="44" alt="pyomeca" title="pyomeca"></a> <a href="https://github.com/hotosm/openaerialmap/pull/289"><img src="https://github.com/hotosm.png?size=96" width="44" height="44" alt="hotosm" title="hotosm"></a> <a href="https://github.com/apache/fineract-backoffice-ui/pull/321"><img src="https://github.com/apache.png?size=96" width="44" height="44" alt="apache" title="apache"></a> <a href="https://github.com/MobilityData/gtfs-validator/pull/2177"><img src="https://github.com/MobilityData.png?size=96" width="44" height="44" alt="MobilityData" title="MobilityData"></a> <a href="https://github.com/PHPOffice/PHPPresentation/pull/897"><img src="https://github.com/PHPOffice.png?size=96" width="44" height="44" alt="PHPOffice" title="PHPOffice"></a> <a href="https://github.com/sugarlabs/musicblocks-v4/pull/774"><img src="https://github.com/sugarlabs.png?size=96" width="44" height="44" alt="sugarlabs" title="sugarlabs"></a>
 
@@ -557,16 +557,15 @@ Characters drawn as vector outlines, so there is no text to copy. The usual answ
 | **hotosm/openaerialmap** | [#289](https://github.com/hotosm/openaerialmap/pull/289) | STAC ingester dropping the wrong record |
 | **apache/fineract-backoffice-ui** | [#321](https://github.com/apache/fineract-backoffice-ui/pull/321) | Accounting screen translations |
 | **daisy/MathCAT** | [#665](https://github.com/daisy/MathCAT/pull/665) | Chemistry assertions that could never fail |
-| **daisy/MathCAT** | <!-- MATHCAT_JA_START -->[#720-1485](https://github.com/daisy/MathCAT/pull/1485) | Japanese speech rules, 128 merged PRs<!-- MATHCAT_JA_END -->, now in main ([#936](https://github.com/daisy/MathCAT/pull/936)), plus math braille |
+| **daisy/MathCAT** | <!-- MATHCAT_JA_START -->[#720-1509](https://github.com/daisy/MathCAT/pull/1509) | Japanese speech rules, 132 merged PRs<!-- MATHCAT_JA_END -->, now in main ([#936](https://github.com/daisy/MathCAT/pull/936)), plus math braille |
 | **daisy/MathCAT** | [#746](https://github.com/daisy/MathCAT/pull/746) | Japanese navigation announcements |
 | **PHPOffice/PHPPresentation** | [#897](https://github.com/PHPOffice/PHPPresentation/pull/897) | PHP 8.4/8.5 static analysis, 144 findings fixed |
-| **project-inclusive/OpenFisca-Japan** | [#479-484](https://github.com/project-inclusive/OpenFisca-Japan/pull/479) | Six welfare benefits added |
+| **project-inclusive/OpenFisca-Japan** | [#479-484](https://github.com/project-inclusive/OpenFisca-Japan/pull/479), [#508](https://github.com/project-inclusive/OpenFisca-Japan/pull/508) | Seven welfare benefits added |
 | **MobilityData/gtfs-validator** | [#2177](https://github.com/MobilityData/gtfs-validator/pull/2177) | Require stop IDs on transfers |
 | **sugarlabs/musicblocks-v4** | [#774](https://github.com/sugarlabs/musicblocks-v4/pull/774) | Palette interaction tests |
 | **AtsushiSakai/PythonRobotics** | [#1408](https://github.com/AtsushiSakai/PythonRobotics/pull/1408) | CI on Python 3.14 |
 | **optuna/optuna** | — | Hyperparameter optimization framework |
 | **pandas-dev/pandas** | — | Data analysis library |
-| **jldbc/pybaseball** | [#514](https://github.com/jldbc/pybaseball/pull/514) | Fixes & pandas 3 support |
 
 <details>
 <summary>team-mirai — Civic Tech OSS (<!-- TEAM_MIRAI_STATS_START -->26 PRs (14 Merged / 4 Open / 8 Closed)<!-- TEAM_MIRAI_STATS_END -->)</summary>
@@ -604,7 +603,7 @@ PR review: CodeRabbit ([coderabbit](https://github.com/yasumorishima/coderabbit)
 
 **Kaggle:** <!-- KAGGLE_COMP_STATS_START -->Notebooks Expert | 🥉 15 Bronze Notebook Medals<!-- KAGGLE_COMP_STATS_END -->
 
-**Active:** [Santa 2026](https://www.kaggle.com/competitions/santa-2026) ([search](https://github.com/yasumorishima/kaggle-competitions/tree/main/santa-2026), <!-- RANK_SANTA2026_START -->794/8260<!-- RANK_SANTA2026_END -->) · [Generalist Gaming Agent](https://www.kaggle.com/competitions/generalist-gaming-agent) ([agent](https://github.com/yasumorishima/kaggle-competitions/tree/main/gga), <!-- RANK_GGA_START -->1315/4086<!-- RANK_GGA_END -->) · [Name That LLM](https://www.kaggle.com/competitions/name-that-llm) ([code](https://github.com/yasumorishima/kaggle-competitions/tree/main/name-that-llm), <!-- RANK_NAMETHATLLM_START -->5341/12329<!-- RANK_NAMETHATLLM_END -->) · [Google Quantum Circuit Compilation](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation) ([code](https://github.com/yasumorishima/kaggle-competitions/tree/main/qcc), <!-- RANK_QCC_START -->2695/6121<!-- RANK_QCC_END -->)
+**Active:** [Santa 2026](https://www.kaggle.com/competitions/santa-2026) ([search](https://github.com/yasumorishima/kaggle-competitions/tree/main/santa-2026), <!-- RANK_SANTA2026_START -->949/8360<!-- RANK_SANTA2026_END -->) · [Generalist Gaming Agent](https://www.kaggle.com/competitions/generalist-gaming-agent) ([agent](https://github.com/yasumorishima/kaggle-competitions/tree/main/gga), <!-- RANK_GGA_START -->1350/4171<!-- RANK_GGA_END -->) · [Name That LLM](https://www.kaggle.com/competitions/name-that-llm) ([code](https://github.com/yasumorishima/kaggle-competitions/tree/main/name-that-llm), <!-- RANK_NAMETHATLLM_START -->5506/12496<!-- RANK_NAMETHATLLM_END -->) · [Google Quantum Circuit Compilation](https://www.kaggle.com/competitions/google-verifiable-quantum-circuit-compilation) ([code](https://github.com/yasumorishima/kaggle-competitions/tree/main/qcc), <!-- RANK_QCC_START -->2767/6190<!-- RANK_QCC_END -->)
 
 **Finished 2026:** [Kaggriculture](https://www.kaggle.com/competitions/kaggriculture) ([agent](https://github.com/yasumorishima/kaggle-competitions/tree/main/kaggriculture), <!-- RANK_KAGGRICULTURE_START -->6047/10148<!-- RANK_KAGGRICULTURE_END -->) · [ROGII Wellbore Geology](https://www.kaggle.com/competitions/rogii-wellbore-geology-prediction) (<!-- RANK_ROGII_START -->2545/6125<!-- RANK_ROGII_END -->) · [PS S6E6](https://www.kaggle.com/competitions/playground-series-s6e6) (F1 0.95939) · [Stanford RNA 3D Folding 2](https://www.kaggle.com/competitions/stanford-rna-3d-folding-2) · [BirdCLEF+ 2026](https://www.kaggle.com/competitions/birdclef-2026)
 
