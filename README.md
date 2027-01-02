@@ -771,15 +771,15 @@ Demo passed on a real phone (2026-09-14) · passkey issue [dfinity/internet-iden
 
 <a href="https://iqjbc-7aaaa-aaaaj-qnnsa-cai.icp0.io/"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/sansuu-shogi-sora.gif" width="360" alt="Learning Site: an arithmetic drill, a block program where a cat catches apples, a box unfolding into its net and filling with cubes, tonight's sky and a shogi game, running on three phones"></a> <a href="https://iqjbc-7aaaa-aaaaj-qnnsa-cai.icp0.io/#/program"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/robot-baseball.gif" width="360" alt="Left: a child draws a room, programs the robot vacuum to clean it, and gets a QR code for a friend. Right: a baseball robot programmed with blocks turns a triple play. The block in use lights up"></a> <a href="https://iqjbc-7aaaa-aaaaj-qnnsa-cai.icp0.io/#/program/craft"><img src="https://raw.githubusercontent.com/yasumorishima/yasumorishima/main/assets/craft.gif" width="360" alt="A step-by-step guide for building contraptions in Minecraft: a child walks through an automatic door, a hidden door slides open, a button harvests sugar cane, one command builds a house, a sheep changes colour, and a firework goes up"></a>
 
-**[Learning Site](https://iqjbc-7aaaa-aaaaj-qnnsa-cai.icp0.io/)** — a free learning site for kids on the Internet Computer: arithmetic, block programming, robots to program (vacuum, baseball), Minecraft contraptions (unofficial), 3D shapes, shogi and tonight's sky. No ads, no sign-up, records stay on the device.<br>
-<sub>こども向けの無料の「学習サイト」。算数ドリル・ブロックをつなぐプログラミング・順番・くり返し・センサーで動かす掃除ロボットと野球ロボット（守備とバッティング。ダブルプレーやトリプルプレーも。2つ合わせて107問、自分で作って友だちにも出せる）・回して開ける立体・将棋・今の星空。広告なし・登録なし・記録は端末の中だけ。</sub>
+**[Learning Site](https://iqjbc-7aaaa-aaaaj-qnnsa-cai.icp0.io/)** — a free learning site for kids on the Internet Computer: arithmetic, block programming, robots to program (vacuum, baseball), Minecraft contraptions (unofficial), 3D shapes, shogi, chess and tonight's sky. No ads, no sign-up, records stay on the device.<br>
+<sub>こども向けの無料の「学習サイト」。算数ドリル・ブロックをつなぐプログラミング・順番・くり返し・センサーで動かす掃除ロボットと野球ロボット（守備とバッティング。ダブルプレーやトリプルプレーも。2つ合わせて107問、自分で作って友だちにも出せる）・回して開ける立体・将棋とチェス・今の星空。広告なし・登録なし・記録は端末の中だけ。</sub>
 
 <details>
 <summary>4 projects — Learning Site · OpenClaw Bot · alexa-rpi5 · Slide Decks</summary>
 
 | Project | Description |
 |---|---|
-| **[Learning Site](https://github.com/yasumorishima/icp-counter-learning)** | Arithmetic, block programming in 3 grade levels, a robot vacuum and a baseball robot to program, a guide to 25 Minecraft contraptions (unofficial), 3D shapes, shogi, planetarium, toddler games · usable without sight · [Live](https://iqjbc-7aaaa-aaaaj-qnnsa-cai.icp0.io/) |
+| **[Learning Site](https://github.com/yasumorishima/icp-counter-learning)** | Arithmetic, block programming in 3 grade levels, a robot vacuum and a baseball robot to program, a guide to 25 Minecraft contraptions (unofficial), 3D shapes, shogi, chess, planetarium, toddler games · usable without sight · [Live](https://iqjbc-7aaaa-aaaaj-qnnsa-cai.icp0.io/) |
 | **[OpenClaw Twitter Bot](https://github.com/yasumorishima/raspi-baseball-bot)** | Pi 5 + Gemini auto-tweet bot (stopped) · [Article (JP)](https://zenn.dev/shogaku/articles/raspi-baseball-bot-openclaw-gemini) |
 | **[alexa-rpi5](https://github.com/yasumorishima/alexa-rpi5)** 🔒 | Pi 5 → Fire TV Cube control hub |
 | **[Slide Decks with Claude Code](https://github.com/yasumorishima/slide-deck-with-claude-code)** 🔒 | Notes on HTML / PDF slides with Claude Code |
